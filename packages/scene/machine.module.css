@@ -1,0 +1,38 @@
+.scene {
+  width: 100%;
+  height: 100%;
+  display: block;
+  mask-image:
+    linear-gradient(transparent, #000 34px calc(100% - 14px), transparent),
+    linear-gradient(
+      90deg,
+      transparent,
+      #000 26px calc(100% - 26px),
+      transparent
+    );
+  mask-composite: intersect;
+  user-select: none;
+}
+.device {
+  cursor: pointer;
+  outline: none;
+}
+.ring {
+  transition: opacity 0.25s;
+}
+.device:hover .ring,
+.device:focus-visible .ring {
+  opacity: 1;
+}
+@media (max-width: 639px) {
+  .scene {
+    mask-image:
+      linear-gradient(transparent, #000 18px calc(100% - 10px), transparent),
+      linear-gradient(
+        90deg,
+        transparent,
+        #000 8px calc(100% - 8px),
+        transparent
+      );
+  }
+}

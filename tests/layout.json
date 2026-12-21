@@ -1,0 +1,411 @@
+{
+  "viewports": [
+    {
+      "w": 320,
+      "h": 820,
+      "overflow": 0,
+      "title": "24px",
+      "header": 56,
+      "stage": 320,
+      "stageHeight": 278,
+      "rail": 0,
+      "bar": 55
+    },
+    {
+      "w": 379,
+      "h": 820,
+      "overflow": 0,
+      "title": "24px",
+      "header": 56,
+      "stage": 379,
+      "stageHeight": 325,
+      "rail": 0,
+      "bar": 55
+    },
+    {
+      "w": 380,
+      "h": 820,
+      "overflow": 0,
+      "title": "24px",
+      "header": 56,
+      "stage": 380,
+      "stageHeight": 326,
+      "rail": 0,
+      "bar": 55
+    },
+    {
+      "w": 390,
+      "h": 820,
+      "overflow": 0,
+      "title": "24px",
+      "header": 56,
+      "stage": 390,
+      "stageHeight": 334,
+      "rail": 0,
+      "bar": 55
+    },
+    {
+      "w": 439,
+      "h": 820,
+      "overflow": 0,
+      "title": "24px",
+      "header": 56,
+      "stage": 439,
+      "stageHeight": 374,
+      "rail": 0,
+      "bar": 55
+    },
+    {
+      "w": 440,
+      "h": 820,
+      "overflow": 0,
+      "title": "24px",
+      "header": 56,
+      "stage": 440,
+      "stageHeight": 375,
+      "rail": 0,
+      "bar": 55
+    },
+    {
+      "w": 639,
+      "h": 820,
+      "overflow": 0,
+      "title": "24px",
+      "header": 56,
+      "stage": 639,
+      "stageHeight": 410,
+      "rail": 0,
+      "bar": 55
+    },
+    {
+      "w": 640,
+      "h": 820,
+      "overflow": 0,
+      "title": "28px",
+      "header": 64,
+      "stage": 640,
+      "stageHeight": 426.390625,
+      "rail": 0,
+      "bar": 59
+    },
+    {
+      "w": 899,
+      "h": 820,
+      "overflow": 0,
+      "title": "28px",
+      "header": 64,
+      "stage": 899,
+      "stageHeight": 426.390625,
+      "rail": 0,
+      "bar": 59
+    },
+    {
+      "w": 900,
+      "h": 820,
+      "overflow": 0,
+      "title": "30px",
+      "header": 64,
+      "stage": 550,
+      "stageHeight": 493,
+      "rail": 324,
+      "bar": 64
+    },
+    {
+      "w": 1099,
+      "h": 820,
+      "overflow": 0,
+      "title": "27px",
+      "header": 64,
+      "stage": 728,
+      "stageHeight": 552,
+      "rail": 345,
+      "bar": 64
+    },
+    {
+      "w": 1100,
+      "h": 820,
+      "overflow": 0,
+      "title": "27px",
+      "header": 64,
+      "stage": 729,
+      "stageHeight": 552,
+      "rail": 345,
+      "bar": 64
+    },
+    {
+      "w": 1279,
+      "h": 820,
+      "overflow": 0,
+      "title": "27px",
+      "header": 64,
+      "stage": 908,
+      "stageHeight": 552,
+      "rail": 345,
+      "bar": 64
+    },
+    {
+      "w": 1280,
+      "h": 820,
+      "overflow": 0,
+      "title": "30px",
+      "header": 64,
+      "stage": 638,
+      "stageHeight": 493,
+      "rail": 345,
+      "bar": 64
+    },
+    {
+      "w": 1342,
+      "h": 820,
+      "overflow": 0,
+      "title": "30px",
+      "header": 64,
+      "stage": 700,
+      "stageHeight": 548,
+      "rail": 345,
+      "bar": 64
+    },
+    {
+      "w": 1343,
+      "h": 820,
+      "overflow": 0,
+      "title": "27px",
+      "header": 64,
+      "stage": 701,
+      "stageHeight": 552,
+      "rail": 345,
+      "bar": 64
+    },
+    {
+      "w": 1366,
+      "h": 820,
+      "overflow": 0,
+      "title": "27px",
+      "header": 64,
+      "stage": 724,
+      "stageHeight": 552,
+      "rail": 345,
+      "bar": 64
+    },
+    {
+      "w": 1582,
+      "h": 820,
+      "overflow": 0,
+      "title": "27px",
+      "header": 64,
+      "stage": 940,
+      "stageHeight": 552,
+      "rail": 345,
+      "bar": 64
+    },
+    {
+      "w": 1583,
+      "h": 820,
+      "overflow": 0,
+      "title": "32px",
+      "header": 64,
+      "stage": 941,
+      "stageHeight": 546,
+      "rail": 345,
+      "bar": 64
+    },
+    {
+      "w": 1920,
+      "h": 820,
+      "overflow": 0,
+      "title": "32px",
+      "header": 64,
+      "stage": 1278,
+      "stageHeight": 546,
+      "rail": 345,
+      "bar": 64
+    },
+    {
+      "w": 1024,
+      "h": 520,
+      "overflow": 0,
+      "title": "28px",
+      "header": 64,
+      "stage": 1024,
+      "stageHeight": 426.390625,
+      "rail": 0,
+      "bar": 59
+    },
+    {
+      "w": 1024,
+      "h": 521,
+      "overflow": 0,
+      "title": "30px",
+      "header": 64,
+      "stage": 653,
+      "stageHeight": 306,
+      "rail": 345,
+      "bar": 64
+    },
+    {
+      "w": 639,
+      "h": 490,
+      "overflow": 0,
+      "title": "24px",
+      "header": 56,
+      "stage": 639,
+      "stageHeight": 245,
+      "rail": 0,
+      "bar": 55
+    }
+  ],
+  "bounds": {
+    "390-dark": {
+      ".header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 56
+      },
+      ".lesson__title": {
+        "x": 16,
+        "y": 107,
+        "width": 358,
+        "height": 26.875
+      },
+      ".stage": {
+        "x": 0,
+        "y": 214.875,
+        "width": 390,
+        "height": 334
+      },
+      ".step-card": {
+        "x": 12,
+        "y": 560.875,
+        "width": 366,
+        "height": 430.84375
+      },
+      ".lessonbar": {
+        "x": 0,
+        "y": 765,
+        "width": 390,
+        "height": 55
+      },
+      ".step-card__title": {
+        "x": 29,
+        "y": 613.875,
+        "width": 332,
+        "height": 23.75
+      }
+    },
+    "390-light": {
+      ".header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 56
+      },
+      ".lesson__title": {
+        "x": 16,
+        "y": 107,
+        "width": 358,
+        "height": 26.875
+      },
+      ".stage": {
+        "x": 0,
+        "y": 214.875,
+        "width": 390,
+        "height": 334
+      },
+      ".step-card": {
+        "x": 12,
+        "y": 560.875,
+        "width": 366,
+        "height": 430.84375
+      },
+      ".lessonbar": {
+        "x": 0,
+        "y": 765,
+        "width": 390,
+        "height": 55
+      },
+      ".step-card__title": {
+        "x": 29,
+        "y": 613.875,
+        "width": 332,
+        "height": 23.75
+      }
+    },
+    "1366-dark": {
+      ".header": {
+        "x": 0,
+        "y": 0,
+        "width": 1366,
+        "height": 64
+      },
+      ".lesson__title": {
+        "x": 307,
+        "y": 88,
+        "width": 497.171875,
+        "height": 30.234375
+      },
+      ".stage": {
+        "x": 276,
+        "y": 178,
+        "width": 724,
+        "height": 552
+      },
+      ".step-card": {
+        "x": 1000,
+        "y": 88,
+        "width": 345,
+        "height": 422
+      },
+      ".lessonbar": {
+        "x": 292,
+        "y": 740,
+        "width": 1053,
+        "height": 64
+      },
+      ".step-card__title": {
+        "x": 1019,
+        "y": 141,
+        "width": 307,
+        "height": 23.75
+      }
+    },
+    "1366-light": {
+      ".header": {
+        "x": 0,
+        "y": 0,
+        "width": 1366,
+        "height": 64
+      },
+      ".lesson__title": {
+        "x": 307,
+        "y": 88,
+        "width": 497.171875,
+        "height": 30.234375
+      },
+      ".stage": {
+        "x": 276,
+        "y": 178,
+        "width": 724,
+        "height": 552
+      },
+      ".step-card": {
+        "x": 1000,
+        "y": 88,
+        "width": 345,
+        "height": 422
+      },
+      ".lessonbar": {
+        "x": 292,
+        "y": 740,
+        "width": 1053,
+        "height": 64
+      },
+      ".step-card__title": {
+        "x": 1019,
+        "y": 141,
+        "width": 307,
+        "height": 23.75
+      }
+    }
+  }
+}

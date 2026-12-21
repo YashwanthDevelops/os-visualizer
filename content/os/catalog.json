@@ -1,0 +1,6338 @@
+[
+ {
+  "key": "lab:L01",
+  "id": "L01",
+  "kind": "lab",
+  "title": "Basic Unix and Linux commands",
+  "intro": "Can you prove what changed when a command printed nothing?",
+  "steps": [
+   {
+    "key": "lab:L01:s01",
+    "title": "Orient"
+   },
+   {
+    "key": "lab:L01:s02",
+    "title": "Create"
+   },
+   {
+    "key": "lab:L01:s03",
+    "title": "Find hidden entries"
+   },
+   {
+    "key": "lab:L01:s04",
+    "title": "Write and measure"
+   },
+   {
+    "key": "lab:L01:s05",
+    "title": "Read selectively"
+   },
+   {
+    "key": "lab:L01:s06",
+    "title": "Move or copy"
+   },
+   {
+    "key": "lab:L01:s07",
+    "title": "Check access"
+   },
+   {
+    "key": "lab:L01:s08",
+    "title": "Recover"
+   }
+  ],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "lab:L02",
+  "id": "L02",
+  "kind": "lab",
+  "title": "Text editing with sed, vi and Emacs",
+  "intro": "Can three editing methods produce exactly the same file?",
+  "steps": [
+   {
+    "key": "lab:L02:s01",
+    "title": "Prepare"
+   },
+   {
+    "key": "lab:L02:s02",
+    "title": "Preview sed"
+   },
+   {
+    "key": "lab:L02:s03",
+    "title": "Restrict the range"
+   },
+   {
+    "key": "lab:L02:s04",
+    "title": "Use vi"
+   },
+   {
+    "key": "lab:L02:s05",
+    "title": "Use Emacs"
+   },
+   {
+    "key": "lab:L02:s06",
+    "title": "Verify"
+   },
+   {
+    "key": "lab:L02:s07",
+    "title": "Extend"
+   }
+  ],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "lab:L03",
+  "id": "L03",
+  "kind": "lab",
+  "title": "AWK text processing and the Classroom shell sequence",
+  "intro": "Can you explain every row that contributed to the final average?",
+  "steps": [
+   {
+    "key": "lab:L03:s01",
+    "title": "Shell warm-up"
+   },
+   {
+    "key": "lab:L03:s02",
+    "title": "Arithmetic"
+   },
+   {
+    "key": "lab:L03:s03",
+    "title": "Test a rule"
+   },
+   {
+    "key": "lab:L03:s04",
+    "title": "Trace loops"
+   },
+   {
+    "key": "lab:L03:s05",
+    "title": "Parse the file"
+   },
+   {
+    "key": "lab:L03:s06",
+    "title": "Aggregate"
+   },
+   {
+    "key": "lab:L03:s07",
+    "title": "Filter"
+   },
+   {
+    "key": "lab:L03:s08",
+    "title": "Classify"
+   },
+   {
+    "key": "lab:L03:s09",
+    "title": "Handle an empty set"
+   }
+  ],
+  "related": [],
+  "aliases": [
+   "3",
+   "4"
+  ]
+ },
+ {
+  "key": "lab:L04",
+  "id": "L04",
+  "kind": "lab",
+  "title": "Process and directory system interfaces",
+  "intro": "How do you distinguish creating a process from replacing its program?",
+  "steps": [
+   {
+    "key": "lab:L04:s01",
+    "title": "Build separately"
+   },
+   {
+    "key": "lab:L04:s02",
+    "title": "Inspect identity"
+   },
+   {
+    "key": "lab:L04:s03",
+    "title": "Branch"
+   },
+   {
+    "key": "lab:L04:s04",
+    "title": "Collect"
+   },
+   {
+    "key": "lab:L04:s05",
+    "title": "Replace"
+   },
+   {
+    "key": "lab:L04:s06",
+    "title": "Open a directory"
+   },
+   {
+    "key": "lab:L04:s07",
+    "title": "Enumerate"
+   }
+  ],
+  "related": [],
+  "aliases": [
+   "5"
+  ]
+ },
+ {
+  "key": "lab:L05",
+  "id": "L05",
+  "kind": "lab",
+  "title": "FCFS, SJF, Priority and Round Robin",
+  "intro": "Which policy improves waiting time for this workload and who pays the cost?",
+  "steps": [
+   {
+    "key": "lab:L05:s01",
+    "title": "Enter jobs"
+   },
+   {
+    "key": "lab:L05:s02",
+    "title": "Implement the trace"
+   },
+   {
+    "key": "lab:L05:s03",
+    "title": "FCFS"
+   },
+   {
+    "key": "lab:L05:s04",
+    "title": "SJF"
+   },
+   {
+    "key": "lab:L05:s05",
+    "title": "Priority"
+   },
+   {
+    "key": "lab:L05:s06",
+    "title": "Round Robin"
+   },
+   {
+    "key": "lab:L05:s07",
+    "title": "Audit metrics"
+   },
+   {
+    "key": "lab:L05:s08",
+    "title": "Test boundaries"
+   }
+  ],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "lab:L06",
+  "id": "L06",
+  "kind": "lab",
+  "title": "Interprocess communication through shared memory",
+  "intro": "Can a different process read data after the writer exits?",
+  "steps": [
+   {
+    "key": "lab:L06:s01",
+    "title": "Inspect"
+   },
+   {
+    "key": "lab:L06:s02",
+    "title": "Prepare"
+   },
+   {
+    "key": "lab:L06:s03",
+    "title": "Create"
+   },
+   {
+    "key": "lab:L06:s04",
+    "title": "Receive"
+   },
+   {
+    "key": "lab:L06:s05",
+    "title": "Change the payload"
+   },
+   {
+    "key": "lab:L06:s06",
+    "title": "Test coordination"
+   },
+   {
+    "key": "lab:L06:s07",
+    "title": "Clean up"
+   }
+  ],
+  "related": [],
+  "aliases": [
+   "7"
+  ]
+ },
+ {
+  "key": "lab:L07",
+  "id": "L07",
+  "kind": "lab",
+  "title": "Producer–consumer using semaphores",
+  "intro": "How can a full buffer stop production without losing an item?",
+  "steps": [
+   {
+    "key": "lab:L07:s01",
+    "title": "Read the sample"
+   },
+   {
+    "key": "lab:L07:s02",
+    "title": "Fill the buffer"
+   },
+   {
+    "key": "lab:L07:s03",
+    "title": "Drain"
+   },
+   {
+    "key": "lab:L07:s04",
+    "title": "Separate two models"
+   },
+   {
+    "key": "lab:L07:s05",
+    "title": "Implement"
+   },
+   {
+    "key": "lab:L07:s06",
+    "title": "Coordinate"
+   },
+   {
+    "key": "lab:L07:s07",
+    "title": "Check consistency"
+   },
+   {
+    "key": "lab:L07:s08",
+    "title": "Diagnose"
+   }
+  ],
+  "related": [],
+  "aliases": [
+   "8"
+  ]
+ },
+ {
+  "key": "lab:L08",
+  "id": "L08",
+  "kind": "lab",
+  "title": "Banker’s safety and request decisions",
+  "intro": "Why might a request be refused when the units are physically free?",
+  "steps": [
+   {
+    "key": "lab:L08:s01",
+    "title": "Enter"
+   },
+   {
+    "key": "lab:L08:s02",
+    "title": "Derive Need"
+   },
+   {
+    "key": "lab:L08:s03",
+    "title": "Find a candidate"
+   },
+   {
+    "key": "lab:L08:s04",
+    "title": "Release virtually"
+   },
+   {
+    "key": "lab:L08:s05",
+    "title": "Run the C checker"
+   },
+   {
+    "key": "lab:L08:s06",
+    "title": "Extend to requests"
+   },
+   {
+    "key": "lab:L08:s07",
+    "title": "Try two resources"
+   }
+  ],
+  "related": [],
+  "aliases": [
+   "9"
+  ]
+ },
+ {
+  "key": "lab:L09",
+  "id": "L09",
+  "kind": "lab",
+  "title": "First Fit and Best Fit allocation",
+  "intro": "Can the first placement decide whether the last process fits?",
+  "steps": [
+   {
+    "key": "lab:L09:s01",
+    "title": "Load"
+   },
+   {
+    "key": "lab:L09:s02",
+    "title": "Implement"
+   },
+   {
+    "key": "lab:L09:s03",
+    "title": "First Fit"
+   },
+   {
+    "key": "lab:L09:s04",
+    "title": "Reuse"
+   },
+   {
+    "key": "lab:L09:s05",
+    "title": "Explain failure"
+   },
+   {
+    "key": "lab:L09:s06",
+    "title": "Best Fit"
+   },
+   {
+    "key": "lab:L09:s07",
+    "title": "Compare"
+   }
+  ],
+  "related": [],
+  "aliases": [
+   "10a/b"
+  ]
+ },
+ {
+  "key": "lab:L10",
+  "id": "L10",
+  "kind": "lab",
+  "title": "FIFO, LRU and Optimal page replacement",
+  "intro": "Why can touching an already resident page change a later eviction?",
+  "steps": [
+   {
+    "key": "lab:L10:s01",
+    "title": "Prepare"
+   },
+   {
+    "key": "lab:L10:s02",
+    "title": "Trace a hit"
+   },
+   {
+    "key": "lab:L10:s03",
+    "title": "Run FIFO"
+   },
+   {
+    "key": "lab:L10:s04",
+    "title": "Run LRU"
+   },
+   {
+    "key": "lab:L10:s05",
+    "title": "Run Optimal"
+   },
+   {
+    "key": "lab:L10:s06",
+    "title": "Test recency"
+   },
+   {
+    "key": "lab:L10:s07",
+    "title": "Discover an anomaly"
+   },
+   {
+    "key": "lab:L10:s08",
+    "title": "Verify"
+   }
+  ],
+  "related": [],
+  "aliases": [
+   "11a/b/c"
+  ]
+ },
+ {
+  "key": "lab:L11",
+  "id": "L11",
+  "kind": "lab",
+  "title": "Single-level and two-level file organization",
+  "intro": "What information does a lookup need when two users choose the same name?",
+  "steps": [
+   {
+    "key": "lab:L11:s01",
+    "title": "Define rules"
+   },
+   {
+    "key": "lab:L11:s02",
+    "title": "Create"
+   },
+   {
+    "key": "lab:L11:s03",
+    "title": "Collide"
+   },
+   {
+    "key": "lab:L11:s04",
+    "title": "Switch"
+   },
+   {
+    "key": "lab:L11:s05",
+    "title": "Resolve"
+   },
+   {
+    "key": "lab:L11:s06",
+    "title": "Delete"
+   },
+   {
+    "key": "lab:L11:s07",
+    "title": "Test limits"
+   }
+  ],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "lab:L12",
+  "id": "L12",
+  "kind": "lab",
+  "title": "Linux installation and configuration in a VM",
+  "intro": "How do you prove the guest is booting from its installed disk?",
+  "steps": [
+   {
+    "key": "lab:L12:s01",
+    "title": "Inventory"
+   },
+   {
+    "key": "lab:L12:s02",
+    "title": "Configure"
+   },
+   {
+    "key": "lab:L12:s03",
+    "title": "Boot installation media"
+   },
+   {
+    "key": "lab:L12:s04",
+    "title": "Choose settings"
+   },
+   {
+    "key": "lab:L12:s05",
+    "title": "Install"
+   },
+   {
+    "key": "lab:L12:s06",
+    "title": "Prove persistence"
+   },
+   {
+    "key": "lab:L12:s07",
+    "title": "Compare resources"
+   },
+   {
+    "key": "lab:L12:s08",
+    "title": "Preserve a baseline"
+   }
+  ],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "lab:L13",
+  "id": "L13",
+  "kind": "lab",
+  "title": "Cron tasks for startup, backup and scheduled shutdown",
+  "intro": "How can you prove a scheduled task worked when nobody watched it?",
+  "steps": [
+   {
+    "key": "lab:L13:s01",
+    "title": "Read time"
+   },
+   {
+    "key": "lab:L13:s02",
+    "title": "Prepare a script"
+   },
+   {
+    "key": "lab:L13:s03",
+    "title": "Schedule a backup"
+   },
+   {
+    "key": "lab:L13:s04",
+    "title": "Validate contents"
+   },
+   {
+    "key": "lab:L13:s05",
+    "title": "Test startup"
+   },
+   {
+    "key": "lab:L13:s06",
+    "title": "Diagnose"
+   },
+   {
+    "key": "lab:L13:s07",
+    "title": "Verify shutdown"
+   },
+   {
+    "key": "lab:L13:s08",
+    "title": "Clean up"
+   }
+  ],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "lab:L14",
+  "id": "L14",
+  "kind": "lab",
+  "title": "Simple Linux loadable kernel module",
+  "intro": "How do you distinguish a successful build from a successful load?",
+  "steps": [
+   {
+    "key": "lab:L14:s01",
+    "title": "Check the environment"
+   },
+   {
+    "key": "lab:L14:s02",
+    "title": "Read the lifecycle"
+   },
+   {
+    "key": "lab:L14:s03",
+    "title": "Personalize"
+   },
+   {
+    "key": "lab:L14:s04",
+    "title": "Build"
+   },
+   {
+    "key": "lab:L14:s05",
+    "title": "Inspect"
+   },
+   {
+    "key": "lab:L14:s06",
+    "title": "Load and verify"
+   },
+   {
+    "key": "lab:L14:s07",
+    "title": "Unload"
+   },
+   {
+    "key": "lab:L14:s08",
+    "title": "Repeat"
+   }
+  ],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "lab:L15",
+  "id": "L15",
+  "kind": "lab",
+  "title": "Build an RPM package from source",
+  "intro": "How do you prove an RPM contains the intended version and files?",
+  "steps": [
+   {
+    "key": "lab:L15:s01",
+    "title": "Inspect the source"
+   },
+   {
+    "key": "lab:L15:s02",
+    "title": "Prepare the archive"
+   },
+   {
+    "key": "lab:L15:s03",
+    "title": "Describe the package"
+   },
+   {
+    "key": "lab:L15:s04",
+    "title": "Trace the stages"
+   },
+   {
+    "key": "lab:L15:s05",
+    "title": "Produce packages"
+   },
+   {
+    "key": "lab:L15:s06",
+    "title": "Verify installation"
+   },
+   {
+    "key": "lab:L15:s07",
+    "title": "Update"
+   },
+   {
+    "key": "lab:L15:s08",
+    "title": "Remove"
+   }
+  ],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "play:P01",
+  "id": "P01",
+  "kind": "play",
+  "title": "Computer and interrupts",
+  "intro": "Can the editor keep working while a disk transfers data?",
+  "steps": [
+   {
+    "key": "play:P01:s01",
+    "title": "Build a board"
+   },
+   {
+    "key": "play:P01:s02",
+    "title": "Set a workload"
+   },
+   {
+    "key": "play:P01:s03",
+    "title": "Create a dependency"
+   },
+   {
+    "key": "play:P01:s04",
+    "title": "Transfer data"
+   },
+   {
+    "key": "play:P01:s05",
+    "title": "Try DMA"
+   },
+   {
+    "key": "play:P01:s06",
+    "title": "Inject a key"
+   },
+   {
+    "key": "play:P01:s07",
+    "title": "Change the source"
+   },
+   {
+    "key": "play:P01:s08",
+    "title": "Repair a path"
+   }
+  ],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "play:P02",
+  "id": "P02",
+  "kind": "play",
+  "title": "Linux desktop and terminal",
+  "intro": "Can two different command sequences produce the same file tree and contents?",
+  "steps": [
+   {
+    "key": "play:P02:s01",
+    "title": "Create the workspace"
+   },
+   {
+    "key": "play:P02:s02",
+    "title": "Build a tree"
+   },
+   {
+    "key": "play:P02:s03",
+    "title": "Create a file"
+   },
+   {
+    "key": "play:P02:s04",
+    "title": "Rearrange"
+   },
+   {
+    "key": "play:P02:s05",
+    "title": "Transform text"
+   },
+   {
+    "key": "play:P02:s06",
+    "title": "Build a pipeline"
+   },
+   {
+    "key": "play:P02:s07",
+    "title": "Change access"
+   },
+   {
+    "key": "play:P02:s08",
+    "title": "Compare two builds"
+   }
+  ],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "play:P03",
+  "id": "P03",
+  "kind": "play",
+  "title": "VM, build and boot",
+  "intro": "Can a successful build produce a machine that cannot boot?",
+  "steps": [
+   {
+    "key": "play:P03:s01",
+    "title": "Budget a host"
+   },
+   {
+    "key": "play:P03:s02",
+    "title": "Rebalance"
+   },
+   {
+    "key": "play:P03:s03",
+    "title": "Build an image"
+   },
+   {
+    "key": "play:P03:s04",
+    "title": "Choose boot order"
+   },
+   {
+    "key": "play:P03:s05",
+    "title": "Break startup"
+   },
+   {
+    "key": "play:P03:s06",
+    "title": "Repair"
+   },
+   {
+    "key": "play:P03:s07",
+    "title": "Verify a guest"
+   },
+   {
+    "key": "play:P03:s08",
+    "title": "Test persistence"
+   }
+  ],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "play:P04",
+  "id": "P04",
+  "kind": "play",
+  "title": "Process and thread explorer",
+  "intro": "What stays the same when a process creates a child or replaces its program?",
+  "steps": [
+   {
+    "key": "play:P04:s01",
+    "title": "Create"
+   },
+   {
+    "key": "play:P04:s02",
+    "title": "Branch"
+   },
+   {
+    "key": "play:P04:s03",
+    "title": "Compare memory"
+   },
+   {
+    "key": "play:P04:s04",
+    "title": "Replace"
+   },
+   {
+    "key": "play:P04:s05",
+    "title": "Create threads"
+   },
+   {
+    "key": "play:P04:s06",
+    "title": "Rearrange waits"
+   },
+   {
+    "key": "play:P04:s07",
+    "title": "Reap"
+   },
+   {
+    "key": "play:P04:s08",
+    "title": "Observe a real run"
+   }
+  ],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "play:P05",
+  "id": "P05",
+  "kind": "play",
+  "title": "CPU scheduling designer",
+  "intro": "Can you improve the average without making a particular job wait too long?",
+  "steps": [
+   {
+    "key": "play:P05:s01",
+    "title": "Create jobs"
+   },
+   {
+    "key": "play:P05:s02",
+    "title": "Rearrange arrivals"
+   },
+   {
+    "key": "play:P05:s03",
+    "title": "Compare strategies"
+   },
+   {
+    "key": "play:P05:s04",
+    "title": "Slice time"
+   },
+   {
+    "key": "play:P05:s05",
+    "title": "Charge overhead"
+   },
+   {
+    "key": "play:P05:s06",
+    "title": "Build fixed queues"
+   },
+   {
+    "key": "play:P05:s07",
+    "title": "Enable feedback"
+   },
+   {
+    "key": "play:P05:s08",
+    "title": "Design a rule"
+   }
+  ],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "play:P06",
+  "id": "P06",
+  "kind": "play",
+  "title": "IPC workbench",
+  "intro": "Does sharing a memory region also guarantee that a message is ready?",
+  "steps": [
+   {
+    "key": "play:P06:s01",
+    "title": "Create endpoints"
+   },
+   {
+    "key": "play:P06:s02",
+    "title": "Map a region"
+   },
+   {
+    "key": "play:P06:s03",
+    "title": "Write data"
+   },
+   {
+    "key": "play:P06:s04",
+    "title": "Reorder operations"
+   },
+   {
+    "key": "play:P06:s05",
+    "title": "Switch channels"
+   },
+   {
+    "key": "play:P06:s06",
+    "title": "Free a slot"
+   },
+   {
+    "key": "play:P06:s07",
+    "title": "Try the lab pair"
+   },
+   {
+    "key": "play:P06:s08",
+    "title": "Close resources"
+   }
+  ],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "play:P07",
+  "id": "P07",
+  "kind": "play",
+  "title": "Thread interleaving",
+  "intro": "Can two correct-looking increments lose an update?",
+  "steps": [
+   {
+    "key": "play:P07:s01",
+    "title": "Create threads"
+   },
+   {
+    "key": "play:P07:s02",
+    "title": "Run serially"
+   },
+   {
+    "key": "play:P07:s03",
+    "title": "Interleave"
+   },
+   {
+    "key": "play:P07:s04",
+    "title": "Find another schedule"
+   },
+   {
+    "key": "play:P07:s05",
+    "title": "Explore all orders"
+   },
+   {
+    "key": "play:P07:s06",
+    "title": "Add protection"
+   },
+   {
+    "key": "play:P07:s07",
+    "title": "Try atomic operations"
+   },
+   {
+    "key": "play:P07:s08",
+    "title": "Inspect Peterson’s rule"
+   }
+  ],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "play:P08",
+  "id": "P08",
+  "kind": "play",
+  "title": "Synchronization problems",
+  "intro": "Can a policy keep data correct and still make a participant wait indefinitely?",
+  "steps": [
+   {
+    "key": "play:P08:s01",
+    "title": "Build a bounded buffer"
+   },
+   {
+    "key": "play:P08:s02",
+    "title": "Replay the handout"
+   },
+   {
+    "key": "play:P08:s03",
+    "title": "Rearrange acquisition"
+   },
+   {
+    "key": "play:P08:s04",
+    "title": "Change speeds"
+   },
+   {
+    "key": "play:P08:s05",
+    "title": "Try a monitor"
+   },
+   {
+    "key": "play:P08:s06",
+    "title": "Build readers and writers"
+   },
+   {
+    "key": "play:P08:s07",
+    "title": "Compare fairness"
+   },
+   {
+    "key": "play:P08:s08",
+    "title": "Seat philosophers"
+   }
+  ],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "play:P09",
+  "id": "P09",
+  "kind": "play",
+  "title": "Deadlock and Banker’s",
+  "intro": "Can an unsafe state still have no deadlock right now?",
+  "steps": [
+   {
+    "key": "play:P09:s01",
+    "title": "Draw a graph"
+   },
+   {
+    "key": "play:P09:s02",
+    "title": "Close a cycle"
+   },
+   {
+    "key": "play:P09:s03",
+    "title": "Add an instance"
+   },
+   {
+    "key": "play:P09:s04",
+    "title": "Switch to safety"
+   },
+   {
+    "key": "play:P09:s05",
+    "title": "Find an order"
+   },
+   {
+    "key": "play:P09:s06",
+    "title": "Test a request"
+   },
+   {
+    "key": "play:P09:s07",
+    "title": "Compare a grant"
+   },
+   {
+    "key": "play:P09:s08",
+    "title": "Recover"
+   }
+  ],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "play:P10",
+  "id": "P10",
+  "kind": "play",
+  "title": "RAM allocator",
+  "intro": "Can 959 units of free memory fail to fit a 426-unit request?",
+  "steps": [
+   {
+    "key": "play:P10:s01",
+    "title": "Lay out RAM"
+   },
+   {
+    "key": "play:P10:s02",
+    "title": "Create requests"
+   },
+   {
+    "key": "play:P10:s03",
+    "title": "Run First Fit"
+   },
+   {
+    "key": "play:P10:s04",
+    "title": "Reuse a remainder"
+   },
+   {
+    "key": "play:P10:s05",
+    "title": "Compare Best Fit"
+   },
+   {
+    "key": "play:P10:s06",
+    "title": "Override a placement"
+   },
+   {
+    "key": "play:P10:s07",
+    "title": "Release and merge"
+   },
+   {
+    "key": "play:P10:s08",
+    "title": "Try compaction"
+   }
+  ],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "play:P11",
+  "id": "P11",
+  "kind": "play",
+  "title": "Address translator",
+  "intro": "Why can one address produce a valid byte, a recoverable fault or a rejected access?",
+  "steps": [
+   {
+    "key": "play:P11:s01",
+    "title": "Build an address space"
+   },
+   {
+    "key": "play:P11:s02",
+    "title": "Enter an address"
+   },
+   {
+    "key": "play:P11:s03",
+    "title": "Remap"
+   },
+   {
+    "key": "play:P11:s04",
+    "title": "Cross a boundary"
+   },
+   {
+    "key": "play:P11:s05",
+    "title": "Distinguish absence"
+   },
+   {
+    "key": "play:P11:s06",
+    "title": "Test protection"
+   },
+   {
+    "key": "play:P11:s07",
+    "title": "Explore table depth"
+   },
+   {
+    "key": "play:P11:s08",
+    "title": "Compare segmentation"
+   }
+  ],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "play:P12",
+  "id": "P12",
+  "kind": "play",
+  "title": "Page replacement",
+  "intro": "Can adding memory increase the number of page faults?",
+  "steps": [
+   {
+    "key": "play:P12:s01",
+    "title": "Create a workload"
+   },
+   {
+    "key": "play:P12:s02",
+    "title": "Fill and revisit"
+   },
+   {
+    "key": "play:P12:s03",
+    "title": "Compare victims"
+   },
+   {
+    "key": "play:P12:s04",
+    "title": "Reveal future use"
+   },
+   {
+    "key": "play:P12:s05",
+    "title": "Find the anomaly"
+   },
+   {
+    "key": "play:P12:s06",
+    "title": "Move frame budgets"
+   },
+   {
+    "key": "play:P12:s07",
+    "title": "Create pressure"
+   },
+   {
+    "key": "play:P12:s08",
+    "title": "Compare evidence"
+   }
+  ],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "play:P13",
+  "id": "P13",
+  "kind": "play",
+  "title": "Disk head simulator",
+  "intro": "Can two service orders travel the same distance?",
+  "steps": [
+   {
+    "key": "play:P13:s01",
+    "title": "Build a drive"
+   },
+   {
+    "key": "play:P13:s02",
+    "title": "Drag the queue"
+   },
+   {
+    "key": "play:P13:s03",
+    "title": "Select SSTF"
+   },
+   {
+    "key": "play:P13:s04",
+    "title": "Compare sweeps"
+   },
+   {
+    "key": "play:P13:s05",
+    "title": "Compare circular motion"
+   },
+   {
+    "key": "play:P13:s06",
+    "title": "Find an equal pair"
+   },
+   {
+    "key": "play:P13:s07",
+    "title": "Test fairness"
+   },
+   {
+    "key": "play:P13:s08",
+    "title": "Separate time from distance"
+   }
+  ],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "play:P14",
+  "id": "P14",
+  "kind": "play",
+  "title": "File-system builder",
+  "intro": "Where do the bytes go when a file grows or loses its last name?",
+  "steps": [
+   {
+    "key": "play:P14:s01",
+    "title": "Create a volume"
+   },
+   {
+    "key": "play:P14:s02",
+    "title": "Organize files"
+   },
+   {
+    "key": "play:P14:s03",
+    "title": "Place data"
+   },
+   {
+    "key": "play:P14:s04",
+    "title": "Grow the file"
+   },
+   {
+    "key": "play:P14:s05",
+    "title": "Switch allocation"
+   },
+   {
+    "key": "play:P14:s06",
+    "title": "Rearrange safely"
+   },
+   {
+    "key": "play:P14:s07",
+    "title": "Change the free-space view"
+   },
+   {
+    "key": "play:P14:s08",
+    "title": "Remove names"
+   }
+  ],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "play:P15",
+  "id": "P15",
+  "kind": "play",
+  "title": "Permissions and mounts",
+  "intro": "Did mounting another volume erase the original directory contents?",
+  "steps": [
+   {
+    "key": "play:P15:s01",
+    "title": "Create identities"
+   },
+   {
+    "key": "play:P15:s02",
+    "title": "Change permissions"
+   },
+   {
+    "key": "play:P15:s03",
+    "title": "Rearrange a path"
+   },
+   {
+    "key": "play:P15:s04",
+    "title": "Compare deletion"
+   },
+   {
+    "key": "play:P15:s05",
+    "title": "Add a label rule"
+   },
+   {
+    "key": "play:P15:s06",
+    "title": "Mount a volume"
+   },
+   {
+    "key": "play:P15:s07",
+    "title": "Create a busy mount"
+   },
+   {
+    "key": "play:P15:s08",
+    "title": "Verify restoration"
+   }
+  ],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:I.01",
+  "id": "I.01",
+  "kind": "exercise",
+  "title": "Where did the file request stop?",
+  "intro": "Rebuild an uncached open-and-read from editor, OS lookup, authorization, storage read and return cards. Predict where a missing file stops.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:I.02",
+  "id": "I.02",
+  "kind": "exercise",
+  "title": "Schedule a transfer",
+  "intro": "Fit a six-block copy and four useful editor ticks into a timeline. Compare CPU copying with DMA.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:I.03",
+  "id": "I.03",
+  "kind": "exercise",
+  "title": "Make another core useful",
+  "intro": "Schedule four two-tick jobs on two cores. C depends on A and D depends on C. B is independent.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:I.04",
+  "id": "I.04",
+  "kind": "exercise",
+  "title": "Restore an interrupted program",
+  "intro": "Insert a keyboard interrupt after instruction 4 in a sequential program. Place save, dispatch, service, restore and resume markers.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:I.05",
+  "id": "I.05",
+  "kind": "exercise",
+  "title": "Release the smallest amount",
+  "intro": "An eight-unit pool grants A six. B needs four as one allocation. Free the minimum amount to admit B without swap.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:I.06",
+  "id": "I.06",
+  "kind": "exercise",
+  "title": "Share a report without granting write",
+  "intro": "An owner wants a group peer to read but never edit a report. Unrelated users must have no access. Preserve owner read and write only.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:I.07",
+  "id": "I.07",
+  "kind": "exercise",
+  "title": "Fit two virtual machines",
+  "intro": "Reserve 2 GiB for an 8 GiB host. A needs at least 3 and B needs at least 2. Start at A=5, B=3 and maximize B without overcommit.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:I.08",
+  "id": "I.08",
+  "kind": "exercise",
+  "title": "Choose a copy when offline",
+  "intro": "A mobile editor caches version 4. A remote server holds version 5. Choose a read strategy for an offline trip.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:I.09",
+  "id": "I.09",
+  "kind": "exercise",
+  "title": "Find the missing printout",
+  "intro": "Two print jobs were accepted, one finished and the printer went offline. Identify which OS services succeeded and what is pending.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:I.10",
+  "id": "I.10",
+  "kind": "exercise",
+  "title": "Build the same tree twice",
+  "intro": "In a disposable Linux workspace create an OS folder containing an empty file named week 1.txt through the explorer. Recreate it in a clean copy using the shell.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:I.11",
+  "id": "I.11",
+  "kind": "exercise",
+  "title": "Count processes, not printed lines",
+  "intro": "A parent forks once. The child replaces its image with a helper. Match PID, parent ID and return-value cards to the processes.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:I.12",
+  "id": "I.12",
+  "kind": "exercise",
+  "title": "Locate the broken build stage",
+  "intro": "Classify three diagnostics from a prepared program. A malformed statement, an unresolved helper symbol and a missing runtime library.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:I.13",
+  "id": "I.13",
+  "kind": "exercise",
+  "title": "Trace a file service boundary",
+  "intro": "Draw the route of a read in two supplied designs. One keeps the file service in the kernel, the other uses a separate user-space server.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:I.14",
+  "id": "I.14",
+  "kind": "exercise",
+  "title": "Build a bootable configuration",
+  "intro": "A root volume requires a driver currently packaged only on that volume. Make it available before the root mount.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:I.15",
+  "id": "I.15",
+  "kind": "exercise",
+  "title": "Read the last good boot event",
+  "intro": "Order firmware, boot selection, loader, kernel, early drivers, root mount, services and login. Diagnose a trace ending at storage discovery.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:II.01",
+  "id": "II.01",
+  "kind": "exercise",
+  "title": "Rebuild two process records",
+  "intro": "Two editor instances share executable code. Sort PID, saved registers, private buffer, code and open-file state into their records.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:II.02",
+  "id": "II.02",
+  "kind": "exercise",
+  "title": "Repair an illegal state transition",
+  "intro": "A runs and waits for disk. B starts. A’s disk finishes at tick 4 and B finishes at 6 under nonpreemptive dispatch.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:II.03",
+  "id": "II.03",
+  "kind": "exercise",
+  "title": "Collect a child’s result",
+  "intro": "Construct a parent, a child that exits with 7 and a parent wait. Show what persists between exit and collection.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:II.04",
+  "id": "II.04",
+  "kind": "exercise",
+  "title": "Account for missing CPU time",
+  "intro": "A runs 2 ticks, B runs 3, A runs 1. Insert a one-tick cost only when switching job IDs.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:II.05",
+  "id": "II.05",
+  "kind": "exercise",
+  "title": "Read only after publication",
+  "intro": "A shared buffer initially says OLD. Arrange attach, write NEW, publish, read and detach so B always reads NEW.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:II.06",
+  "id": "II.06",
+  "kind": "exercise",
+  "title": "Find the lost envelope",
+  "intro": "A two-slot FIFO accepts A and B. A third nonblocking send C occurs before the first receive. Deliver all three exactly once.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:II.07",
+  "id": "II.07",
+  "kind": "exercise",
+  "title": "Map user threads to cores",
+  "intro": "Schedule four independent one-tick threads on two available cores under three mapping models.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:II.08",
+  "id": "II.08",
+  "kind": "exercise",
+  "title": "Cancel without stranding a lock",
+  "intro": "A worker holds a lock while updating two related fields. A cancellation request arrives after field one.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:II.09",
+  "id": "II.09",
+  "kind": "exercise",
+  "title": "Measure three different times",
+  "intro": "A CPU-only job arrives at 2, first runs at 4–6 and resumes at 9–10. Fill response, waiting and turnaround fields.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:II.10",
+  "id": "II.10",
+  "kind": "exercise",
+  "title": "Catch the impossible SJF choice",
+  "intro": "A arrives at 0 with burst 6. B and C arrive at 1 with bursts 2 and 1. Compare work-conserving FCFS and nonpreemptive SJF.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:II.11",
+  "id": "II.11",
+  "kind": "exercise",
+  "title": "Stop a priority bypass",
+  "intro": "A waits at priority 4 while a fresh priority-1 one-tick job arrives each tick. Lower wins. Promote waiting jobs one level after every two ticks. Oldest arrival wins ties.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:II.12",
+  "id": "II.12",
+  "kind": "exercise",
+  "title": "Resolve a quantum boundary",
+  "intro": "A arrives at 0 needing 4. B arrives at 2 needing 1. Quantum 2. Enqueue same-tick arrivals before requeuing an expired job.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:II.13",
+  "id": "II.13",
+  "kind": "exercise",
+  "title": "Reserve time for batch work",
+  "intro": "Two queues remain busy for 20 ticks. Guarantee batch at least 6 ticks while maximizing interactive service. Use a repeated ten-tick window.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:II.14",
+  "id": "II.14",
+  "kind": "exercise",
+  "title": "Prevent queue gaming",
+  "intro": "A job uses one tick, blocks for I/O and returns repeatedly. The top-level cumulative budget is two CPU ticks.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:III.01",
+  "id": "III.01",
+  "kind": "exercise",
+  "title": "Lose exactly one update",
+  "intro": "Two workers increment 10 once each using read, add and write. Produce 11, then repair the schedule to produce 12.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:III.02",
+  "id": "III.02",
+  "kind": "exercise",
+  "title": "Which guarantee failed?",
+  "intro": "Classify three traces. Two workers enter together, an empty region stays closed to everyone, and one eligible worker is bypassed without a bound.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:III.03",
+  "id": "III.03",
+  "kind": "exercise",
+  "title": "Predict Peterson’s winner",
+  "intro": "In a sequentially consistent two-thread model both flags are true. A sets turn to B then B sets turn to A before either tests.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:III.04",
+  "id": "III.04",
+  "kind": "exercise",
+  "title": "Make the claim indivisible",
+  "intro": "A lock starts at zero. Two threads check it then set it to one. Produce a double claim and replace both operations with atomic claims.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:III.05",
+  "id": "III.05",
+  "kind": "exercise",
+  "title": "Count permits in motion",
+  "intro": "A and B take two permits. C and D request entry under FIFO admission. A releases one.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:III.06",
+  "id": "III.06",
+  "kind": "exercise",
+  "title": "Wake does not mean ready",
+  "intro": "Consumer A waits on an empty buffer. Producer inserts and signals. B consumes before A reacquires the monitor.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:III.07",
+  "id": "III.07",
+  "kind": "exercise",
+  "title": "Unstick a full buffer",
+  "intro": "Capacity two. X and Y fill the queue. A producer takes the mutex and waits for space. Explain why the consumer cannot help.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:III.08",
+  "id": "III.08",
+  "kind": "exercise",
+  "title": "Keep a waiting writer visible",
+  "intro": "R1 reads through tick 4. W requests at 1. R2 arrives at 2 and needs four ticks. W needs one tick.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:III.09",
+  "id": "III.09",
+  "kind": "exercise",
+  "title": "Break the dining cycle",
+  "intro": "Five diners each take their left fork before requesting the right. Draw the wait cycle and repair the acquisition rule.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:III.10",
+  "id": "III.10",
+  "kind": "exercise",
+  "title": "When is a cycle enough?",
+  "intro": "A holds X and requests Y. B holds Y and requests X. Start with one instance of each, exclusive resources and no forced release.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:III.11",
+  "id": "III.11",
+  "kind": "exercise",
+  "title": "Price a prevention rule",
+  "intro": "A needs a scanner now and a printer four ticks later. Compare reserving both at tick 0 with ordered acquisition.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:III.12",
+  "id": "III.12",
+  "kind": "exercise",
+  "title": "Refuse a request that fits",
+  "intro": "Five units total. A holds 2, B holds 1 and each may need 4 total. Evaluate B’s request for 1 using a trial allocation.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:III.13",
+  "id": "III.13",
+  "kind": "exercise",
+  "title": "Recover with minimum lost work",
+  "intro": "A holds X and wants Y. B holds Y and wants X. C can finish with unrelated Z. Rollback costs A=8, B=3, C=1.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:IV.01",
+  "id": "IV.01",
+  "kind": "exercise",
+  "title": "Stop the off-by-one read",
+  "intro": "Base 1200, region length 64 bytes. Classify offsets 0, 63 and 64, then translate only legal ones.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:IV.02",
+  "id": "IV.02",
+  "kind": "exercise",
+  "title": "Make the second request fit",
+  "intro": "Separated holes are 300,120,200. Requests arrive as 110 then 250. Compare First Fit and Best Fit with residual reuse.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:IV.03",
+  "id": "IV.03",
+  "kind": "exercise",
+  "title": "Locate the wasted bytes",
+  "intro": "Two holes of 128 MiB surround one movable 64 MiB allocation. Place a 200 MiB contiguous job and compare with fitting 70 into a fixed 100-unit partition.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:IV.04",
+  "id": "IV.04",
+  "kind": "exercise",
+  "title": "Trace one byte",
+  "intro": "With 1024-byte pages, translate logical address 2500 when page 2 maps to frame 7.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:IV.05",
+  "id": "IV.05",
+  "kind": "exercise",
+  "title": "Pay for sparse tables",
+  "intro": "A packed 16-bit address model uses 256-byte pages and four-byte entries. Split the index 4+4. Map only one leaf region.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:IV.06",
+  "id": "IV.06",
+  "kind": "exercise",
+  "title": "Choose the right fault",
+  "intro": "Data has base 4000, length 300 and read/write access. Code has base 8000, length 100 and read only. Test data offset 299 and a write to code offset 12.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:IV.07",
+  "id": "IV.07",
+  "kind": "exercise",
+  "title": "Restart the faulting instruction",
+  "intro": "A legal file-backed page is absent and one free frame exists. Order validation, loading, mapping and retry.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:IV.08",
+  "id": "IV.08",
+  "kind": "exercise",
+  "title": "Find the FIFO anomaly",
+  "intro": "Run references 1,2,3,4,1,2,5,1,2,3,4,5 from empty with three then four frames. Predict the totals first.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:IV.09",
+  "id": "IV.09",
+  "kind": "exercise",
+  "title": "Repair the stale LRU list",
+  "intro": "Use 1,2,3,1,4,1 with three empty frames. A faulty trace evicts page 1 at the arrival of 4.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:IV.10",
+  "id": "IV.10",
+  "kind": "exercise",
+  "title": "Accept multiple optimal victims",
+  "intro": "Frames hold A,B,C. A miss for D is followed by A,C,A. Choose a victim and justify it with next-use positions.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:IV.11",
+  "id": "IV.11",
+  "kind": "exercise",
+  "title": "Trace interference across processes",
+  "intro": "Divide eight frames between A and B with sizes 6 and 18 pages. Then A faults while B owns the globally least-recently-used frame.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:IV.12",
+  "id": "IV.12",
+  "kind": "exercise",
+  "title": "Rescue a thrashing workload",
+  "intro": "Run 1,2,3 twice under LRU. Each reference needs one useful tick and each fault adds ten serial wait ticks.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:IV.13",
+  "id": "IV.13",
+  "kind": "exercise",
+  "title": "Separate delay components",
+  "intro": "A rotating drive runs at 6000 RPM. Mean seek is 4 ms, transfer 1 ms and queued delay 3 ms. Compute mean response under uniform phase.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:IV.14",
+  "id": "IV.14",
+  "kind": "exercise",
+  "title": "Defend a disk route",
+  "intro": "Start at cylinder 50 on 0–99 heading upward. Serve 10,90,60. Compare FCFS, SSTF, SCAN, LOOK and both circular variants.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:V.01",
+  "id": "V.01",
+  "kind": "exercise",
+  "title": "Overwrite or append?",
+  "intro": "An open regular file contains ABC. Seek to byte 1, write X without truncation, then read from the current offset.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:V.02",
+  "id": "V.02",
+  "kind": "exercise",
+  "title": "Find record seven",
+  "intro": "Locate record 7 in a zero-based file of fixed 12-byte records. Compare a sequential scan with direct addressing.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:V.03",
+  "id": "V.03",
+  "kind": "exercise",
+  "title": "Resolve duplicate names",
+  "intro": "Two users want notes.txt. Build a single shared directory and then a two-level tree that lets both use that name.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:V.04",
+  "id": "V.04",
+  "kind": "exercise",
+  "title": "Fix access with minimum rights",
+  "intro": "A group peer needs to open a known 640 file. Its parent directory is owner-only. Other ancestors allow traversal. Keep directory listing disabled for the peer.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:V.05",
+  "id": "V.05",
+  "kind": "exercise",
+  "title": "Explain an unexpected denial",
+  "intro": "Use a toy policy requiring both owner-controlled read permission and clearance at least the document’s label. Reader clearance 1, document label 2.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:V.06",
+  "id": "V.06",
+  "kind": "exercise",
+  "title": "Recover the durable version",
+  "intro": "AB is durable. C sits only in the editor. Arrange application write, buffered acceptance, data writeback and successful file synchronization on the existing file.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:V.07",
+  "id": "V.07",
+  "kind": "exercise",
+  "title": "Break the lookup shortcut",
+  "intro": "Use cat, dog, sun, map in order with a toy first-letter hash and insertion-order chains. Find map then append moon and find it.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:V.08",
+  "id": "V.08",
+  "kind": "exercise",
+  "title": "Grow a file around a blocked neighbor",
+  "intro": "Data occupies blocks 2,3,4. Block 5 is occupied. Only 8 and 9 are free. Grow by one block with relocation disabled.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:V.09",
+  "id": "V.09",
+  "kind": "exercise",
+  "title": "Audit the free list",
+  "intro": "Blocks 0–7 have free set 1,2,3,6. Encode a bitmap with one meaning free. Allocate 1 and 2, then reject a second release of 6.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:V.10",
+  "id": "V.10",
+  "kind": "exercise",
+  "title": "Follow the mount boundary",
+  "intro": "Mount volume A at /media and B at /media/lab. Both contain a notes file at the relevant relative location. Resolve /media/lab/notes.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:V.11",
+  "id": "V.11",
+  "kind": "exercise",
+  "title": "Recover a hidden marker",
+  "intro": "Place marker.txt in an empty prepared guest mount directory and record its contents. Mount the approved volume. Diagnose why the marker disappears.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "exercise:V.12",
+  "id": "V.12",
+  "kind": "exercise",
+  "title": "Identify the true copy",
+  "intro": "Create a hard link, an independent copy and a symbolic link to the original pathname on one test volume. Append in place and remove the original name.",
+  "steps": [],
+  "related": [],
+  "aliases": []
+ },
+ {
+  "key": "lesson:S01",
+  "id": "S01",
+  "kind": "lesson",
+  "title": "Meet the computer",
+  "intro": "What survives when the computer loses power?",
+  "steps": [
+   {
+    "key": "lesson:S01:s01",
+    "title": "Meet the machine",
+    "prompt": "Select the keyboard, then the display.",
+    "feedback": "Input and output labels follow the selected device."
+   },
+   {
+    "key": "lesson:S01:s02",
+    "title": "One key becomes a letter",
+    "prompt": "Type A or B.",
+    "feedback": "The matching letter appears at the cursor. The saved file is still empty."
+   },
+   {
+    "key": "lesson:S01:s03",
+    "title": "Follow an instruction",
+    "prompt": "Step through inserting A.",
+    "feedback": "The code is 65. The cursor advances one place."
+   },
+   {
+    "key": "lesson:S01:s04",
+    "title": "Find the working copy",
+    "prompt": "Append B.",
+    "feedback": "The buffer says AB. The drive still shows an empty file."
+   },
+   {
+    "key": "lesson:S01:s05",
+    "title": "Save a version",
+    "prompt": "Commit AB, then append C without saving.",
+    "feedback": "RAM shows ABC and storage shows AB."
+   },
+   {
+    "key": "lesson:S01:s06",
+    "title": "Cut the power",
+    "prompt": "Choose whether to commit C before power loss.",
+    "feedback": "The file reopens as AB or ABC according to the last durable version."
+   },
+   {
+    "key": "lesson:S01:s07",
+    "title": "Predict",
+    "prompt": "What if you save only A, then type BC?",
+    "feedback": "Only A returns after the modeled power loss."
+   },
+   {
+    "key": "lesson:S01:s08",
+    "title": "Recap",
+    "prompt": "What survives when the computer loses power? Select the evidence and explain it.",
+    "feedback": "Only the version that reached durable storage survives in this model."
+   }
+  ],
+  "related": [
+   "play:P01"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:S02",
+  "id": "S02",
+  "kind": "lesson",
+  "title": "Data, sizes and addresses",
+  "intro": "Which chunk contains byte 1024?",
+  "steps": [
+   {
+    "key": "lesson:S02:s01",
+    "title": "Build a byte",
+    "prompt": "Enable 8 and 1.",
+    "feedback": "00001001 equals 9."
+   },
+   {
+    "key": "lesson:S02:s02",
+    "title": "Read hexadecimal",
+    "prompt": "Set 1111 0000.",
+    "feedback": "Hex F0 equals decimal 240."
+   },
+   {
+    "key": "lesson:S02:s03",
+    "title": "Compare units",
+    "prompt": "Choose 1 kB and 1 KiB.",
+    "feedback": "1000 versus 1024 bytes."
+   },
+   {
+    "key": "lesson:S02:s04",
+    "title": "Number the slots",
+    "prompt": "Select the last byte of 4 KiB.",
+    "feedback": "Address 4095 lights."
+   },
+   {
+    "key": "lesson:S02:s05",
+    "title": "Cross a boundary",
+    "prompt": "Move from 1023 to 1024.",
+    "feedback": "Chunk changes from 0 to 1 and offset resets to 0."
+   },
+   {
+    "key": "lesson:S02:s06",
+    "title": "Predict",
+    "prompt": "Which chunk contains byte 3071?",
+    "feedback": "Chunk 2, offset 1023."
+   },
+   {
+    "key": "lesson:S02:s07",
+    "title": "Recap",
+    "prompt": "Which chunk contains byte 1024? Select the evidence and explain it.",
+    "feedback": "Chunk 1 starts at byte 1024 because chunk 0 ends at 1023."
+   }
+  ],
+  "related": [
+   "play:P11"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:S03",
+  "id": "S03",
+  "kind": "lesson",
+  "title": "From code to a running program",
+  "intro": "Can two running instances come from one file?",
+  "steps": [
+   {
+    "key": "lesson:S03:s01",
+    "title": "Write a program",
+    "prompt": "Change the printed word.",
+    "feedback": "Source changes, old executable stays unchanged."
+   },
+   {
+    "key": "lesson:S03:s02",
+    "title": "Compile it",
+    "prompt": "Build with a missing quote, then repair it.",
+    "feedback": "Diagnostic followed by a new executable."
+   },
+   {
+    "key": "lesson:S03:s03",
+    "title": "Launch it",
+    "prompt": "Start the toy editor.",
+    "feedback": "One running instance with an ID appears."
+   },
+   {
+    "key": "lesson:S03:s04",
+    "title": "Launch again",
+    "prompt": "Open a second independent instance.",
+    "feedback": "Two IDs, one executable."
+   },
+   {
+    "key": "lesson:S03:s05",
+    "title": "Follow a thread",
+    "prompt": "Pause one thread.",
+    "feedback": "Only the other marker advances."
+   },
+   {
+    "key": "lesson:S03:s06",
+    "title": "Predict",
+    "prompt": "Close one of three independent instances. How many remain?",
+    "feedback": "Two processes and the executable file remain."
+   },
+   {
+    "key": "lesson:S03:s07",
+    "title": "Recap",
+    "prompt": "Can two running instances come from one file? Select the evidence and explain it.",
+    "feedback": "Yes. Each launch in this model creates its own process and execution state."
+   }
+  ],
+  "related": [
+   "play:P04",
+   "lab:L04"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:S04",
+  "id": "S04",
+  "kind": "lesson",
+  "title": "How to read a trace",
+  "intro": "Can tasks overlap without running at the same instant?",
+  "steps": [
+   {
+    "key": "lesson:S04:s01",
+    "title": "Read a clock",
+    "prompt": "Step from 2 to 3.",
+    "feedback": "One tick elapsed."
+   },
+   {
+    "key": "lesson:S04:s02",
+    "title": "Join a queue",
+    "prompt": "Swap arrival order.",
+    "feedback": "The first arrival reaches the head."
+   },
+   {
+    "key": "lesson:S04:s03",
+    "title": "Read a timeline",
+    "prompt": "Use lengths 2 and 3.",
+    "feedback": "Finish ticks 2 and 5."
+   },
+   {
+    "key": "lesson:S04:s04",
+    "title": "Interleave work",
+    "prompt": "Run three ticks with A first.",
+    "feedback": "A finishes, B has two ticks left."
+   },
+   {
+    "key": "lesson:S04:s05",
+    "title": "Add a core",
+    "prompt": "Run both independent jobs from zero.",
+    "feedback": "Makespan falls from 5 to 3 without overhead."
+   },
+   {
+    "key": "lesson:S04:s06",
+    "title": "Predict",
+    "prompt": "Run three independent 2-tick jobs on two cores.",
+    "feedback": "Two finish at tick 2 and the last at tick 4."
+   },
+   {
+    "key": "lesson:S04:s07",
+    "title": "Recap",
+    "prompt": "Can tasks overlap without running at the same instant? Select the evidence and explain it.",
+    "feedback": "Yes. One core can interleave tasks over time."
+   }
+  ],
+  "related": [
+   "play:P05"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:S05",
+  "id": "S05",
+  "kind": "lesson",
+  "title": "Files and paths",
+  "intro": "Why can the same filename open different files?",
+  "steps": [
+   {
+    "key": "lesson:S05:s01",
+    "title": "Meet the root",
+    "prompt": "Expand home and student.",
+    "feedback": "The path becomes /home/student."
+   },
+   {
+    "key": "lesson:S05:s02",
+    "title": "Locate a document",
+    "prompt": "Choose work or personal.",
+    "feedback": "Distinct absolute paths appear."
+   },
+   {
+    "key": "lesson:S05:s03",
+    "title": "Walk a relative path",
+    "prompt": "Open work/notes.txt.",
+    "feedback": "The work file opens."
+   },
+   {
+    "key": "lesson:S05:s04",
+    "title": "Change the starting point",
+    "prompt": "Enter personal and open notes.txt.",
+    "feedback": "The personal copy opens."
+   },
+   {
+    "key": "lesson:S05:s05",
+    "title": "Go up a level",
+    "prompt": "Try ../work/notes.txt from personal.",
+    "feedback": "The same work file is reached."
+   },
+   {
+    "key": "lesson:S05:s06",
+    "title": "Predict",
+    "prompt": "From personal, how do you reach its sibling work?",
+    "feedback": "Move up one level with .. then enter work."
+   },
+   {
+    "key": "lesson:S05:s07",
+    "title": "Recap",
+    "prompt": "Why can the same filename open different files? Select the evidence and explain it.",
+    "feedback": "Relative paths start at the working directory."
+   }
+  ],
+  "related": [
+   "play:P14",
+   "lab:L11"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:S06",
+  "id": "S06",
+  "kind": "lesson",
+  "title": "Terminal survival guide",
+  "intro": "Does silence mean a command failed?",
+  "steps": [
+   {
+    "key": "lesson:S06:s01",
+    "title": "Find your position",
+    "prompt": "Run pwd.",
+    "feedback": "Linux prints the actual working directory."
+   },
+   {
+    "key": "lesson:S06:s02",
+    "title": "Keep a name together",
+    "prompt": "Compare quoted and unquoted two-word names.",
+    "feedback": "One argument versus two."
+   },
+   {
+    "key": "lesson:S06:s03",
+    "title": "Create a folder",
+    "prompt": "Run mkdir lab in a fresh workspace.",
+    "feedback": "Normally no stdout and status 0."
+   },
+   {
+    "key": "lesson:S06:s04",
+    "title": "Read an error",
+    "prompt": "Repeat mkdir lab.",
+    "feedback": "Existing directory diagnostic and nonzero status."
+   },
+   {
+    "key": "lesson:S06:s05",
+    "title": "Connect commands",
+    "prompt": "Pipe two ASCII letters without a newline.",
+    "feedback": "Count 2. Redirect it to a file and inspect it."
+   },
+   {
+    "key": "lesson:S06:s06",
+    "title": "Predict",
+    "prompt": "Does an empty stdout prove failure?",
+    "feedback": "No. Inspect the exit status and resulting directory."
+   },
+   {
+    "key": "lesson:S06:s07",
+    "title": "Recap",
+    "prompt": "Does silence mean a command failed? Select the evidence and explain it.",
+    "feedback": "A successful command can print nothing. Check status and resulting state."
+   }
+  ],
+  "related": [
+   "play:P02",
+   "lab:L01",
+   "lab:L02"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:S07",
+  "id": "S07",
+  "kind": "lesson",
+  "title": "C for the OS lab",
+  "intro": "How can a C loop total CPU bursts?",
+  "steps": [
+   {
+    "key": "lesson:S07:s01",
+    "title": "Read the array",
+    "prompt": "Set bursts to 2, 3, 4.",
+    "feedback": "Length 3, indices 0–2."
+   },
+   {
+    "key": "lesson:S07:s02",
+    "title": "Follow a pointer",
+    "prompt": "Advance by one int.",
+    "feedback": "The pointed value becomes 3."
+   },
+   {
+    "key": "lesson:S07:s03",
+    "title": "Run the loop",
+    "prompt": "Step through all three values.",
+    "feedback": "Totals 2, 5, 9."
+   },
+   {
+    "key": "lesson:S07:s04",
+    "title": "Call a function",
+    "prompt": "Pass length 2 instead of 3.",
+    "feedback": "The returned sum changes to 5."
+   },
+   {
+    "key": "lesson:S07:s05",
+    "title": "Build and check",
+    "prompt": "Restore the semicolon and compile the stdio example.",
+    "feedback": "Prints 9 for the full array. A successful main returns 0."
+   },
+   {
+    "key": "lesson:S07:s06",
+    "title": "Predict",
+    "prompt": "Replace the middle burst with 8. What is the new total?",
+    "feedback": "2 + 8 + 4 = 14."
+   },
+   {
+    "key": "lesson:S07:s07",
+    "title": "Recap",
+    "prompt": "How can a C loop total CPU bursts? Select the evidence and explain it.",
+    "feedback": "Visit every valid array index once and accumulate each value."
+   }
+  ],
+  "related": [
+   "play:P04",
+   "lab:L04"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:S08",
+  "id": "S08",
+  "kind": "lesson",
+  "title": "Running a fair experiment",
+  "intro": "How do you know which change caused a result?",
+  "steps": [
+   {
+    "key": "lesson:S08:s01",
+    "title": "Choose evidence",
+    "prompt": "Select a model or Linux trace.",
+    "feedback": "Ticks and measured time carry separate labels."
+   },
+   {
+    "key": "lesson:S08:s02",
+    "title": "Save a baseline",
+    "prompt": "Run on one core.",
+    "feedback": "Finish at tick 6."
+   },
+   {
+    "key": "lesson:S08:s03",
+    "title": "Change one variable",
+    "prompt": "Use two cores with identical jobs.",
+    "feedback": "Finish at tick 4 with no overhead."
+   },
+   {
+    "key": "lesson:S08:s04",
+    "title": "Spot a bad comparison",
+    "prompt": "Also change job length.",
+    "feedback": "Two changed fields appear. The comparison is confounded."
+   },
+   {
+    "key": "lesson:S08:s05",
+    "title": "Repeat and record",
+    "prompt": "Restore the original jobs, repeat and export.",
+    "feedback": "The same model trace reproduces with inputs and assumptions."
+   },
+   {
+    "key": "lesson:S08:s06",
+    "title": "Predict",
+    "prompt": "Try four 2-tick jobs on two cores. Which baseline is fair?",
+    "feedback": "Use those same four jobs on one core. Compare 4 with 8 ticks."
+   },
+   {
+    "key": "lesson:S08:s07",
+    "title": "Recap",
+    "prompt": "How do you know which change caused a result? Select the evidence and explain it.",
+    "feedback": "Hold the workload and other settings fixed, then compare one change."
+   }
+  ],
+  "related": [
+   "play:P05"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:I.01",
+  "id": "I.01",
+  "kind": "lesson",
+  "title": "Introduction and purpose",
+  "intro": "Why does an editor ask the OS to open a file?",
+  "steps": [
+   {
+    "key": "lesson:I.01:s01",
+    "title": "Meet the OS",
+    "prompt": "Choose editor or player.",
+    "feedback": "Both depend on shared services."
+   },
+   {
+    "key": "lesson:I.01:s02",
+    "title": "Ask for a file",
+    "prompt": "Select notes.txt.",
+    "feedback": "The request carries a name and operation."
+   },
+   {
+    "key": "lesson:I.01:s03",
+    "title": "Resolve the path",
+    "prompt": "Choose a missing name.",
+    "feedback": "Lookup stops with a missing-file result."
+   },
+   {
+    "key": "lesson:I.01:s04",
+    "title": "Check permission",
+    "prompt": "Select a permitted user.",
+    "feedback": "Read access is granted."
+   },
+   {
+    "key": "lesson:I.01:s05",
+    "title": "Collect the bytes",
+    "prompt": "Read an uncached file.",
+    "feedback": "A storage read precedes delivery."
+   },
+   {
+    "key": "lesson:I.01:s06",
+    "title": "Return the result",
+    "prompt": "Repeat with a valid cached copy.",
+    "feedback": "Same contents, no second data-block read in the model."
+   },
+   {
+    "key": "lesson:I.01:s07",
+    "title": "Predict",
+    "prompt": "Which happens first for a nonexistent filename, reading its contents or finding the name?",
+    "feedback": "Lookup fails. No file contents are read."
+   },
+   {
+    "key": "lesson:I.01:s08",
+    "title": "Recap",
+    "prompt": "Why does an editor ask the OS to open a file? Select the evidence and explain it.",
+    "feedback": "The OS resolves the name, checks access and coordinates storage."
+   }
+  ],
+  "related": [
+   "play:P01",
+   "exercise:I.01"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:I.02",
+  "id": "I.02",
+  "kind": "lesson",
+  "title": "Computer system organization",
+  "intro": "Who moves the bytes during DMA?",
+  "steps": [
+   {
+    "key": "lesson:I.02:s01",
+    "title": "Map the board",
+    "prompt": "Select the disk.",
+    "feedback": "Its controller and bus route light."
+   },
+   {
+    "key": "lesson:I.02:s02",
+    "title": "Issue a request",
+    "prompt": "Choose four blocks.",
+    "feedback": "Pending count becomes 4."
+   },
+   {
+    "key": "lesson:I.02:s03",
+    "title": "Copy with the CPU",
+    "prompt": "Double the transfer.",
+    "feedback": "Model copy count rises from 4 to 8."
+   },
+   {
+    "key": "lesson:I.02:s04",
+    "title": "Switch to DMA",
+    "prompt": "Replay eight blocks.",
+    "feedback": "Eight blocks arrive without CPU payload copies."
+   },
+   {
+    "key": "lesson:I.02:s05",
+    "title": "Finish the transfer",
+    "prompt": "Choose one interrupt per batch.",
+    "feedback": "One completion follows the eight transfers."
+   },
+   {
+    "key": "lesson:I.02:s06",
+    "title": "Predict",
+    "prompt": "How many completion interrupts for 16 blocks in four equal batches?",
+    "feedback": "Four with one completion interrupt per batch."
+   },
+   {
+    "key": "lesson:I.02:s07",
+    "title": "Recap",
+    "prompt": "Who moves the bytes during DMA? Select the evidence and explain it.",
+    "feedback": "The controller transfers data to memory after CPU setup."
+   }
+  ],
+  "related": [
+   "play:P01",
+   "exercise:I.02"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:I.03",
+  "id": "I.03",
+  "kind": "lesson",
+  "title": "Computer system architecture",
+  "intro": "When will extra cores help?",
+  "steps": [
+   {
+    "key": "lesson:I.03:s01",
+    "title": "Open the package",
+    "prompt": "Select one or two cores.",
+    "feedback": "Execution lanes match core count."
+   },
+   {
+    "key": "lesson:I.03:s02",
+    "title": "Compare packages",
+    "prompt": "Move two cores to separate packages.",
+    "feedback": "Two packages, two cores total."
+   },
+   {
+    "key": "lesson:I.03:s03",
+    "title": "Schedule independent work",
+    "prompt": "Choose 1, 2 or 4 cores.",
+    "feedback": "Finish at 8, 4 or 2 with no overhead."
+   },
+   {
+    "key": "lesson:I.03:s04",
+    "title": "Add dependencies",
+    "prompt": "Chain all four jobs.",
+    "feedback": "Four cores still take 8 ticks."
+   },
+   {
+    "key": "lesson:I.03:s05",
+    "title": "Compare a cluster",
+    "prompt": "Add two ticks of network delay.",
+    "feedback": "A dependent remote start shifts two ticks later."
+   },
+   {
+    "key": "lesson:I.03:s06",
+    "title": "Predict",
+    "prompt": "Try five independent 2-tick tasks on two cores.",
+    "feedback": "Three waves take six ticks."
+   },
+   {
+    "key": "lesson:I.03:s07",
+    "title": "Recap",
+    "prompt": "When will extra cores help? Select the evidence and explain it.",
+    "feedback": "Independent runnable work can use them. A dependency chain still runs in order."
+   }
+  ],
+  "related": [
+   "play:P01",
+   "exercise:I.03"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:I.04",
+  "id": "I.04",
+  "kind": "lesson",
+  "title": "OS operations",
+  "intro": "Does entering the kernel always switch processes?",
+  "steps": [
+   {
+    "key": "lesson:I.04:s01",
+    "title": "Start in user mode",
+    "prompt": "Select process A.",
+    "feedback": "User mode and A light."
+   },
+   {
+    "key": "lesson:I.04:s02",
+    "title": "Interrupt the CPU",
+    "prompt": "Inject after instruction 3.",
+    "feedback": "The next resume position is 4 in this model."
+   },
+   {
+    "key": "lesson:I.04:s03",
+    "title": "Save state",
+    "prompt": "Inspect the frame.",
+    "feedback": "Saved instruction position remains 4."
+   },
+   {
+    "key": "lesson:I.04:s04",
+    "title": "Find a handler",
+    "prompt": "Choose timer instead of keyboard.",
+    "feedback": "The handler changes."
+   },
+   {
+    "key": "lesson:I.04:s05",
+    "title": "Compare a trap",
+    "prompt": "Choose a system call.",
+    "feedback": "The running program initiated this event."
+   },
+   {
+    "key": "lesson:I.04:s06",
+    "title": "Resume",
+    "prompt": "Choose no reschedule.",
+    "feedback": "A resumes in user mode at the saved position."
+   },
+   {
+    "key": "lesson:I.04:s07",
+    "title": "Predict",
+    "prompt": "Interrupt immediately after instruction 8 in the sequential example.",
+    "feedback": "Resume at 9 if no reschedule or control-flow change occurs."
+   },
+   {
+    "key": "lesson:I.04:s08",
+    "title": "Recap",
+    "prompt": "Does entering the kernel always switch processes? Select the evidence and explain it.",
+    "feedback": "No. A handler can return to the same interrupted process."
+   }
+  ],
+  "related": [
+   "play:P01",
+   "exercise:I.04"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:I.05",
+  "id": "I.05",
+  "kind": "lesson",
+  "title": "Resource management",
+  "intro": "Can the OS grant every request immediately?",
+  "steps": [
+   {
+    "key": "lesson:I.05:s01",
+    "title": "Count resources",
+    "prompt": "Set capacity to 8.",
+    "feedback": "Free 8, allocated 0."
+   },
+   {
+    "key": "lesson:I.05:s02",
+    "title": "Grant a request",
+    "prompt": "Request 6.",
+    "feedback": "Free 2, allocated 6."
+   },
+   {
+    "key": "lesson:I.05:s03",
+    "title": "Compete",
+    "prompt": "Request 4.",
+    "feedback": "Shortfall 2. No partial grant."
+   },
+   {
+    "key": "lesson:I.05:s04",
+    "title": "Release",
+    "prompt": "Release 2.",
+    "feedback": "Allocations 4 and 4, free 0."
+   },
+   {
+    "key": "lesson:I.05:s05",
+    "title": "Share CPU time",
+    "prompt": "Give the editor 60 percent.",
+    "feedback": "Six CPU ticks versus four. RAM stays unchanged."
+   },
+   {
+    "key": "lesson:I.05:s06",
+    "title": "Predict",
+    "prompt": "Grant 5 of 8 units. How many must return before a 6-unit request fits?",
+    "feedback": "Three more must return."
+   },
+   {
+    "key": "lesson:I.05:s07",
+    "title": "Recap",
+    "prompt": "Can the OS grant every request immediately? Select the evidence and explain it.",
+    "feedback": "Under the fixed no-swap policy a request waits until enough memory is free."
+   }
+  ],
+  "related": [
+   "play:P01",
+   "exercise:I.05"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:I.06",
+  "id": "I.06",
+  "kind": "lesson",
+  "title": "Security and protection",
+  "intro": "Does a valid login grant access to every file?",
+  "steps": [
+   {
+    "key": "lesson:I.06:s01",
+    "title": "Identify the caller",
+    "prompt": "Switch owner to peer.",
+    "feedback": "The applicable permission class changes."
+   },
+   {
+    "key": "lesson:I.06:s02",
+    "title": "Read the bits",
+    "prompt": "Set 600.",
+    "feedback": "Owner read/write only."
+   },
+   {
+    "key": "lesson:I.06:s03",
+    "title": "Try a read",
+    "prompt": "Read as an ordinary peer.",
+    "feedback": "Permission denied in the prepared directory."
+   },
+   {
+    "key": "lesson:I.06:s04",
+    "title": "Share carefully",
+    "prompt": "Set 644 and retry.",
+    "feedback": "Peer reads the contents."
+   },
+   {
+    "key": "lesson:I.06:s05",
+    "title": "Test a write",
+    "prompt": "Try appending as the peer.",
+    "feedback": "Access denied. Original bytes remain."
+   },
+   {
+    "key": "lesson:I.06:s06",
+    "title": "Predict",
+    "prompt": "Try 640 as an ordinary peer outside the owning group.",
+    "feedback": "No read access through the other bits."
+   },
+   {
+    "key": "lesson:I.06:s07",
+    "title": "Recap",
+    "prompt": "Does a valid login grant access to every file? Select the evidence and explain it.",
+    "feedback": "Authentication identifies a user. Authorization checks the requested action."
+   }
+  ],
+  "related": [
+   "play:P15",
+   "exercise:I.06"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:I.07",
+  "id": "I.07",
+  "kind": "lesson",
+  "title": "Virtualization",
+  "intro": "Does pausing a guest free its memory?",
+  "steps": [
+   {
+    "key": "lesson:I.07:s01",
+    "title": "Reserve the host",
+    "prompt": "Reserve 2 of 8 GiB.",
+    "feedback": "6 GiB available for guests."
+   },
+   {
+    "key": "lesson:I.07:s02",
+    "title": "Start a guest",
+    "prompt": "Assign 4 GiB.",
+    "feedback": "2 GiB remain."
+   },
+   {
+    "key": "lesson:I.07:s03",
+    "title": "Add a neighbor",
+    "prompt": "Ask for 3 GiB without overcommit.",
+    "feedback": "Shortfall 1 GiB."
+   },
+   {
+    "key": "lesson:I.07:s04",
+    "title": "Resize",
+    "prompt": "Request 2 GiB.",
+    "feedback": "Both fit."
+   },
+   {
+    "key": "lesson:I.07:s05",
+    "title": "Pause and inspect",
+    "prompt": "Pause then release that guest completely.",
+    "feedback": "Pause returns 0 GiB. Release returns 2 GiB."
+   },
+   {
+    "key": "lesson:I.07:s06",
+    "title": "Predict",
+    "prompt": "Can a 3 GiB guest fit beside a 4 GiB guest on a 10 GiB host with 2 reserved?",
+    "feedback": "Yes. One GiB remains."
+   },
+   {
+    "key": "lesson:I.07:s07",
+    "title": "Recap",
+    "prompt": "Does pausing a guest free its memory? Select the evidence and explain it.",
+    "feedback": "In this fixed-reservation model pausing stops execution but retains RAM."
+   }
+  ],
+  "related": [
+   "play:P03",
+   "lab:L12",
+   "exercise:I.07"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:I.08",
+  "id": "I.08",
+  "kind": "lesson",
+  "title": "Computing environments",
+  "intro": "Why might a file open offline yesterday but fail today?",
+  "steps": [
+   {
+    "key": "lesson:I.08:s01",
+    "title": "Read locally",
+    "prompt": "Disconnect the network.",
+    "feedback": "Local file still opens."
+   },
+   {
+    "key": "lesson:I.08:s02",
+    "title": "Use a mobile copy",
+    "prompt": "Edit the remote original.",
+    "feedback": "The local version is now older."
+   },
+   {
+    "key": "lesson:I.08:s03",
+    "title": "Contact a server",
+    "prompt": "Increase round-trip delay by 50 ms.",
+    "feedback": "One uncached round trip adds 50 modeled ms."
+   },
+   {
+    "key": "lesson:I.08:s04",
+    "title": "Compare peers",
+    "prompt": "Take the only source offline.",
+    "feedback": "No uncached copy is available."
+   },
+   {
+    "key": "lesson:I.08:s05",
+    "title": "Try a cloud replica",
+    "prompt": "Disable the first replica.",
+    "feedback": "A reachable synchronized replica serves the file."
+   },
+   {
+    "key": "lesson:I.08:s06",
+    "title": "Predict",
+    "prompt": "Can an offline cached read prove that a document is current?",
+    "feedback": "No. A remote edit may have occurred."
+   },
+   {
+    "key": "lesson:I.08:s07",
+    "title": "Recap",
+    "prompt": "Why might a file open offline yesterday but fail today? Select the evidence and explain it.",
+    "feedback": "A usable local copy may have existed yesterday."
+   }
+  ],
+  "related": [
+   "play:P03",
+   "exercise:I.08"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:I.09",
+  "id": "I.09",
+  "kind": "lesson",
+  "title": "OS services",
+  "intro": "Can a print request succeed before paper comes out?",
+  "steps": [
+   {
+    "key": "lesson:I.09:s01",
+    "title": "Choose a service",
+    "prompt": "Select launch, open or send.",
+    "feedback": "Execution, file or communication service lights."
+   },
+   {
+    "key": "lesson:I.09:s02",
+    "title": "Check the caller",
+    "prompt": "Deny print access.",
+    "feedback": "Nothing enters the queue."
+   },
+   {
+    "key": "lesson:I.09:s03",
+    "title": "Queue a job",
+    "prompt": "Submit two allowed jobs.",
+    "feedback": "Two queued IDs appear."
+   },
+   {
+    "key": "lesson:I.09:s04",
+    "title": "Disconnect the printer",
+    "prompt": "Set offline before printing.",
+    "feedback": "Jobs remain accepted but unfinished."
+   },
+   {
+    "key": "lesson:I.09:s05",
+    "title": "Resume and account",
+    "prompt": "Reconnect and finish one.",
+    "feedback": "One completion, one pending and a usage record."
+   },
+   {
+    "key": "lesson:I.09:s06",
+    "title": "Predict",
+    "prompt": "If three queued jobs are accepted and two finish, what remains?",
+    "feedback": "One pending job assuming no cancellations."
+   },
+   {
+    "key": "lesson:I.09:s07",
+    "title": "Recap",
+    "prompt": "Can a print request succeed before paper comes out? Select the evidence and explain it.",
+    "feedback": "The spooler can accept the job before a device finishes it."
+   }
+  ],
+  "related": [
+   "play:P02",
+   "lab:L01",
+   "exercise:I.09"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:I.10",
+  "id": "I.10",
+  "kind": "lesson",
+  "title": "User and OS interface",
+  "intro": "Can two interfaces change the same folder?",
+  "steps": [
+   {
+    "key": "lesson:I.10:s01",
+    "title": "Find the workspace",
+    "prompt": "Run pwd.",
+    "feedback": "The current directory matches the selected workspace."
+   },
+   {
+    "key": "lesson:I.10:s02",
+    "title": "Create visually",
+    "prompt": "Create OS through the file explorer.",
+    "feedback": "A fresh listing contains OS."
+   },
+   {
+    "key": "lesson:I.10:s03",
+    "title": "Use the shell",
+    "prompt": "Run touch OS/notes.txt.",
+    "feedback": "An empty file appears."
+   },
+   {
+    "key": "lesson:I.10:s04",
+    "title": "Rename",
+    "prompt": "Rename through the GUI.",
+    "feedback": "The next shell listing shows the new name."
+   },
+   {
+    "key": "lesson:I.10:s05",
+    "title": "Try a duplicate",
+    "prompt": "Run mkdir OS.",
+    "feedback": "A nonzero exit status accompanies an unchanged tree."
+   },
+   {
+    "key": "lesson:I.10:s06",
+    "title": "Predict",
+    "prompt": "Rename a file in the terminal. What should the explorer show after refresh?",
+    "feedback": "The new name replaces the old one in the same folder."
+   },
+   {
+    "key": "lesson:I.10:s07",
+    "title": "Recap",
+    "prompt": "Can two interfaces change the same folder? Select the evidence and explain it.",
+    "feedback": "The GUI and shell operate on the same underlying directory."
+   }
+  ],
+  "related": [
+   "play:P02",
+   "lab:L01",
+   "lab:L02",
+   "lab:L03",
+   "exercise:I.10"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:I.11",
+  "id": "I.11",
+  "kind": "lesson",
+  "title": "System calls",
+  "intro": "What changes after a successful exec?",
+  "steps": [
+   {
+    "key": "lesson:I.11:s01",
+    "title": "Follow a call",
+    "prompt": "Select getpid.",
+    "feedback": "The process reports its actual ID."
+   },
+   {
+    "key": "lesson:I.11:s02",
+    "title": "Cross the boundary",
+    "prompt": "Choose opendir then readdir.",
+    "feedback": "Directory names appear. Buffered entries need not cause individual kernel calls."
+   },
+   {
+    "key": "lesson:I.11:s03",
+    "title": "Create a child",
+    "prompt": "Run fork in the lab.",
+    "feedback": "Child sees zero, parent sees child PID on success."
+   },
+   {
+    "key": "lesson:I.11:s04",
+    "title": "Replace the image",
+    "prompt": "Run a valid exec example.",
+    "feedback": "PID persists. Old code after exec does not run."
+   },
+   {
+    "key": "lesson:I.11:s05",
+    "title": "Trigger failure",
+    "prompt": "Choose a missing executable.",
+    "feedback": "exec returns an error to the old program."
+   },
+   {
+    "key": "lesson:I.11:s06",
+    "title": "Collect status",
+    "prompt": "Choose exit status 7.",
+    "feedback": "Parent decodes 7 after termination."
+   },
+   {
+    "key": "lesson:I.11:s07",
+    "title": "Predict",
+    "prompt": "Does a child get another PID when it replaces its image?",
+    "feedback": "No. Only a new process creation would explain a new process identity here."
+   },
+   {
+    "key": "lesson:I.11:s08",
+    "title": "Recap",
+    "prompt": "What changes after a successful exec? Select the evidence and explain it.",
+    "feedback": "The program image changes while the process ID stays the same."
+   }
+  ],
+  "related": [
+   "play:P04",
+   "lab:L04",
+   "exercise:I.11"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:I.12",
+  "id": "I.12",
+  "kind": "lesson",
+  "title": "Linkers and loaders",
+  "intro": "Why can compilation succeed while the program still fails to run?",
+  "steps": [
+   {
+    "key": "lesson:I.12:s01",
+    "title": "Split the source",
+    "prompt": "Call a declared helper.",
+    "feedback": "The call needs a definition."
+   },
+   {
+    "key": "lesson:I.12:s02",
+    "title": "Compile separately",
+    "prompt": "Compile both source files.",
+    "feedback": "Two objects appear."
+   },
+   {
+    "key": "lesson:I.12:s03",
+    "title": "Remove a dependency",
+    "prompt": "Link only main.o.",
+    "feedback": "The linker reports an unresolved helper."
+   },
+   {
+    "key": "lesson:I.12:s04",
+    "title": "Resolve the symbol",
+    "prompt": "Link both objects.",
+    "feedback": "An executable appears."
+   },
+   {
+    "key": "lesson:I.12:s05",
+    "title": "Load the image",
+    "prompt": "Choose a prepared missing-library case.",
+    "feedback": "The dynamic loader reports the missing dependency."
+   },
+   {
+    "key": "lesson:I.12:s06",
+    "title": "Enter the program",
+    "prompt": "Restore the library.",
+    "feedback": "The expected greeting prints."
+   },
+   {
+    "key": "lesson:I.12:s07",
+    "title": "Predict",
+    "prompt": "Compilation succeeded but a required symbol is undefined. Which stage should you inspect?",
+    "feedback": "Linking. Check the defining object or library."
+   },
+   {
+    "key": "lesson:I.12:s08",
+    "title": "Recap",
+    "prompt": "Why can compilation succeed while the program still fails to run? Select the evidence and explain it.",
+    "feedback": "Linking and loading have separate dependencies."
+   }
+  ],
+  "related": [
+   "play:P03",
+   "exercise:I.12"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:I.13",
+  "id": "I.13",
+  "kind": "lesson",
+  "title": "OS structure",
+  "intro": "Does every logical layer require a mode switch?",
+  "steps": [
+   {
+    "key": "lesson:I.13:s01",
+    "title": "Follow a read",
+    "prompt": "Select monolithic.",
+    "feedback": "The model shows internal calls after entry."
+   },
+   {
+    "key": "lesson:I.13:s02",
+    "title": "Stack layers",
+    "prompt": "Trace the same read.",
+    "feedback": "Layer calls increase without mandatory mode switches."
+   },
+   {
+    "key": "lesson:I.13:s03",
+    "title": "Move a service",
+    "prompt": "Select microkernel.",
+    "feedback": "Request and reply messages appear."
+   },
+   {
+    "key": "lesson:I.13:s04",
+    "title": "Add a module",
+    "prompt": "Toggle a modeled module.",
+    "feedback": "Functionality changes within kernel space."
+   },
+   {
+    "key": "lesson:I.13:s05",
+    "title": "Compare designs",
+    "prompt": "Move one service in the model.",
+    "feedback": "The boundary count changes. This alone cannot rank performance."
+   },
+   {
+    "key": "lesson:I.13:s06",
+    "title": "Predict",
+    "prompt": "Do four logical layers guarantee four privilege transitions?",
+    "feedback": "No. Several layers may execute within one privilege level."
+   },
+   {
+    "key": "lesson:I.13:s07",
+    "title": "Recap",
+    "prompt": "Does every logical layer require a mode switch? Select the evidence and explain it.",
+    "feedback": "Layers can share a privilege level and address space."
+   }
+  ],
+  "related": [
+   "play:P03",
+   "exercise:I.13"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:I.14",
+  "id": "I.14",
+  "kind": "lesson",
+  "title": "Building an OS",
+  "intro": "Can a valid kernel image still fail to start the system?",
+  "steps": [
+   {
+    "key": "lesson:I.14:s01",
+    "title": "Choose hardware",
+    "prompt": "Select the boot disk.",
+    "feedback": "The required driver is named."
+   },
+   {
+    "key": "lesson:I.14:s02",
+    "title": "Configure",
+    "prompt": "Choose built-in or module.",
+    "feedback": "The driver belongs to the image or a separate artifact."
+   },
+   {
+    "key": "lesson:I.14:s03",
+    "title": "Compile",
+    "prompt": "Change one configured component.",
+    "feedback": "Affected build targets highlight."
+   },
+   {
+    "key": "lesson:I.14:s04",
+    "title": "Link and package",
+    "prompt": "Leave a required module out of early userspace.",
+    "feedback": "The build can finish with a boot dependency warning."
+   },
+   {
+    "key": "lesson:I.14:s05",
+    "title": "Check readiness",
+    "prompt": "Include the module and its dependencies.",
+    "feedback": "The modeled early storage path becomes available."
+   },
+   {
+    "key": "lesson:I.14:s06",
+    "title": "Predict",
+    "prompt": "A driver exists only on the inaccessible root disk. Can it load itself from there?",
+    "feedback": "No. The boot path must provide it earlier."
+   },
+   {
+    "key": "lesson:I.14:s07",
+    "title": "Recap",
+    "prompt": "Can a valid kernel image still fail to start the system? Select the evidence and explain it.",
+    "feedback": "A required driver may be missing when the root volume is needed."
+   }
+  ],
+  "related": [
+   "play:P03",
+   "lab:L14",
+   "exercise:I.14"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:I.15",
+  "id": "I.15",
+  "kind": "lesson",
+  "title": "Booting an OS",
+  "intro": "Where did startup stop?",
+  "steps": [
+   {
+    "key": "lesson:I.15:s01",
+    "title": "Apply power",
+    "prompt": "Remove the boot disk in the model.",
+    "feedback": "Firmware cannot find that device."
+   },
+   {
+    "key": "lesson:I.15:s02",
+    "title": "Select an entry",
+    "prompt": "Restore disk and select a valid entry.",
+    "feedback": "The loader starts."
+   },
+   {
+    "key": "lesson:I.15:s03",
+    "title": "Load the kernel",
+    "prompt": "Select a prepared image.",
+    "feedback": "The first kernel event appears."
+   },
+   {
+    "key": "lesson:I.15:s04",
+    "title": "Find storage",
+    "prompt": "Use the missing-driver preset.",
+    "feedback": "The root device remains unavailable."
+   },
+   {
+    "key": "lesson:I.15:s05",
+    "title": "Mount root",
+    "prompt": "Switch to the known-good guest image.",
+    "feedback": "The guest finds and mounts root."
+   },
+   {
+    "key": "lesson:I.15:s06",
+    "title": "Reach login",
+    "prompt": "Open the saved document.",
+    "feedback": "The durable version from S01 reappears."
+   },
+   {
+    "key": "lesson:I.15:s07",
+    "title": "Predict",
+    "prompt": "The kernel printed logs but cannot find root. Should you first suspect failure to start firmware?",
+    "feedback": "No. Inspect storage detection, drivers and root selection."
+   },
+   {
+    "key": "lesson:I.15:s08",
+    "title": "Recap",
+    "prompt": "Where did startup stop? Select the evidence and explain it.",
+    "feedback": "The first unmet dependency after the last successful milestone narrows the fault."
+   }
+  ],
+  "related": [
+   "play:P03",
+   "lab:L12",
+   "exercise:I.15"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:II.01",
+  "id": "II.01",
+  "kind": "lesson",
+  "title": "Process concept and process control block",
+  "intro": "What makes two processes distinct?",
+  "steps": [
+   {
+    "key": "lesson:II.01:s01",
+    "title": "Launch twice",
+    "prompt": "Start two copies.",
+    "feedback": "Two live process IDs appear."
+   },
+   {
+    "key": "lesson:II.01:s02",
+    "title": "Open the PCB",
+    "prompt": "Select A or B.",
+    "feedback": "ID, state and scheduling fields follow selection."
+   },
+   {
+    "key": "lesson:II.01:s03",
+    "title": "Change private data",
+    "prompt": "Edit only A.",
+    "feedback": "B’s private buffer stays unchanged."
+   },
+   {
+    "key": "lesson:II.01:s04",
+    "title": "Save the CPU state",
+    "prompt": "Suspend A after instruction 5.",
+    "feedback": "The saved resume marker points to 6."
+   },
+   {
+    "key": "lesson:II.01:s05",
+    "title": "Inspect open files",
+    "prompt": "Open the same file in B independently.",
+    "feedback": "Each open has its own file offset."
+   },
+   {
+    "key": "lesson:II.01:s06",
+    "title": "Predict",
+    "prompt": "Two open operations refer to the same file. Does one seek have to move both offsets?",
+    "feedback": "No. Independent opens have distinct open file descriptions."
+   },
+   {
+    "key": "lesson:II.01:s07",
+    "title": "Recap",
+    "prompt": "What makes two processes distinct? Select the evidence and explain it.",
+    "feedback": "They can share executable code while retaining separate identities and private state."
+   }
+  ],
+  "related": [
+   "play:P04",
+   "lab:L04",
+   "exercise:II.01"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:II.02",
+  "id": "II.02",
+  "kind": "lesson",
+  "title": "States, queues and process scheduling",
+  "intro": "Why does a completed disk read not guarantee immediate execution?",
+  "steps": [
+   {
+    "key": "lesson:II.02:s01",
+    "title": "Admit a job",
+    "prompt": "Add A then B.",
+    "feedback": "Two ready processes."
+   },
+   {
+    "key": "lesson:II.02:s02",
+    "title": "Dispatch",
+    "prompt": "Dispatch A.",
+    "feedback": "A running, B ready."
+   },
+   {
+    "key": "lesson:II.02:s03",
+    "title": "Wait",
+    "prompt": "Ask A for disk input.",
+    "feedback": "B can now run."
+   },
+   {
+    "key": "lesson:II.02:s04",
+    "title": "Complete I/O",
+    "prompt": "Complete the read while B runs without preemption.",
+    "feedback": "A is ready, B still running."
+   },
+   {
+    "key": "lesson:II.02:s05",
+    "title": "Expire a slice",
+    "prompt": "Enable time slicing and expire B.",
+    "feedback": "A takes the CPU."
+   },
+   {
+    "key": "lesson:II.02:s06",
+    "title": "Finish",
+    "prompt": "Exit A.",
+    "feedback": "B becomes the next eligible process."
+   },
+   {
+    "key": "lesson:II.02:s07",
+    "title": "Predict",
+    "prompt": "A device finishes while the CPU is idle. Which state comes before running?",
+    "feedback": "Ready, even if dispatch immediately follows."
+   },
+   {
+    "key": "lesson:II.02:s08",
+    "title": "Recap",
+    "prompt": "Why does a completed disk read not guarantee immediate execution? Select the evidence and explain it.",
+    "feedback": "I/O completion normally makes the process ready to compete for the CPU."
+   }
+  ],
+  "related": [
+   "play:P04",
+   "exercise:II.02"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:II.03",
+  "id": "II.03",
+  "kind": "lesson",
+  "title": "Operations on processes",
+  "intro": "What does the parent collect when its child exits?",
+  "steps": [
+   {
+    "key": "lesson:II.03:s01",
+    "title": "Create",
+    "prompt": "Run the single-child example.",
+    "feedback": "Two paths continue after fork."
+   },
+   {
+    "key": "lesson:II.03:s02",
+    "title": "Compare memory",
+    "prompt": "Change a private variable in the child.",
+    "feedback": "The parent’s value remains unchanged."
+   },
+   {
+    "key": "lesson:II.03:s03",
+    "title": "Replace",
+    "prompt": "Run exec in the child.",
+    "feedback": "The parent continues with its own code."
+   },
+   {
+    "key": "lesson:II.03:s04",
+    "title": "Exit",
+    "prompt": "Delay the parent’s wait in the prepared model.",
+    "feedback": "An unreaped record remains."
+   },
+   {
+    "key": "lesson:II.03:s05",
+    "title": "Reap",
+    "prompt": "Collect the exit code.",
+    "feedback": "The record disappears."
+   },
+   {
+    "key": "lesson:II.03:s06",
+    "title": "Predict",
+    "prompt": "Who collects a child’s status in the ordinary parent-child case?",
+    "feedback": "The waiting parent."
+   },
+   {
+    "key": "lesson:II.03:s07",
+    "title": "Recap",
+    "prompt": "What does the parent collect when its child exits? Select the evidence and explain it.",
+    "feedback": "A wait operation can collect termination status and release the remaining child record."
+   }
+  ],
+  "related": [
+   "play:P04",
+   "lab:L04",
+   "exercise:II.03"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:II.04",
+  "id": "II.04",
+  "kind": "lesson",
+  "title": "Dispatch and context switching",
+  "intro": "Where does processor time go during a switch?",
+  "steps": [
+   {
+    "key": "lesson:II.04:s01",
+    "title": "Run A",
+    "prompt": "Give A two ticks.",
+    "feedback": "Two useful ticks complete."
+   },
+   {
+    "key": "lesson:II.04:s02",
+    "title": "Save A",
+    "prompt": "Switch to B.",
+    "feedback": "A’s next instruction is preserved."
+   },
+   {
+    "key": "lesson:II.04:s03",
+    "title": "Restore B",
+    "prompt": "Load B’s saved marker.",
+    "feedback": "Execution resumes at B’s position."
+   },
+   {
+    "key": "lesson:II.04:s04",
+    "title": "Charge overhead",
+    "prompt": "Set one switch to 1 tick between two 2-tick bursts.",
+    "feedback": "Elapsed 5, useful work 4."
+   },
+   {
+    "key": "lesson:II.04:s05",
+    "title": "Compare cost",
+    "prompt": "Set switch cost to 0.",
+    "feedback": "Useful fraction rises from 80 to 100 percent."
+   },
+   {
+    "key": "lesson:II.04:s06",
+    "title": "Predict",
+    "prompt": "Two 4-tick bursts with one 2-tick switch. What fraction is useful?",
+    "feedback": "8/10 or 80 percent."
+   },
+   {
+    "key": "lesson:II.04:s07",
+    "title": "Recap",
+    "prompt": "Where does processor time go during a switch? Select the evidence and explain it.",
+    "feedback": "Saving and restoring state consumes time without advancing either job’s workload."
+   }
+  ],
+  "related": [
+   "play:P05",
+   "exercise:II.04"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:II.05",
+  "id": "II.05",
+  "kind": "lesson",
+  "title": "IPC through shared memory",
+  "intro": "How can two processes see the same bytes?",
+  "steps": [
+   {
+    "key": "lesson:II.05:s01",
+    "title": "Map a region",
+    "prompt": "Attach A and B.",
+    "feedback": "One backing region has two mappings."
+   },
+   {
+    "key": "lesson:II.05:s02",
+    "title": "Publish",
+    "prompt": "A writes CAT then signals ready.",
+    "feedback": "B reads CAT after synchronization."
+   },
+   {
+    "key": "lesson:II.05:s03",
+    "title": "Reverse the order",
+    "prompt": "Read the initialized buffer before publication.",
+    "feedback": "The old contents appear in the ordered model."
+   },
+   {
+    "key": "lesson:II.05:s04",
+    "title": "Coordinate",
+    "prompt": "Require ready before reading.",
+    "feedback": "B waits then receives the new data."
+   },
+   {
+    "key": "lesson:II.05:s05",
+    "title": "Detach",
+    "prompt": "Detach A only.",
+    "feedback": "B’s existing mapping remains usable."
+   },
+   {
+    "key": "lesson:II.05:s06",
+    "title": "Predict",
+    "prompt": "Do identical virtual addresses prove that two processes share a page?",
+    "feedback": "No. Compare their backing mappings."
+   },
+   {
+    "key": "lesson:II.05:s07",
+    "title": "Recap",
+    "prompt": "How can two processes see the same bytes? Select the evidence and explain it.",
+    "feedback": "Different virtual addresses can map to one shared region."
+   }
+  ],
+  "related": [
+   "play:P06",
+   "lab:L06",
+   "exercise:II.05"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:II.06",
+  "id": "II.06",
+  "kind": "lesson",
+  "title": "IPC through message passing",
+  "intro": "What happens when a mailbox is full?",
+  "steps": [
+   {
+    "key": "lesson:II.06:s01",
+    "title": "Create a channel",
+    "prompt": "Set capacity 2.",
+    "feedback": "Two empty slots."
+   },
+   {
+    "key": "lesson:II.06:s02",
+    "title": "Send",
+    "prompt": "Send A and B.",
+    "feedback": "Occupancy reaches 2."
+   },
+   {
+    "key": "lesson:II.06:s03",
+    "title": "Fill the queue",
+    "prompt": "Choose blocking send.",
+    "feedback": "Sender blocks."
+   },
+   {
+    "key": "lesson:II.06:s04",
+    "title": "Receive",
+    "prompt": "Receive one message.",
+    "feedback": "Remaining order B, C."
+   },
+   {
+    "key": "lesson:II.06:s05",
+    "title": "Compare policies",
+    "prompt": "Try a nonblocking send.",
+    "feedback": "Failure is reported immediately. Existing messages remain."
+   },
+   {
+    "key": "lesson:II.06:s06",
+    "title": "Predict",
+    "prompt": "Start empty, send A, receive A, then issue another blocking receive.",
+    "feedback": "The receiver waits for another message."
+   },
+   {
+    "key": "lesson:II.06:s07",
+    "title": "Recap",
+    "prompt": "What happens when a mailbox is full? Select the evidence and explain it.",
+    "feedback": "The configured send policy decides whether to wait or return a failure."
+   }
+  ],
+  "related": [
+   "play:P06",
+   "lab:L06",
+   "exercise:II.06"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:II.07",
+  "id": "II.07",
+  "kind": "lesson",
+  "title": "Threads and multithreading models",
+  "intro": "What do threads share?",
+  "steps": [
+   {
+    "key": "lesson:II.07:s01",
+    "title": "Split the work",
+    "prompt": "Add a background worker.",
+    "feedback": "One process, two threads."
+   },
+   {
+    "key": "lesson:II.07:s02",
+    "title": "Inspect state",
+    "prompt": "Update a shared document under a lock.",
+    "feedback": "Both threads see the edit, each keeps its own call stack."
+   },
+   {
+    "key": "lesson:II.07:s03",
+    "title": "Many to one",
+    "prompt": "Block it in the simplified model.",
+    "feedback": "Neither user thread runs."
+   },
+   {
+    "key": "lesson:II.07:s04",
+    "title": "One to one",
+    "prompt": "Provide two available cores.",
+    "feedback": "Two independent tasks may run at once."
+   },
+   {
+    "key": "lesson:II.07:s05",
+    "title": "Many to many",
+    "prompt": "Add a fifth user thread.",
+    "feedback": "At most two run simultaneously in this model."
+   },
+   {
+    "key": "lesson:II.07:s06",
+    "title": "Predict",
+    "prompt": "Can eight user threads run simultaneously on one CPU core in the teaching model?",
+    "feedback": "No. Only one executes at an instant."
+   },
+   {
+    "key": "lesson:II.07:s07",
+    "title": "Recap",
+    "prompt": "What do threads share? Select the evidence and explain it.",
+    "feedback": "Threads in one process share an address space but have their own execution state."
+   }
+  ],
+  "related": [
+   "play:P04",
+   "exercise:II.07"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:II.08",
+  "id": "II.08",
+  "kind": "lesson",
+  "title": "Threading issues",
+  "intro": "When is it safe to cancel a worker?",
+  "steps": [
+   {
+    "key": "lesson:II.08:s01",
+    "title": "Separate local data",
+    "prompt": "Increment A’s thread-local counter.",
+    "feedback": "B’s value stays unchanged."
+   },
+   {
+    "key": "lesson:II.08:s02",
+    "title": "Cancel now",
+    "prompt": "Interrupt before cleanup.",
+    "feedback": "A held resource remains in the flawed example."
+   },
+   {
+    "key": "lesson:II.08:s03",
+    "title": "Cancel safely",
+    "prompt": "Run cleanup before exit.",
+    "feedback": "The resource returns to the pool."
+   },
+   {
+    "key": "lesson:II.08:s04",
+    "title": "Route a signal",
+    "prompt": "Mask it on the target in the example.",
+    "feedback": "It stays pending until unblocked."
+   },
+   {
+    "key": "lesson:II.08:s05",
+    "title": "Fork a threaded process",
+    "prompt": "Choose the calling thread.",
+    "feedback": "Only that thread survives into the child. Follow the prepared exec path."
+   },
+   {
+    "key": "lesson:II.08:s06",
+    "title": "Predict",
+    "prompt": "Should a cancelled worker leave a shared lock held?",
+    "feedback": "No. Plan cleanup and safe cancellation points."
+   },
+   {
+    "key": "lesson:II.08:s07",
+    "title": "Recap",
+    "prompt": "When is it safe to cancel a worker? Select the evidence and explain it.",
+    "feedback": "A planned cancellation point permits cleanup before the worker exits."
+   }
+  ],
+  "related": [
+   "play:P07",
+   "exercise:II.08"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:II.09",
+  "id": "II.09",
+  "kind": "lesson",
+  "title": "Reading a CPU schedule",
+  "intro": "Can a job start quickly but finish late?",
+  "steps": [
+   {
+    "key": "lesson:II.09:s01",
+    "title": "Mark arrivals",
+    "prompt": "A arrives at 1 and B at 2.",
+    "feedback": "Tick 0–1 is idle."
+   },
+   {
+    "key": "lesson:II.09:s02",
+    "title": "Place CPU slices",
+    "prompt": "Select A.",
+    "feedback": "A executes 3 ticks and finishes at 6."
+   },
+   {
+    "key": "lesson:II.09:s03",
+    "title": "Measure response",
+    "prompt": "Select A then B.",
+    "feedback": "Both response times are zero."
+   },
+   {
+    "key": "lesson:II.09:s04",
+    "title": "Measure turnaround",
+    "prompt": "Select A and B.",
+    "feedback": "Turnarounds 5 and 2."
+   },
+   {
+    "key": "lesson:II.09:s05",
+    "title": "Find waiting time",
+    "prompt": "Subtract CPU time for these CPU-only jobs.",
+    "feedback": "Waiting times 2 and 0."
+   },
+   {
+    "key": "lesson:II.09:s06",
+    "title": "Measure the window",
+    "prompt": "Count busy time and completions.",
+    "feedback": "5/6 utilization and 2/6 jobs per tick."
+   },
+   {
+    "key": "lesson:II.09:s07",
+    "title": "Predict",
+    "prompt": "Arrival 2, first start 4, finish 9 and CPU service 3 with no I/O. Find all three times.",
+    "feedback": "Response 2, turnaround 7, waiting 4."
+   },
+   {
+    "key": "lesson:II.09:s08",
+    "title": "Recap",
+    "prompt": "Can a job start quickly but finish late? Select the evidence and explain it.",
+    "feedback": "Response measures the first start. Turnaround measures the whole stay."
+   }
+  ],
+  "related": [
+   "play:P05",
+   "lab:L05",
+   "exercise:II.09"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:II.10",
+  "id": "II.10",
+  "kind": "lesson",
+  "title": "FCFS and SJF",
+  "intro": "Why can moving a short job forward help?",
+  "steps": [
+   {
+    "key": "lesson:II.10:s01",
+    "title": "Line up three jobs",
+    "prompt": "Set bursts 6, 2 and 1.",
+    "feedback": "Tie order A, B, C."
+   },
+   {
+    "key": "lesson:II.10:s02",
+    "title": "Run FCFS",
+    "prompt": "Use arrival order.",
+    "feedback": "Waits 0, 6 and 8. Mean 14/3."
+   },
+   {
+    "key": "lesson:II.10:s03",
+    "title": "Run nonpreemptive SJF",
+    "prompt": "Choose shortest first.",
+    "feedback": "Order C, B, A. Waits 0, 1 and 3 in that order."
+   },
+   {
+    "key": "lesson:II.10:s04",
+    "title": "Delay the short jobs",
+    "prompt": "Leave only A at time zero.",
+    "feedback": "A runs to 6 before either shorter job."
+   },
+   {
+    "key": "lesson:II.10:s05",
+    "title": "Compare fairness",
+    "prompt": "Keep a short job available at each decision.",
+    "feedback": "The long job’s wait grows."
+   },
+   {
+    "key": "lesson:II.10:s06",
+    "title": "Predict",
+    "prompt": "All arrive together with bursts 4, 1 and 2. Find mean SJF wait.",
+    "feedback": "Order 1, 2, 4. Waits 0, 1, 3. Mean 4/3."
+   },
+   {
+    "key": "lesson:II.10:s07",
+    "title": "Recap",
+    "prompt": "Why can moving a short job forward help? Select the evidence and explain it.",
+    "feedback": "A short job can finish without waiting behind a long burst."
+   }
+  ],
+  "related": [
+   "play:P05",
+   "lab:L05",
+   "exercise:II.10"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:II.11",
+  "id": "II.11",
+  "kind": "lesson",
+  "title": "Priority scheduling",
+  "intro": "Which number means highest priority?",
+  "steps": [
+   {
+    "key": "lesson:II.11:s01",
+    "title": "Assign priorities",
+    "prompt": "Make smaller numbers stronger.",
+    "feedback": "Job 1 wins."
+   },
+   {
+    "key": "lesson:II.11:s02",
+    "title": "Reverse convention",
+    "prompt": "Make larger numbers stronger.",
+    "feedback": "Job 3 wins."
+   },
+   {
+    "key": "lesson:II.11:s03",
+    "title": "Break a tie",
+    "prompt": "Use arrival order.",
+    "feedback": "Earlier arrival wins."
+   },
+   {
+    "key": "lesson:II.11:s04",
+    "title": "Show starvation",
+    "prompt": "Repeat arrivals before each decision.",
+    "feedback": "Low-priority waiting time grows."
+   },
+   {
+    "key": "lesson:II.11:s05",
+    "title": "Apply aging",
+    "prompt": "Promote toward 1 with oldest-first ties.",
+    "feedback": "The long waiter eventually runs in this workload."
+   },
+   {
+    "key": "lesson:II.11:s06",
+    "title": "Predict",
+    "prompt": "Two jobs reach the same priority after aging. Which wins?",
+    "feedback": "Apply the declared tie rule, oldest arrival first here."
+   },
+   {
+    "key": "lesson:II.11:s07",
+    "title": "Recap",
+    "prompt": "Which number means highest priority? Select the evidence and explain it.",
+    "feedback": "It depends on the stated convention."
+   }
+  ],
+  "related": [
+   "play:P05",
+   "lab:L05",
+   "exercise:II.11"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:II.12",
+  "id": "II.12",
+  "kind": "lesson",
+  "title": "Round Robin",
+  "intro": "How does quantum change waiting time?",
+  "steps": [
+   {
+    "key": "lesson:II.12:s01",
+    "title": "Set the workload",
+    "prompt": "Choose bursts 5, 3, 1, 4 and quantum 2.",
+    "feedback": "Total useful time 13."
+   },
+   {
+    "key": "lesson:II.12:s02",
+    "title": "Run one turn",
+    "prompt": "Pause at tick 2.",
+    "feedback": "P1 has 3 left and joins the tail."
+   },
+   {
+    "key": "lesson:II.12:s03",
+    "title": "Watch a short job",
+    "prompt": "Step to tick 5.",
+    "feedback": "P3 finishes and P4 runs next."
+   },
+   {
+    "key": "lesson:II.12:s04",
+    "title": "Finish the trace",
+    "prompt": "Run with zero overhead.",
+    "feedback": "Completion by ID is 13, 10, 5, 12."
+   },
+   {
+    "key": "lesson:II.12:s05",
+    "title": "Calculate waiting",
+    "prompt": "Average all four waits.",
+    "feedback": "Waits 8, 7, 4, 8. Mean 6.75."
+   },
+   {
+    "key": "lesson:II.12:s06",
+    "title": "Change one input",
+    "prompt": "Set quantum 3.",
+    "feedback": "Completions 12, 6, 7, 13. Mean wait 6.25."
+   },
+   {
+    "key": "lesson:II.12:s07",
+    "title": "Predict",
+    "prompt": "Set the quantum to 20 on the same four jobs.",
+    "feedback": "Each finishes in its first turn. The order matches FCFS."
+   },
+   {
+    "key": "lesson:II.12:s08",
+    "title": "Recap",
+    "prompt": "How does quantum change waiting time? Select the evidence and explain it.",
+    "feedback": "It changes when unfinished jobs rejoin the queue."
+   }
+  ],
+  "related": [
+   "play:P05",
+   "lab:L05",
+   "exercise:II.12"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:II.13",
+  "id": "II.13",
+  "kind": "lesson",
+  "title": "Multilevel Queue",
+  "intro": "Who gets CPU time when queues compete?",
+  "steps": [
+   {
+    "key": "lesson:II.13:s01",
+    "title": "Classify work",
+    "prompt": "Place interactive A and batch B.",
+    "feedback": "Each stays in its assigned queue."
+   },
+   {
+    "key": "lesson:II.13:s02",
+    "title": "Set local policies",
+    "prompt": "Choose RR above and FCFS below.",
+    "feedback": "Local service rules differ."
+   },
+   {
+    "key": "lesson:II.13:s03",
+    "title": "Prefer one queue",
+    "prompt": "Keep interactive work available.",
+    "feedback": "Batch work waits under strict priority."
+   },
+   {
+    "key": "lesson:II.13:s04",
+    "title": "Reserve time",
+    "prompt": "Give the lower queue 30 percent.",
+    "feedback": "Three ticks reach batch work when both remain busy."
+   },
+   {
+    "key": "lesson:II.13:s05",
+    "title": "Change the class",
+    "prompt": "Reclassify B.",
+    "feedback": "Its queue changes independently of past CPU behavior."
+   },
+   {
+    "key": "lesson:II.13:s06",
+    "title": "Predict",
+    "prompt": "A queue has a quarter of a 20-tick budget. How much service is reserved?",
+    "feedback": "Five ticks with both queues busy."
+   },
+   {
+    "key": "lesson:II.13:s07",
+    "title": "Recap",
+    "prompt": "Who gets CPU time when queues compete? Select the evidence and explain it.",
+    "feedback": "Interqueue policy chooses a queue before its local policy chooses a job."
+   }
+  ],
+  "related": [
+   "play:P05",
+   "exercise:II.13"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:II.14",
+  "id": "II.14",
+  "kind": "lesson",
+  "title": "Multilevel Feedback Queue",
+  "intro": "Why does a job move between feedback queues?",
+  "steps": [
+   {
+    "key": "lesson:II.14:s01",
+    "title": "Admit",
+    "prompt": "Add a new CPU-bound job.",
+    "feedback": "It starts at the top."
+   },
+   {
+    "key": "lesson:II.14:s02",
+    "title": "Demote",
+    "prompt": "Run for two ticks.",
+    "feedback": "The job drops one level."
+   },
+   {
+    "key": "lesson:II.14:s03",
+    "title": "Block early",
+    "prompt": "Use cumulative budgets.",
+    "feedback": "One top-level tick remains."
+   },
+   {
+    "key": "lesson:II.14:s04",
+    "title": "Prevent gaming",
+    "prompt": "Consume its remaining tick.",
+    "feedback": "It drops despite yielding earlier."
+   },
+   {
+    "key": "lesson:II.14:s05",
+    "title": "Boost",
+    "prompt": "Trigger a periodic priority reset.",
+    "feedback": "Old low-level jobs compete at the top again."
+   },
+   {
+    "key": "lesson:II.14:s06",
+    "title": "Predict",
+    "prompt": "Does a task that uses two 1-tick slices exhaust a cumulative 2-tick budget?",
+    "feedback": "Yes, even if it yields between them."
+   },
+   {
+    "key": "lesson:II.14:s07",
+    "title": "Recap",
+    "prompt": "Why does a job move between feedback queues? Select the evidence and explain it.",
+    "feedback": "Observed CPU consumption and explicit boost rules change its queue."
+   }
+  ],
+  "related": [
+   "play:P05",
+   "exercise:II.14"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:III.01",
+  "id": "III.01",
+  "kind": "lesson",
+  "title": "Interleavings and race conditions",
+  "intro": "How can two increments add only one?",
+  "steps": [
+   {
+    "key": "lesson:III.01:s01",
+    "title": "Split the operation",
+    "prompt": "Set the shared counter to 10.",
+    "feedback": "Both local registers start empty."
+   },
+   {
+    "key": "lesson:III.01:s02",
+    "title": "Run serially",
+    "prompt": "Step all six events.",
+    "feedback": "Final value 12."
+   },
+   {
+    "key": "lesson:III.01:s03",
+    "title": "Overlap reads",
+    "prompt": "Move B’s read before A’s write.",
+    "feedback": "Both hold 10."
+   },
+   {
+    "key": "lesson:III.01:s04",
+    "title": "Write twice",
+    "prompt": "Finish both writes.",
+    "feedback": "Final value 11. One update is lost."
+   },
+   {
+    "key": "lesson:III.01:s05",
+    "title": "Repair the trace",
+    "prompt": "Try to enter B during A.",
+    "feedback": "B waits, then reads 11 and writes 12."
+   },
+   {
+    "key": "lesson:III.01:s06",
+    "title": "Predict",
+    "prompt": "Two incrementers both read 20 before writing. What final value can result?",
+    "feedback": "21 instead of 22."
+   },
+   {
+    "key": "lesson:III.01:s07",
+    "title": "Recap",
+    "prompt": "How can two increments add only one? Select the evidence and explain it.",
+    "feedback": "Both workers can read the same old value and overwrite each other in this instruction model."
+   }
+  ],
+  "related": [
+   "play:P07",
+   "exercise:III.01"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:III.02",
+  "id": "III.02",
+  "kind": "lesson",
+  "title": "Critical-section problem",
+  "intro": "Does keeping everyone out solve mutual exclusion?",
+  "steps": [
+   {
+    "key": "lesson:III.02:s01",
+    "title": "Name the regions",
+    "prompt": "Select a shared update.",
+    "feedback": "The protected instructions light."
+   },
+   {
+    "key": "lesson:III.02:s02",
+    "title": "Test exclusion",
+    "prompt": "Admit both.",
+    "feedback": "Occupancy 2 violates mutual exclusion."
+   },
+   {
+    "key": "lesson:III.02:s03",
+    "title": "Test progress",
+    "prompt": "Block every entry.",
+    "feedback": "A waiting worker cannot progress."
+   },
+   {
+    "key": "lesson:III.02:s04",
+    "title": "Test waiting",
+    "prompt": "Allow unrestricted reentry.",
+    "feedback": "B’s bypass count keeps rising."
+   },
+   {
+    "key": "lesson:III.02:s05",
+    "title": "Add ordering",
+    "prompt": "Give B the next ticket.",
+    "feedback": "Later arrivals cannot overtake B under the stated model."
+   },
+   {
+    "key": "lesson:III.02:s06",
+    "title": "Predict",
+    "prompt": "Only one worker ever enters while another waits indefinitely. Which property fails?",
+    "feedback": "Bounded waiting."
+   },
+   {
+    "key": "lesson:III.02:s07",
+    "title": "Recap",
+    "prompt": "Does keeping everyone out solve mutual exclusion? Select the evidence and explain it.",
+    "feedback": "Exclusion alone does not ensure progress or bounded waiting."
+   }
+  ],
+  "related": [
+   "play:P07",
+   "exercise:III.02"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:III.03",
+  "id": "III.03",
+  "kind": "lesson",
+  "title": "Peterson’s solution",
+  "intro": "When both Peterson participants want in, who waits?",
+  "steps": [
+   {
+    "key": "lesson:III.03:s01",
+    "title": "Declare the model",
+    "prompt": "Use two threads with sequentially consistent atomic reads and writes.",
+    "feedback": "Both flags start false."
+   },
+   {
+    "key": "lesson:III.03:s02",
+    "title": "Announce interest",
+    "prompt": "Keep B uninterested.",
+    "feedback": "A can enter."
+   },
+   {
+    "key": "lesson:III.03:s03",
+    "title": "Compete",
+    "prompt": "Write turn=B then turn=A.",
+    "feedback": "A is favored."
+   },
+   {
+    "key": "lesson:III.03:s04",
+    "title": "Evaluate the guard",
+    "prompt": "Check B first.",
+    "feedback": "B waits even though it checked first."
+   },
+   {
+    "key": "lesson:III.03:s05",
+    "title": "Release",
+    "prompt": "Step B again.",
+    "feedback": "B can enter. Reversing the final turn write reverses the initial winner."
+   },
+   {
+    "key": "lesson:III.03:s06",
+    "title": "Predict",
+    "prompt": "Both flags are true and turn is B. Who waits?",
+    "feedback": "A waits while B may enter."
+   },
+   {
+    "key": "lesson:III.03:s07",
+    "title": "Recap",
+    "prompt": "When both Peterson participants want in, who waits? Select the evidence and explain it.",
+    "feedback": "With both flags true, the last writer of turn gives the other participant priority."
+   }
+  ],
+  "related": [
+   "play:P07",
+   "exercise:III.03"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:III.04",
+  "id": "III.04",
+  "kind": "lesson",
+  "title": "Hardware synchronization",
+  "intro": "Why must checking and claiming a lock be indivisible?",
+  "steps": [
+   {
+    "key": "lesson:III.04:s01",
+    "title": "Expose the gap",
+    "prompt": "Let both check before either writes.",
+    "feedback": "Both believe the lock is free."
+   },
+   {
+    "key": "lesson:III.04:s02",
+    "title": "Test and set",
+    "prompt": "A arrives first at bit 0.",
+    "feedback": "A receives 0 and sets 1. B receives 1."
+   },
+   {
+    "key": "lesson:III.04:s03",
+    "title": "Spin",
+    "prompt": "Retry three times.",
+    "feedback": "Three failed attempts consume work."
+   },
+   {
+    "key": "lesson:III.04:s04",
+    "title": "Release",
+    "prompt": "Retry B.",
+    "feedback": "B claims the lock."
+   },
+   {
+    "key": "lesson:III.04:s05",
+    "title": "Compare and swap",
+    "prompt": "Try replacing 0 with 1 while it holds 1.",
+    "feedback": "Comparison fails and state stays 1."
+   },
+   {
+    "key": "lesson:III.04:s06",
+    "title": "Predict",
+    "prompt": "Two atomic compare-and-swap attempts expect 0 and write 1. Who succeeds?",
+    "feedback": "Exactly the first if no reset intervenes."
+   },
+   {
+    "key": "lesson:III.04:s07",
+    "title": "Recap",
+    "prompt": "Why must checking and claiming a lock be indivisible? Select the evidence and explain it.",
+    "feedback": "A separate check can become stale before the write."
+   }
+  ],
+  "related": [
+   "play:P07",
+   "exercise:III.04"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:III.05",
+  "id": "III.05",
+  "kind": "lesson",
+  "title": "Semaphores",
+  "intro": "What does a semaphore count?",
+  "steps": [
+   {
+    "key": "lesson:III.05:s01",
+    "title": "Start with one",
+    "prompt": "Choose a binary semaphore initialized to 1.",
+    "feedback": "One entrant can pass."
+   },
+   {
+    "key": "lesson:III.05:s02",
+    "title": "Wait",
+    "prompt": "Request B next.",
+    "feedback": "Zero permits and one waiter."
+   },
+   {
+    "key": "lesson:III.05:s03",
+    "title": "Signal",
+    "prompt": "Finish A.",
+    "feedback": "B proceeds and no permit remains free."
+   },
+   {
+    "key": "lesson:III.05:s04",
+    "title": "Increase capacity",
+    "prompt": "Request four entries.",
+    "feedback": "Three active and one blocked."
+   },
+   {
+    "key": "lesson:III.05:s05",
+    "title": "Signal an event",
+    "prompt": "Produce a result then signal.",
+    "feedback": "The waiting consumer resumes after publication."
+   },
+   {
+    "key": "lesson:III.05:s06",
+    "title": "Predict",
+    "prompt": "Five entrants, three initial permits and no releases. How many wait?",
+    "feedback": "Two."
+   },
+   {
+    "key": "lesson:III.05:s07",
+    "title": "Recap",
+    "prompt": "What does a semaphore count? Select the evidence and explain it.",
+    "feedback": "In this model it counts available permits, with blocked tasks listed separately."
+   }
+  ],
+  "related": [
+   "play:P08",
+   "lab:L07",
+   "exercise:III.05"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:III.06",
+  "id": "III.06",
+  "kind": "lesson",
+  "title": "Monitors",
+  "intro": "Why recheck a condition after waking?",
+  "steps": [
+   {
+    "key": "lesson:III.06:s01",
+    "title": "Enter the monitor",
+    "prompt": "Admit consumer A.",
+    "feedback": "The buffer is empty."
+   },
+   {
+    "key": "lesson:III.06:s02",
+    "title": "Wait correctly",
+    "prompt": "Wait for nonempty.",
+    "feedback": "Producer can enter."
+   },
+   {
+    "key": "lesson:III.06:s03",
+    "title": "Notify",
+    "prompt": "Signal while still holding the lock.",
+    "feedback": "A is eligible but cannot yet reenter."
+   },
+   {
+    "key": "lesson:III.06:s04",
+    "title": "Race to reacquire",
+    "prompt": "Let B remove the item.",
+    "feedback": "A wakes to an empty buffer."
+   },
+   {
+    "key": "lesson:III.06:s05",
+    "title": "Recheck",
+    "prompt": "Use while instead of a single if.",
+    "feedback": "A waits again without removing a nonexistent item."
+   },
+   {
+    "key": "lesson:III.06:s06",
+    "title": "Predict",
+    "prompt": "Does notification guarantee the buffer is nonempty when the waiter returns?",
+    "feedback": "No. Recheck the predicate under the lock."
+   },
+   {
+    "key": "lesson:III.06:s07",
+    "title": "Recap",
+    "prompt": "Why recheck a condition after waking? Select the evidence and explain it.",
+    "feedback": "Another participant can change the state before the waiter reacquires the lock."
+   }
+  ],
+  "related": [
+   "play:P08",
+   "exercise:III.06"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:III.07",
+  "id": "III.07",
+  "kind": "lesson",
+  "title": "Bounded buffer",
+  "intro": "How can different speeds coexist safely?",
+  "steps": [
+   {
+    "key": "lesson:III.07:s01",
+    "title": "Initialize",
+    "prompt": "Set capacity 2.",
+    "feedback": "Empty 2, full 0, mutex 1."
+   },
+   {
+    "key": "lesson:III.07:s02",
+    "title": "Produce",
+    "prompt": "Insert X.",
+    "feedback": "Afterward empty 1 and full 1."
+   },
+   {
+    "key": "lesson:III.07:s03",
+    "title": "Fill up",
+    "prompt": "Try inserting Z.",
+    "feedback": "Producer waits for space without holding the mutex."
+   },
+   {
+    "key": "lesson:III.07:s04",
+    "title": "Consume",
+    "prompt": "Signal empty.",
+    "feedback": "The producer can resume."
+   },
+   {
+    "key": "lesson:III.07:s05",
+    "title": "Check the sequence",
+    "prompt": "Compare produced and consumed IDs.",
+    "feedback": "X, Y and Z each leave once in FIFO order."
+   },
+   {
+    "key": "lesson:III.07:s06",
+    "title": "Predict",
+    "prompt": "Capacity 4, two completed puts and one completed get. How many free slots?",
+    "feedback": "Three, starting empty with no in-flight operations."
+   },
+   {
+    "key": "lesson:III.07:s07",
+    "title": "Recap",
+    "prompt": "How can different speeds coexist safely? Select the evidence and explain it.",
+    "feedback": "Capacity permits and exclusive buffer updates prevent overflow and underflow."
+   }
+  ],
+  "related": [
+   "play:P08",
+   "lab:L07",
+   "exercise:III.07"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:III.08",
+  "id": "III.08",
+  "kind": "lesson",
+  "title": "Readers and writers",
+  "intro": "When can a writer starve?",
+  "steps": [
+   {
+    "key": "lesson:III.08:s01",
+    "title": "Share a read",
+    "prompt": "Request the same document.",
+    "feedback": "Two readers, no writer."
+   },
+   {
+    "key": "lesson:III.08:s02",
+    "title": "Request a change",
+    "prompt": "Add W.",
+    "feedback": "W waits until all readers leave."
+   },
+   {
+    "key": "lesson:III.08:s03",
+    "title": "Admit newcomers",
+    "prompt": "Select reader preference.",
+    "feedback": "W waits longer."
+   },
+   {
+    "key": "lesson:III.08:s04",
+    "title": "Close the gate",
+    "prompt": "Switch to writer preference and drain old readers.",
+    "feedback": "W writes alone."
+   },
+   {
+    "key": "lesson:III.08:s05",
+    "title": "Compare fairness",
+    "prompt": "Replay with a FIFO policy.",
+    "feedback": "Later readers no longer jump ahead of W."
+   },
+   {
+    "key": "lesson:III.08:s06",
+    "title": "Predict",
+    "prompt": "Can a continuous stream of writers delay readers under writer preference?",
+    "feedback": "Yes, without a fairness guarantee."
+   },
+   {
+    "key": "lesson:III.08:s07",
+    "title": "Recap",
+    "prompt": "When can a writer starve? Select the evidence and explain it.",
+    "feedback": "An uninterrupted stream of overlapping readers can keep a reader-preferred lock busy."
+   }
+  ],
+  "related": [
+   "play:P08",
+   "exercise:III.08"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:III.09",
+  "id": "III.09",
+  "kind": "lesson",
+  "title": "Dining philosophers",
+  "intro": "How does a table of philosophers become stuck?",
+  "steps": [
+   {
+    "key": "lesson:III.09:s01",
+    "title": "Seat the group",
+    "prompt": "Select a diner.",
+    "feedback": "Two neighboring forks light."
+   },
+   {
+    "key": "lesson:III.09:s02",
+    "title": "Acquire one",
+    "prompt": "Step all left acquisitions first.",
+    "feedback": "All five forks are held."
+   },
+   {
+    "key": "lesson:III.09:s03",
+    "title": "Request the next",
+    "prompt": "Request every right fork.",
+    "feedback": "Nobody can eat."
+   },
+   {
+    "key": "lesson:III.09:s04",
+    "title": "Order resources",
+    "prompt": "Restart and always take the lower number first.",
+    "feedback": "A circular chain of increasing numbers cannot close."
+   },
+   {
+    "key": "lesson:III.09:s05",
+    "title": "Finish a meal",
+    "prompt": "Allow a waiting neighbor to proceed.",
+    "feedback": "A meal completes. Fairness still needs its own policy."
+   },
+   {
+    "key": "lesson:III.09:s06",
+    "title": "Predict",
+    "prompt": "Why cannot an increasing sequence of fork numbers close a cycle?",
+    "feedback": "The final edge would have to return to a smaller number."
+   },
+   {
+    "key": "lesson:III.09:s07",
+    "title": "Recap",
+    "prompt": "How does a table of philosophers become stuck? Select the evidence and explain it.",
+    "feedback": "Everyone can hold one fork while waiting for the next."
+   }
+  ],
+  "related": [
+   "play:P08",
+   "exercise:III.09"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:III.10",
+  "id": "III.10",
+  "kind": "lesson",
+  "title": "Deadlock characterization",
+  "intro": "Does every cycle prove deadlock?",
+  "steps": [
+   {
+    "key": "lesson:III.10:s01",
+    "title": "Read the graph",
+    "prompt": "Draw A requesting X.",
+    "feedback": "Arrow goes from A to X."
+   },
+   {
+    "key": "lesson:III.10:s02",
+    "title": "Assign resources",
+    "prompt": "Give X to A and Y to B.",
+    "feedback": "Each holds one exclusive resource."
+   },
+   {
+    "key": "lesson:III.10:s03",
+    "title": "Hold and wait",
+    "prompt": "A requests Y and B requests X.",
+    "feedback": "Both hold one and wait for another."
+   },
+   {
+    "key": "lesson:III.10:s04",
+    "title": "Close the cycle",
+    "prompt": "Disallow forced release.",
+    "feedback": "Exclusion, hold-and-wait, no preemption and circular wait coexist."
+   },
+   {
+    "key": "lesson:III.10:s05",
+    "title": "Add capacity",
+    "prompt": "Grant it to B and let B finish.",
+    "feedback": "B releases Y and A can finish."
+   },
+   {
+    "key": "lesson:III.10:s06",
+    "title": "Predict",
+    "prompt": "What else must you know before inferring deadlock from a cycle?",
+    "feedback": "Resource multiplicity and whether another instance can permit progress."
+   },
+   {
+    "key": "lesson:III.10:s07",
+    "title": "Recap",
+    "prompt": "Does every cycle prove deadlock? Select the evidence and explain it.",
+    "feedback": "A cycle suffices for single-instance resource types. Extra instances can permit progress."
+   }
+  ],
+  "related": [
+   "play:P09",
+   "exercise:III.10"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:III.11",
+  "id": "III.11",
+  "kind": "lesson",
+  "title": "Prevention",
+  "intro": "What does preventing deadlock cost?",
+  "steps": [
+   {
+    "key": "lesson:III.11:s01",
+    "title": "Share when possible",
+    "prompt": "Make access read-only.",
+    "feedback": "Exclusive ownership is unnecessary for this object."
+   },
+   {
+    "key": "lesson:III.11:s02",
+    "title": "Request together",
+    "prompt": "Require all resources before work.",
+    "feedback": "A job cannot hold a partial set while waiting."
+   },
+   {
+    "key": "lesson:III.11:s03",
+    "title": "Measure waste",
+    "prompt": "Delay its first use by four ticks.",
+    "feedback": "Four reserved ticks go unused."
+   },
+   {
+    "key": "lesson:III.11:s04",
+    "title": "Allow recovery",
+    "prompt": "Permit preemption only for restorable state.",
+    "feedback": "The waiting job can progress after reassignment."
+   },
+   {
+    "key": "lesson:III.11:s05",
+    "title": "Impose order",
+    "prompt": "Try holding Y=2 then requesting X=1.",
+    "feedback": "The out-of-order request is rejected before a cycle forms."
+   },
+   {
+    "key": "lesson:III.11:s06",
+    "title": "Predict",
+    "prompt": "Can a task holding 3 request 2 under strictly increasing order?",
+    "feedback": "No. It must release and reacquire in order."
+   },
+   {
+    "key": "lesson:III.11:s07",
+    "title": "Recap",
+    "prompt": "What does preventing deadlock cost? Select the evidence and explain it.",
+    "feedback": "Breaking a necessary condition can reduce utilization or constrain requests."
+   }
+  ],
+  "related": [
+   "play:P09",
+   "exercise:III.11"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:III.12",
+  "id": "III.12",
+  "kind": "lesson",
+  "title": "Avoidance and Banker’s algorithm",
+  "intro": "Can an available resource still be unsafe to grant?",
+  "steps": [
+   {
+    "key": "lesson:III.12:s01",
+    "title": "Count the pool",
+    "prompt": "Allocate A=2, B=1.",
+    "feedback": "Available 2."
+   },
+   {
+    "key": "lesson:III.12:s02",
+    "title": "Calculate Need",
+    "prompt": "Set maxima A=4 and B=4.",
+    "feedback": "Needs are 2 and 3."
+   },
+   {
+    "key": "lesson:III.12:s03",
+    "title": "Find a safe order",
+    "prompt": "Choose A first.",
+    "feedback": "Work becomes 4, then B finishes and Work reaches 5."
+   },
+   {
+    "key": "lesson:III.12:s04",
+    "title": "Test B’s request",
+    "prompt": "B asks for 1.",
+    "feedback": "Available 1 and both need 2."
+   },
+   {
+    "key": "lesson:III.12:s05",
+    "title": "Roll back",
+    "prompt": "Run the safety check.",
+    "feedback": "No safe order. Defer the request. This alone does not prove current deadlock."
+   },
+   {
+    "key": "lesson:III.12:s06",
+    "title": "Try A instead",
+    "prompt": "A asks for 1.",
+    "feedback": "Work 1 satisfies A’s remaining need. A then B is safe."
+   },
+   {
+    "key": "lesson:III.12:s07",
+    "title": "Predict",
+    "prompt": "From the initial state, what if A asks for both free units?",
+    "feedback": "Safe. A has all 4, can complete and release enough for B."
+   },
+   {
+    "key": "lesson:III.12:s08",
+    "title": "Recap",
+    "prompt": "Can an available resource still be unsafe to grant? Select the evidence and explain it.",
+    "feedback": "A tentative allocation is safe only if a completion order remains possible under maximum claims."
+   }
+  ],
+  "related": [
+   "play:P09",
+   "lab:L08",
+   "exercise:III.12"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:III.13",
+  "id": "III.13",
+  "kind": "lesson",
+  "title": "Detection and recovery",
+  "intro": "How does detection differ from avoidance?",
+  "steps": [
+   {
+    "key": "lesson:III.13:s01",
+    "title": "Use current requests",
+    "prompt": "Set requests A→Y and B→X.",
+    "feedback": "No free units can satisfy either."
+   },
+   {
+    "key": "lesson:III.13:s02",
+    "title": "Check a third job",
+    "prompt": "Allow C to finish.",
+    "feedback": "Z becomes free but the X/Y cycle remains."
+   },
+   {
+    "key": "lesson:III.13:s03",
+    "title": "Find the blocked set",
+    "prompt": "Inspect unfinished holders.",
+    "feedback": "A and B remain deadlocked."
+   },
+   {
+    "key": "lesson:III.13:s04",
+    "title": "Choose recovery",
+    "prompt": "Abort the cheaper simulated job B.",
+    "feedback": "Y becomes available to A."
+   },
+   {
+    "key": "lesson:III.13:s05",
+    "title": "Verify recovery",
+    "prompt": "Restart B from its checkpoint.",
+    "feedback": "Both can finish. Lost work is recorded."
+   },
+   {
+    "key": "lesson:III.13:s06",
+    "title": "Predict",
+    "prompt": "Would releasing an unrelated Z resolve the X/Y deadlock?",
+    "feedback": "No. Neither blocked request can use Z."
+   },
+   {
+    "key": "lesson:III.13:s07",
+    "title": "Recap",
+    "prompt": "How does detection differ from avoidance? Select the evidence and explain it.",
+    "feedback": "Detection uses outstanding requests. Avoidance considers possible future claims."
+   }
+  ],
+  "related": [
+   "play:P09",
+   "exercise:III.13"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:IV.01",
+  "id": "IV.01",
+  "kind": "lesson",
+  "title": "Main memory and address binding",
+  "intro": "Why is an offset equal to the limit invalid?",
+  "steps": [
+   {
+    "key": "lesson:IV.01:s01",
+    "title": "Bind an address",
+    "prompt": "Select execution-time relocation.",
+    "feedback": "Logical offsets remain fixed while the base changes."
+   },
+   {
+    "key": "lesson:IV.01:s02",
+    "title": "Add the base",
+    "prompt": "Set base 1000 and offset 20.",
+    "feedback": "Physical address 1020."
+   },
+   {
+    "key": "lesson:IV.01:s03",
+    "title": "Test the edge",
+    "prompt": "Set length 100 and offset 99.",
+    "feedback": "1099 is the last valid byte."
+   },
+   {
+    "key": "lesson:IV.01:s04",
+    "title": "Cross the edge",
+    "prompt": "Try offset 100.",
+    "feedback": "Bounds fault. No memory read."
+   },
+   {
+    "key": "lesson:IV.01:s05",
+    "title": "Relocate",
+    "prompt": "Set base 3000 with offset 20.",
+    "feedback": "Physical address changes to 3020."
+   },
+   {
+    "key": "lesson:IV.01:s06",
+    "title": "Predict",
+    "prompt": "Base 800, length 32, offset 31. Which address?",
+    "feedback": "831. Offset 32 would fault."
+   },
+   {
+    "key": "lesson:IV.01:s07",
+    "title": "Recap",
+    "prompt": "Why is an offset equal to the limit invalid? Select the evidence and explain it.",
+    "feedback": "A length of 100 covers offsets 0 through 99."
+   }
+  ],
+  "related": [
+   "play:P10",
+   "exercise:IV.01"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:IV.02",
+  "id": "IV.02",
+  "kind": "lesson",
+  "title": "Contiguous allocation",
+  "intro": "Can a placement choice affect the next request?",
+  "steps": [
+   {
+    "key": "lesson:IV.02:s01",
+    "title": "Read free space",
+    "prompt": "Set sizes 300, 120 and 200.",
+    "feedback": "620 units free."
+   },
+   {
+    "key": "lesson:IV.02:s02",
+    "title": "Run First Fit",
+    "prompt": "Place it in the first adequate hole.",
+    "feedback": "Holes 190, 120, 200."
+   },
+   {
+    "key": "lesson:IV.02:s03",
+    "title": "Add a large job",
+    "prompt": "Try to place it.",
+    "feedback": "Allocation fails despite 510 free."
+   },
+   {
+    "key": "lesson:IV.02:s04",
+    "title": "Run Best Fit",
+    "prompt": "Place 110 in the smallest suitable hole.",
+    "feedback": "Holes 300, 10, 200."
+   },
+   {
+    "key": "lesson:IV.02:s05",
+    "title": "Retry",
+    "prompt": "Allocate 250.",
+    "feedback": "Holes 50, 10, 200. This example does not guarantee Best Fit always wins."
+   },
+   {
+    "key": "lesson:IV.02:s06",
+    "title": "Predict",
+    "prompt": "Holes 90, 150 and 110. Place 100 using Best Fit.",
+    "feedback": "Choose 110 and leave 10."
+   },
+   {
+    "key": "lesson:IV.02:s07",
+    "title": "Recap",
+    "prompt": "Can a placement choice affect the next request? Select the evidence and explain it.",
+    "feedback": "Using a large hole first may leave no room for a later large request."
+   }
+  ],
+  "related": [
+   "play:P10",
+   "lab:L09",
+   "exercise:IV.02"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:IV.03",
+  "id": "IV.03",
+  "kind": "lesson",
+  "title": "Fragmentation and compaction",
+  "intro": "Where did the missing space go?",
+  "steps": [
+   {
+    "key": "lesson:IV.03:s01",
+    "title": "Round a request",
+    "prompt": "Inspect unused capacity.",
+    "feedback": "30 units are internal waste."
+   },
+   {
+    "key": "lesson:IV.03:s02",
+    "title": "Split free space",
+    "prompt": "Request 200 MiB contiguously.",
+    "feedback": "256 MiB free but largest hole 128."
+   },
+   {
+    "key": "lesson:IV.03:s03",
+    "title": "Move the obstacle",
+    "prompt": "Enable relocation and compact.",
+    "feedback": "64 MiB copied. One 256 MiB hole remains."
+   },
+   {
+    "key": "lesson:IV.03:s04",
+    "title": "Retry",
+    "prompt": "Allocate 200 MiB.",
+    "feedback": "56 MiB free."
+   },
+   {
+    "key": "lesson:IV.03:s05",
+    "title": "Compare paging",
+    "prompt": "Use the original two holes.",
+    "feedback": "50 frames suffice if all are available and aligned."
+   },
+   {
+    "key": "lesson:IV.03:s06",
+    "title": "Predict",
+    "prompt": "A 65-byte request receives a 96-byte fixed partition. Identify the waste.",
+    "feedback": "31 bytes of internal fragmentation."
+   },
+   {
+    "key": "lesson:IV.03:s07",
+    "title": "Recap",
+    "prompt": "Where did the missing space go? Select the evidence and explain it.",
+    "feedback": "Internal waste sits inside an allocation. External fragmentation splits free space between allocations."
+   }
+  ],
+  "related": [
+   "play:P10",
+   "lab:L09",
+   "exercise:IV.03"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:IV.04",
+  "id": "IV.04",
+  "kind": "lesson",
+  "title": "Paging",
+  "intro": "What changes in translation and what stays fixed?",
+  "steps": [
+   {
+    "key": "lesson:IV.04:s01",
+    "title": "Choose a page size",
+    "prompt": "Set 1024 bytes.",
+    "feedback": "Each page has offsets 0–1023."
+   },
+   {
+    "key": "lesson:IV.04:s02",
+    "title": "Split the address",
+    "prompt": "Divide by 1024.",
+    "feedback": "Page 2, remainder 452."
+   },
+   {
+    "key": "lesson:IV.04:s03",
+    "title": "Find a frame",
+    "prompt": "Map page 2 to frame 7.",
+    "feedback": "Frame base 7168."
+   },
+   {
+    "key": "lesson:IV.04:s04",
+    "title": "Recombine",
+    "prompt": "Add 452.",
+    "feedback": "Physical address 7620."
+   },
+   {
+    "key": "lesson:IV.04:s05",
+    "title": "Change the map",
+    "prompt": "Map page 2 to frame 3.",
+    "feedback": "Physical address 3524, offset still 452."
+   },
+   {
+    "key": "lesson:IV.04:s06",
+    "title": "Predict",
+    "prompt": "Page size 1024, logical address 1030, page 1 maps to frame 4.",
+    "feedback": "Offset 6. Physical address 4102."
+   },
+   {
+    "key": "lesson:IV.04:s07",
+    "title": "Recap",
+    "prompt": "What changes in translation and what stays fixed? Select the evidence and explain it.",
+    "feedback": "The frame replaces the page number. The offset stays unchanged."
+   }
+  ],
+  "related": [
+   "play:P11",
+   "exercise:IV.04"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:IV.05",
+  "id": "IV.05",
+  "kind": "lesson",
+  "title": "Page-table structure",
+  "intro": "When does a multilevel table save space?",
+  "steps": [
+   {
+    "key": "lesson:IV.05:s01",
+    "title": "Size a flat table",
+    "prompt": "Use 16-bit addresses and 256-byte pages.",
+    "feedback": "256 entries. At 4 bytes each the table needs 1024 bytes."
+   },
+   {
+    "key": "lesson:IV.05:s02",
+    "title": "Split the index",
+    "prompt": "Select address 0x2A10.",
+    "feedback": "Directory 2, leaf index A, offset 0x10."
+   },
+   {
+    "key": "lesson:IV.05:s03",
+    "title": "Allocate sparsely",
+    "prompt": "Use just that directory region.",
+    "feedback": "16 directory and 16 leaf entries total 128 bytes in the packed model."
+   },
+   {
+    "key": "lesson:IV.05:s04",
+    "title": "Walk the tables",
+    "prompt": "Disable translation caching.",
+    "feedback": "Two table reads plus one data access under simplified assumptions."
+   },
+   {
+    "key": "lesson:IV.05:s05",
+    "title": "Cache a translation",
+    "prompt": "Read the same mapped page again.",
+    "feedback": "A TLB hit skips the walk. A TLB miss alone is not a page fault."
+   },
+   {
+    "key": "lesson:IV.05:s06",
+    "title": "Predict",
+    "prompt": "What does a TLB miss prove about page residency?",
+    "feedback": "Nothing by itself. Check the page table."
+   },
+   {
+    "key": "lesson:IV.05:s07",
+    "title": "Recap",
+    "prompt": "When does a multilevel table save space? Select the evidence and explain it.",
+    "feedback": "Sparse address ranges can omit unused lower-level tables."
+   }
+  ],
+  "related": [
+   "play:P11",
+   "exercise:IV.05"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:IV.06",
+  "id": "IV.06",
+  "kind": "lesson",
+  "title": "Segmentation",
+  "intro": "Why check the segment before adding the offset?",
+  "steps": [
+   {
+    "key": "lesson:IV.06:s01",
+    "title": "Name the regions",
+    "prompt": "Select data.",
+    "feedback": "Its base and length appear."
+   },
+   {
+    "key": "lesson:IV.06:s02",
+    "title": "Translate",
+    "prompt": "Use base 4000, length 300, offset 25.",
+    "feedback": "Address 4025."
+   },
+   {
+    "key": "lesson:IV.06:s03",
+    "title": "Test bounds",
+    "prompt": "Try offset 300.",
+    "feedback": "Outside the region."
+   },
+   {
+    "key": "lesson:IV.06:s04",
+    "title": "Test permission",
+    "prompt": "Choose a valid code offset and write.",
+    "feedback": "Protection fault despite valid bounds."
+   },
+   {
+    "key": "lesson:IV.06:s05",
+    "title": "Compare paging",
+    "prompt": "Grow data by 100 units.",
+    "feedback": "The segment needs suitable space. Pages can occupy separate frames."
+   },
+   {
+    "key": "lesson:IV.06:s06",
+    "title": "Predict",
+    "prompt": "Length 80, offset 80. Does a valid segment base make this legal?",
+    "feedback": "No. The maximum valid offset is 79."
+   },
+   {
+    "key": "lesson:IV.06:s07",
+    "title": "Recap",
+    "prompt": "Why check the segment before adding the offset? Select the evidence and explain it.",
+    "feedback": "Each segment has its own bounds and access permissions."
+   }
+  ],
+  "related": [
+   "play:P11",
+   "exercise:IV.06"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:IV.07",
+  "id": "IV.07",
+  "kind": "lesson",
+  "title": "Virtual memory and demand paging",
+  "intro": "What makes a page fault recoverable?",
+  "steps": [
+   {
+    "key": "lesson:IV.07:s01",
+    "title": "Issue a load",
+    "prompt": "Choose a present readable page.",
+    "feedback": "The load completes."
+   },
+   {
+    "key": "lesson:IV.07:s02",
+    "title": "Miss in RAM",
+    "prompt": "Access a legal nonresident page.",
+    "feedback": "A fault transfers control to the OS."
+   },
+   {
+    "key": "lesson:IV.07:s03",
+    "title": "Validate",
+    "prompt": "Try an unmapped address instead.",
+    "feedback": "An invalid access takes the error path without a disk fetch."
+   },
+   {
+    "key": "lesson:IV.07:s04",
+    "title": "Fetch",
+    "prompt": "Return to the legal absent page.",
+    "feedback": "The requesting task waits during simulated I/O."
+   },
+   {
+    "key": "lesson:IV.07:s05",
+    "title": "Update",
+    "prompt": "Complete I/O.",
+    "feedback": "The mapping becomes present."
+   },
+   {
+    "key": "lesson:IV.07:s06",
+    "title": "Restart",
+    "prompt": "Retry the same address.",
+    "feedback": "The value returns without repeating the completed fetch."
+   },
+   {
+    "key": "lesson:IV.07:s07",
+    "title": "Predict",
+    "prompt": "Must every recoverable fault fetch a disk block?",
+    "feedback": "No. A fresh demand-zero page can be initialized in RAM."
+   },
+   {
+    "key": "lesson:IV.07:s08",
+    "title": "Recap",
+    "prompt": "What makes a page fault recoverable? Select the evidence and explain it.",
+    "feedback": "A legal mapping can be absent from RAM and fetched on demand."
+   }
+  ],
+  "related": [
+   "play:P11",
+   "exercise:IV.07"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:IV.08",
+  "id": "IV.08",
+  "kind": "lesson",
+  "title": "FIFO replacement",
+  "intro": "Can more frames produce more FIFO faults?",
+  "steps": [
+   {
+    "key": "lesson:IV.08:s01",
+    "title": "Fill a queue",
+    "prompt": "Read 1,2,3.",
+    "feedback": "Three faults and oldest page 1."
+   },
+   {
+    "key": "lesson:IV.08:s02",
+    "title": "Hit a page",
+    "prompt": "Read 1 again.",
+    "feedback": "A hit does not refresh FIFO arrival order."
+   },
+   {
+    "key": "lesson:IV.08:s03",
+    "title": "Replace",
+    "prompt": "Read 4.",
+    "feedback": "Page 1 leaves."
+   },
+   {
+    "key": "lesson:IV.08:s04",
+    "title": "Measure",
+    "prompt": "Run 1,2,3,4,1,2,5,1,2,3,4,5 with three frames.",
+    "feedback": "9 faults."
+   },
+   {
+    "key": "lesson:IV.08:s05",
+    "title": "Add capacity",
+    "prompt": "Reset and replay the identical trace.",
+    "feedback": "10 faults. Highlight the first differing eviction."
+   },
+   {
+    "key": "lesson:IV.08:s06",
+    "title": "Predict",
+    "prompt": "Two empty FIFO frames, references 1,2,1,3. Who leaves?",
+    "feedback": "Page 1, despite the recent hit."
+   },
+   {
+    "key": "lesson:IV.08:s07",
+    "title": "Recap",
+    "prompt": "Can more frames produce more FIFO faults? Select the evidence and explain it.",
+    "feedback": "Yes. FIFO can evict a useful older page despite extra capacity."
+   }
+  ],
+  "related": [
+   "play:P12",
+   "lab:L10",
+   "exercise:IV.08"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:IV.09",
+  "id": "IV.09",
+  "kind": "lesson",
+  "title": "LRU replacement",
+  "intro": "How does a hit change LRU replacement?",
+  "steps": [
+   {
+    "key": "lesson:IV.09:s01",
+    "title": "Fill frames",
+    "prompt": "Read 1,2,3 into three frames.",
+    "feedback": "Oldest to newest is 1,2,3."
+   },
+   {
+    "key": "lesson:IV.09:s02",
+    "title": "Touch a resident page",
+    "prompt": "Read 1.",
+    "feedback": "Order becomes 2,3,1."
+   },
+   {
+    "key": "lesson:IV.09:s03",
+    "title": "Replace",
+    "prompt": "Read 4.",
+    "feedback": "Page 2 leaves."
+   },
+   {
+    "key": "lesson:IV.09:s04",
+    "title": "Test the difference",
+    "prompt": "Read 1 again.",
+    "feedback": "LRU hits. FIFO misses after its earlier eviction of 1."
+   },
+   {
+    "key": "lesson:IV.09:s05",
+    "title": "Count",
+    "prompt": "Use full trace 1,2,3,1,4,1.",
+    "feedback": "LRU has 4 faults and 2 hits."
+   },
+   {
+    "key": "lesson:IV.09:s06",
+    "title": "Predict",
+    "prompt": "Two empty LRU frames, references 1,2,1,3. Who leaves?",
+    "feedback": "Page 2."
+   },
+   {
+    "key": "lesson:IV.09:s07",
+    "title": "Recap",
+    "prompt": "How does a hit change LRU replacement? Select the evidence and explain it.",
+    "feedback": "A referenced page becomes most recently used even when no new page enters."
+   }
+  ],
+  "related": [
+   "play:P12",
+   "lab:L10",
+   "exercise:IV.09"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:IV.10",
+  "id": "IV.10",
+  "kind": "lesson",
+  "title": "Optimal replacement",
+  "intro": "Why can Optimal serve as a benchmark?",
+  "steps": [
+   {
+    "key": "lesson:IV.10:s01",
+    "title": "Load three pages",
+    "prompt": "Start with 1,2,3.",
+    "feedback": "All frames occupied."
+   },
+   {
+    "key": "lesson:IV.10:s02",
+    "title": "Look ahead",
+    "prompt": "Use suffix 1,2,3.",
+    "feedback": "Page 3 has the latest next use."
+   },
+   {
+    "key": "lesson:IV.10:s03",
+    "title": "Evict",
+    "prompt": "Advance through 1 and 2.",
+    "feedback": "Both hit."
+   },
+   {
+    "key": "lesson:IV.10:s04",
+    "title": "Choose again",
+    "prompt": "Inspect the empty future.",
+    "feedback": "All residents tie because none will be used again."
+   },
+   {
+    "key": "lesson:IV.10:s05",
+    "title": "Hide the future",
+    "prompt": "Try predicting on an unseen suffix.",
+    "feedback": "A live OS lacks this guarantee. Full example has 5 faults."
+   },
+   {
+    "key": "lesson:IV.10:s06",
+    "title": "Predict",
+    "prompt": "Residents A,B,C with future A,C,A,C. Who leaves on a new miss?",
+    "feedback": "B is never used again."
+   },
+   {
+    "key": "lesson:IV.10:s07",
+    "title": "Recap",
+    "prompt": "Why can Optimal serve as a benchmark? Select the evidence and explain it.",
+    "feedback": "Knowing the complete future lets it evict the resident whose next use is farthest away."
+   }
+  ],
+  "related": [
+   "play:P12",
+   "lab:L10",
+   "exercise:IV.10"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:IV.11",
+  "id": "IV.11",
+  "kind": "lesson",
+  "title": "Frame allocation",
+  "intro": "Who gives up a frame when another process faults?",
+  "steps": [
+   {
+    "key": "lesson:IV.11:s01",
+    "title": "Divide equally",
+    "prompt": "Choose equal allocation.",
+    "feedback": "Four each."
+   },
+   {
+    "key": "lesson:IV.11:s02",
+    "title": "Allocate by size",
+    "prompt": "Use proportional allocation.",
+    "feedback": "Two frames for A and six for B."
+   },
+   {
+    "key": "lesson:IV.11:s03",
+    "title": "Choose locally",
+    "prompt": "Make A fault under local LRU.",
+    "feedback": "Only A’s frames are eligible."
+   },
+   {
+    "key": "lesson:IV.11:s04",
+    "title": "Choose globally",
+    "prompt": "Make B own the oldest page.",
+    "feedback": "A can replace B’s page under global LRU."
+   },
+   {
+    "key": "lesson:IV.11:s05",
+    "title": "Check impact",
+    "prompt": "Reference the evicted page.",
+    "feedback": "B faults in the global branch."
+   },
+   {
+    "key": "lesson:IV.11:s06",
+    "title": "Predict",
+    "prompt": "Split 12 frames proportionally between sizes 10 and 30.",
+    "feedback": "Three and nine."
+   },
+   {
+    "key": "lesson:IV.11:s07",
+    "title": "Recap",
+    "prompt": "Who gives up a frame when another process faults? Select the evidence and explain it.",
+    "feedback": "Local replacement restricts victims to the requester. Global policies can take another process’s frame."
+   }
+  ],
+  "related": [
+   "play:P12",
+   "exercise:IV.11"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:IV.12",
+  "id": "IV.12",
+  "kind": "lesson",
+  "title": "Thrashing",
+  "intro": "Why can adding work reduce useful progress?",
+  "steps": [
+   {
+    "key": "lesson:IV.12:s01",
+    "title": "Measure locality",
+    "prompt": "Repeat 1,2,3.",
+    "feedback": "Three distinct pages form this working set."
+   },
+   {
+    "key": "lesson:IV.12:s02",
+    "title": "Fit the set",
+    "prompt": "Run 1,2,3 twice with LRU.",
+    "feedback": "Three faults then three hits."
+   },
+   {
+    "key": "lesson:IV.12:s03",
+    "title": "Reduce capacity",
+    "prompt": "Replay with two frames.",
+    "feedback": "All six references fault."
+   },
+   {
+    "key": "lesson:IV.12:s04",
+    "title": "Charge for I/O",
+    "prompt": "Charge 10 extra ticks per fault.",
+    "feedback": "Six faults add 60 ticks versus 30 for three."
+   },
+   {
+    "key": "lesson:IV.12:s05",
+    "title": "Adjust load",
+    "prompt": "Restore the third frame and replay.",
+    "feedback": "Useful progress recovers after warm-up."
+   },
+   {
+    "key": "lesson:IV.12:s06",
+    "title": "Predict",
+    "prompt": "Four distinct pages repeat cyclically in three LRU frames. What happens?",
+    "feedback": "Every reference faults from an empty start."
+   },
+   {
+    "key": "lesson:IV.12:s07",
+    "title": "Recap",
+    "prompt": "Why can adding work reduce useful progress? Select the evidence and explain it.",
+    "feedback": "Repeatedly fetching evicted pages can dominate execution."
+   }
+  ],
+  "related": [
+   "play:P12",
+   "exercise:IV.12"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:IV.13",
+  "id": "IV.13",
+  "kind": "lesson",
+  "title": "Mass storage",
+  "intro": "Why does a moving head matter for a disk but not an SSD?",
+  "steps": [
+   {
+    "key": "lesson:IV.13:s01",
+    "title": "Find a track",
+    "prompt": "Select a distant track.",
+    "feedback": "A seek interval appears."
+   },
+   {
+    "key": "lesson:IV.13:s02",
+    "title": "Wait for a sector",
+    "prompt": "Set 6000 RPM.",
+    "feedback": "One revolution is 10 ms. Uniform average rotational wait is 5 ms."
+   },
+   {
+    "key": "lesson:IV.13:s03",
+    "title": "Transfer",
+    "prompt": "Use seek 4 ms, wait 5 ms and transfer 1 ms.",
+    "feedback": "Service time is 10 ms excluding queueing."
+   },
+   {
+    "key": "lesson:IV.13:s04",
+    "title": "Queue work",
+    "prompt": "Add 3 ms of queue delay.",
+    "feedback": "Total response becomes 13 ms."
+   },
+   {
+    "key": "lesson:IV.13:s05",
+    "title": "Compare flash",
+    "prompt": "Select SSD.",
+    "feedback": "Mechanical seek and rotation disappear. Controller and media delays remain."
+   },
+   {
+    "key": "lesson:IV.13:s06",
+    "title": "Predict",
+    "prompt": "At 7200 RPM what is the average rotational wait under uniform arrival?",
+    "feedback": "Half of 60/7200 seconds, about 4.17 ms."
+   },
+   {
+    "key": "lesson:IV.13:s07",
+    "title": "Recap",
+    "prompt": "Why does a moving head matter for a disk but not an SSD? Select the evidence and explain it.",
+    "feedback": "A rotating disk must position mechanical parts. Flash uses an electronic mapping path."
+   }
+  ],
+  "related": [
+   "play:P13",
+   "exercise:IV.13"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:IV.14",
+  "id": "IV.14",
+  "kind": "lesson",
+  "title": "Disk scheduling",
+  "intro": "How can identical requests produce different head travel?",
+  "steps": [
+   {
+    "key": "lesson:IV.14:s01",
+    "title": "Start a trace",
+    "prompt": "Start at 50 with requests 10,90,60.",
+    "feedback": "Queue order and increasing initial direction appear."
+   },
+   {
+    "key": "lesson:IV.14:s02",
+    "title": "Run FCFS",
+    "prompt": "Choose FCFS.",
+    "feedback": "40 + 80 + 30 = 150 cylinders."
+   },
+   {
+    "key": "lesson:IV.14:s03",
+    "title": "Run SSTF",
+    "prompt": "Choose shortest seek first.",
+    "feedback": "60,90,10 gives 120."
+   },
+   {
+    "key": "lesson:IV.14:s04",
+    "title": "Compare SCAN and LOOK",
+    "prompt": "Stop when the final request completes.",
+    "feedback": "SCAN touches 99 and totals 138. LOOK reverses at 90 and totals 120."
+   },
+   {
+    "key": "lesson:IV.14:s05",
+    "title": "Compare circular policies",
+    "prompt": "Count wrap travel in both policies.",
+    "feedback": "C-SCAN via 99 and 0 totals 158. C-LOOK jumps 90 to 10 and totals 120."
+   },
+   {
+    "key": "lesson:IV.14:s06",
+    "title": "Measure fairness",
+    "prompt": "Keep inserting close arrivals before SSTF chooses.",
+    "feedback": "The distant request’s waiting time increases."
+   },
+   {
+    "key": "lesson:IV.14:s07",
+    "title": "Predict",
+    "prompt": "Head 50, requests 45 and 55. Is SSTF uniquely determined?",
+    "feedback": "No. State the tie rule before choosing."
+   },
+   {
+    "key": "lesson:IV.14:s08",
+    "title": "Recap",
+    "prompt": "How can identical requests produce different head travel? Select the evidence and explain it.",
+    "feedback": "Service order, initial direction and endpoint rules all change the path."
+   }
+  ],
+  "related": [
+   "play:P13",
+   "exercise:IV.14"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:V.01",
+  "id": "V.01",
+  "kind": "lesson",
+  "title": "File concepts and operations",
+  "intro": "Does closing a file delete it?",
+  "steps": [
+   {
+    "key": "lesson:V.01:s01",
+    "title": "Create",
+    "prompt": "Create an empty notes.txt.",
+    "feedback": "Size 0."
+   },
+   {
+    "key": "lesson:V.01:s02",
+    "title": "Open",
+    "prompt": "Open for reading and writing.",
+    "feedback": "An open handle and offset 0 appear."
+   },
+   {
+    "key": "lesson:V.01:s03",
+    "title": "Write",
+    "prompt": "Write ABC.",
+    "feedback": "Size 3 and offset 3."
+   },
+   {
+    "key": "lesson:V.01:s04",
+    "title": "Seek and read",
+    "prompt": "Seek to byte 1 then read one byte.",
+    "feedback": "B returns and offset becomes 2."
+   },
+   {
+    "key": "lesson:V.01:s05",
+    "title": "Close and remove",
+    "prompt": "Close, check the name, then unlink the only name.",
+    "feedback": "The name survives close but disappears after unlink."
+   },
+   {
+    "key": "lesson:V.01:s06",
+    "title": "Predict",
+    "prompt": "Overwrite byte 1 of ABC with X without truncation.",
+    "feedback": "AXC, still three bytes."
+   },
+   {
+    "key": "lesson:V.01:s07",
+    "title": "Recap",
+    "prompt": "Does closing a file delete it? Select the evidence and explain it.",
+    "feedback": "Closing a descriptor ends that open reference. The named file normally remains."
+   }
+  ],
+  "related": [
+   "play:P14",
+   "lab:L01",
+   "exercise:V.01"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:V.02",
+  "id": "V.02",
+  "kind": "lesson",
+  "title": "Access methods",
+  "intro": "Which method reaches a known record with the least searching?",
+  "steps": [
+   {
+    "key": "lesson:V.02:s01",
+    "title": "Lay out records",
+    "prompt": "Number them 0 to 4.",
+    "feedback": "Record 4 begins at byte 80."
+   },
+   {
+    "key": "lesson:V.02:s02",
+    "title": "Read sequentially",
+    "prompt": "Read through record 4.",
+    "feedback": "Five record reads in the model."
+   },
+   {
+    "key": "lesson:V.02:s03",
+    "title": "Jump directly",
+    "prompt": "Compute 4 × 20.",
+    "feedback": "One target record read at byte 80."
+   },
+   {
+    "key": "lesson:V.02:s04",
+    "title": "Use a key",
+    "prompt": "Search by student ID.",
+    "feedback": "Index lookup followed by a record read."
+   },
+   {
+    "key": "lesson:V.02:s05",
+    "title": "Change lengths",
+    "prompt": "Double the first record to 40 bytes.",
+    "feedback": "Record 4 now starts at 100. The old fixed formula fails."
+   },
+   {
+    "key": "lesson:V.02:s06",
+    "title": "Predict",
+    "prompt": "Where does fixed record 7 start if records are 12 bytes and numbered from zero?",
+    "feedback": "Byte 84."
+   },
+   {
+    "key": "lesson:V.02:s07",
+    "title": "Recap",
+    "prompt": "Which method reaches a known record with the least searching? Select the evidence and explain it.",
+    "feedback": "Direct addressing can jump when record position and size are known."
+   }
+  ],
+  "related": [
+   "play:P14",
+   "exercise:V.02"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:V.03",
+  "id": "V.03",
+  "kind": "lesson",
+  "title": "Directory structures",
+  "intro": "Can two users keep different files with the same name?",
+  "steps": [
+   {
+    "key": "lesson:V.03:s01",
+    "title": "Share one directory",
+    "prompt": "Create both without replacement.",
+    "feedback": "The second name collides."
+   },
+   {
+    "key": "lesson:V.03:s02",
+    "title": "Split by user",
+    "prompt": "Repeat creation.",
+    "feedback": "Both succeed under distinct paths."
+   },
+   {
+    "key": "lesson:V.03:s03",
+    "title": "Grow a tree",
+    "prompt": "Move one file below it.",
+    "feedback": "Its absolute path changes."
+   },
+   {
+    "key": "lesson:V.03:s04",
+    "title": "Share a file",
+    "prompt": "Create a hard link on the same file system.",
+    "feedback": "Both show the same object identity."
+   },
+   {
+    "key": "lesson:V.03:s05",
+    "title": "Remove one name",
+    "prompt": "Remove the original entry.",
+    "feedback": "The other link still reaches the data."
+   },
+   {
+    "key": "lesson:V.03:s06",
+    "title": "Predict",
+    "prompt": "Can two hard links have different names and the same inode on one volume?",
+    "feedback": "Yes, both names can designate the same file."
+   },
+   {
+    "key": "lesson:V.03:s07",
+    "title": "Recap",
+    "prompt": "Can two users keep different files with the same name? Select the evidence and explain it.",
+    "feedback": "Separate directories can map the same name to different file objects."
+   }
+  ],
+  "related": [
+   "play:P14",
+   "lab:L11",
+   "exercise:V.03"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:V.04",
+  "id": "V.04",
+  "kind": "lesson",
+  "title": "File protection",
+  "intro": "Why might a readable file still be inaccessible?",
+  "steps": [
+   {
+    "key": "lesson:V.04:s01",
+    "title": "Select identity",
+    "prompt": "Act as an ordinary nonowner outside the file group.",
+    "feedback": "Other permission bits apply under basic Unix permissions."
+   },
+   {
+    "key": "lesson:V.04:s02",
+    "title": "Read a file",
+    "prompt": "Choose 644 with traversable directories.",
+    "feedback": "Read allowed, write denied."
+   },
+   {
+    "key": "lesson:V.04:s03",
+    "title": "Remove search access",
+    "prompt": "Remove traversal permission for that user.",
+    "feedback": "Access fails before reaching the file."
+   },
+   {
+    "key": "lesson:V.04:s04",
+    "title": "Compare listing",
+    "prompt": "Give search without read on the directory.",
+    "feedback": "A known readable name can open although listing is denied."
+   },
+   {
+    "key": "lesson:V.04:s05",
+    "title": "Check removal",
+    "prompt": "Use a writable searchable nonsticky parent and ordinary read-only file.",
+    "feedback": "Directory permissions can allow unlink despite no file write permission."
+   },
+   {
+    "key": "lesson:V.04:s06",
+    "title": "Predict",
+    "prompt": "Can a user traverse a known path without listing the directory?",
+    "feedback": "Yes, with search permission and suitable access to the target."
+   },
+   {
+    "key": "lesson:V.04:s07",
+    "title": "Recap",
+    "prompt": "Why might a readable file still be inaccessible? Select the evidence and explain it.",
+    "feedback": "The caller must also traverse every directory on its path."
+   }
+  ],
+  "related": [
+   "play:P15",
+   "lab:L01",
+   "exercise:V.04"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:V.05",
+  "id": "V.05",
+  "kind": "lesson",
+  "title": "Discretionary and mandatory access control",
+  "intro": "Can a file owner always grant access?",
+  "steps": [
+   {
+    "key": "lesson:V.05:s01",
+    "title": "Choose a resource",
+    "prompt": "Select an ordinary peer.",
+    "feedback": "Owner-only access blocks the peer."
+   },
+   {
+    "key": "lesson:V.05:s02",
+    "title": "Grant discretionarily",
+    "prompt": "Owner grants read in the DAC model.",
+    "feedback": "The peer can read under DAC alone."
+   },
+   {
+    "key": "lesson:V.05:s03",
+    "title": "Add labels",
+    "prompt": "Select a lower-cleared reader.",
+    "feedback": "The illustrative no-read-up rule blocks access."
+   },
+   {
+    "key": "lesson:V.05:s04",
+    "title": "Combine checks",
+    "prompt": "Grant adequate clearance but remove DAC permission.",
+    "feedback": "Access remains denied."
+   },
+   {
+    "key": "lesson:V.05:s05",
+    "title": "Explain approval",
+    "prompt": "Satisfy both checks.",
+    "feedback": "Access succeeds under this example policy. Other MAC policies can differ."
+   },
+   {
+    "key": "lesson:V.05:s06",
+    "title": "Predict",
+    "prompt": "Does owner consent override the illustrative mandatory rule?",
+    "feedback": "No. Both checks must allow the request."
+   },
+   {
+    "key": "lesson:V.05:s07",
+    "title": "Recap",
+    "prompt": "Can a file owner always grant access? Select the evidence and explain it.",
+    "feedback": "A mandatory rule may still prohibit an operation the owner permits."
+   }
+  ],
+  "related": [
+   "play:P15",
+   "exercise:V.05"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:V.06",
+  "id": "V.06",
+  "kind": "lesson",
+  "title": "File-system structure",
+  "intro": "When is a save durable?",
+  "steps": [
+   {
+    "key": "lesson:V.06:s01",
+    "title": "Edit",
+    "prompt": "Append C to previously durable AB.",
+    "feedback": "The editor shows ABC while storage retains AB."
+   },
+   {
+    "key": "lesson:V.06:s02",
+    "title": "Write",
+    "prompt": "Issue a successful buffered write.",
+    "feedback": "The application sees success and a dirty page appears."
+   },
+   {
+    "key": "lesson:V.06:s03",
+    "title": "Map",
+    "prompt": "Inspect the selected block.",
+    "feedback": "The file system identifies the backing location."
+   },
+   {
+    "key": "lesson:V.06:s04",
+    "title": "Submit I/O",
+    "prompt": "Start writeback.",
+    "feedback": "The device shows pending work."
+   },
+   {
+    "key": "lesson:V.06:s05",
+    "title": "Synchronize",
+    "prompt": "Wait for successful fsync on this existing file with a correctly functioning storage stack.",
+    "feedback": "The model marks the file data durable."
+   },
+   {
+    "key": "lesson:V.06:s06",
+    "title": "Compare restart",
+    "prompt": "Compare a pre-writeback snapshot with the synchronized one.",
+    "feedback": "The early branch may lose C. The synchronized branch retains ABC."
+   },
+   {
+    "key": "lesson:V.06:s07",
+    "title": "Predict",
+    "prompt": "If the editor never sent its last character to the OS, would syncing an older file include it?",
+    "feedback": "No. The new character exists only in the editor."
+   },
+   {
+    "key": "lesson:V.06:s08",
+    "title": "Recap",
+    "prompt": "When is a save durable? Select the evidence and explain it.",
+    "feedback": "A successful buffered write alone does not prove the data has reached persistent storage."
+   }
+  ],
+  "related": [
+   "play:P14",
+   "exercise:V.06"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:V.07",
+  "id": "V.07",
+  "kind": "lesson",
+  "title": "Directory implementation",
+  "intro": "Does hashing avoid every comparison?",
+  "steps": [
+   {
+    "key": "lesson:V.07:s01",
+    "title": "Create a directory",
+    "prompt": "Insert cat, dog, sun, map.",
+    "feedback": "Four entries exist."
+   },
+   {
+    "key": "lesson:V.07:s02",
+    "title": "Scan",
+    "prompt": "Find map by linear search.",
+    "feedback": "Four name comparisons."
+   },
+   {
+    "key": "lesson:V.07:s03",
+    "title": "Choose a toy hash",
+    "prompt": "Search for map.",
+    "feedback": "The m bucket contains one candidate."
+   },
+   {
+    "key": "lesson:V.07:s04",
+    "title": "Force a collision",
+    "prompt": "Append moon and search for it.",
+    "feedback": "Two candidate comparisons in insertion order."
+   },
+   {
+    "key": "lesson:V.07:s05",
+    "title": "Check a miss",
+    "prompt": "Search for mist.",
+    "feedback": "The hash locates candidates but neither name matches."
+   },
+   {
+    "key": "lesson:V.07:s06",
+    "title": "Predict",
+    "prompt": "If every name hashes to one bucket, how many comparisons might a missing name require?",
+    "feedback": "Every entry in the chain."
+   },
+   {
+    "key": "lesson:V.07:s07",
+    "title": "Recap",
+    "prompt": "Does hashing avoid every comparison? Select the evidence and explain it.",
+    "feedback": "Collisions still require checking candidate names."
+   }
+  ],
+  "related": [
+   "play:P14",
+   "lab:L11",
+   "exercise:V.07"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:V.08",
+  "id": "V.08",
+  "kind": "lesson",
+  "title": "Allocation methods",
+  "intro": "Which allocation method can grow without adjacent space?",
+  "steps": [
+   {
+    "key": "lesson:V.08:s01",
+    "title": "Find room",
+    "prompt": "Request three data blocks.",
+    "feedback": "2–4 form a contiguous run."
+   },
+   {
+    "key": "lesson:V.08:s02",
+    "title": "Grow contiguously",
+    "prompt": "Append one block with relocation disabled.",
+    "feedback": "Growth in place fails because 5 is occupied."
+   },
+   {
+    "key": "lesson:V.08:s03",
+    "title": "Follow pointers",
+    "prompt": "Read the fourth block from the head.",
+    "feedback": "Three links must be followed."
+   },
+   {
+    "key": "lesson:V.08:s04",
+    "title": "Use an index",
+    "prompt": "Look up logical block 3.",
+    "feedback": "The index points to 8. One metadata block is used."
+   },
+   {
+    "key": "lesson:V.08:s05",
+    "title": "Compare overhead",
+    "prompt": "Hide the index from the free list.",
+    "feedback": "All five originally free blocks are accounted for."
+   },
+   {
+    "key": "lesson:V.08:s06",
+    "title": "Predict",
+    "prompt": "How many data blocks remain if one of five available blocks stores the index?",
+    "feedback": "Four data blocks."
+   },
+   {
+    "key": "lesson:V.08:s07",
+    "title": "Recap",
+    "prompt": "Which allocation method can grow without adjacent space? Select the evidence and explain it.",
+    "feedback": "Linked and indexed schemes can add a nonadjacent free block."
+   }
+  ],
+  "related": [
+   "play:P14",
+   "exercise:V.08"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:V.09",
+  "id": "V.09",
+  "kind": "lesson",
+  "title": "Free-space management",
+  "intro": "How can we prove that no disk blocks were lost?",
+  "steps": [
+   {
+    "key": "lesson:V.09:s01",
+    "title": "Build a bitmap",
+    "prompt": "Start with free blocks 1,2,3,6.",
+    "feedback": "Bitmap 01110010 for blocks 0–7."
+   },
+   {
+    "key": "lesson:V.09:s02",
+    "title": "Allocate",
+    "prompt": "Take 1 and 2.",
+    "feedback": "Bitmap 00010010, two free."
+   },
+   {
+    "key": "lesson:V.09:s03",
+    "title": "Follow a free list",
+    "prompt": "Start at the free-list head.",
+    "feedback": "3 leads to 6."
+   },
+   {
+    "key": "lesson:V.09:s04",
+    "title": "Compare grouping and counting",
+    "prompt": "Group addresses or encode consecutive runs.",
+    "feedback": "Runs are start 1 length 3 and start 6 length 1."
+   },
+   {
+    "key": "lesson:V.09:s05",
+    "title": "Detect duplicate release",
+    "prompt": "Try freeing already free block 6.",
+    "feedback": "Reject the duplicate and keep the count at four."
+   },
+   {
+    "key": "lesson:V.09:s06",
+    "title": "Predict",
+    "prompt": "Start with four free blocks, allocate two and release one valid allocated block.",
+    "feedback": "Three blocks are free."
+   },
+   {
+    "key": "lesson:V.09:s07",
+    "title": "Recap",
+    "prompt": "How can we prove that no disk blocks were lost? Select the evidence and explain it.",
+    "feedback": "Every managed block must have a consistent allocation state."
+   }
+  ],
+  "related": [
+   "play:P14",
+   "exercise:V.09"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:V.10",
+  "id": "V.10",
+  "kind": "lesson",
+  "title": "Virtual file system",
+  "intro": "Why can one read operation work on different file systems?",
+  "steps": [
+   {
+    "key": "lesson:V.10:s01",
+    "title": "Choose paths",
+    "prompt": "Select /home or /media/lab.",
+    "feedback": "Different backing volumes light."
+   },
+   {
+    "key": "lesson:V.10:s02",
+    "title": "Find the mount",
+    "prompt": "Open /media/lab/notes.txt.",
+    "feedback": "Lookup continues at the mounted root."
+   },
+   {
+    "key": "lesson:V.10:s03",
+    "title": "Dispatch",
+    "prompt": "Select a local or memory-backed example.",
+    "feedback": "The same operation reaches different handlers."
+   },
+   {
+    "key": "lesson:V.10:s04",
+    "title": "Read bytes",
+    "prompt": "Read identical contents from both examples.",
+    "feedback": "Both return AB despite different backing stores."
+   },
+   {
+    "key": "lesson:V.10:s05",
+    "title": "Handle a missing file",
+    "prompt": "Remove the test name from one example.",
+    "feedback": "Only that path fails."
+   },
+   {
+    "key": "lesson:V.10:s06",
+    "title": "Predict",
+    "prompt": "Can two identical file names resolve to different volumes?",
+    "feedback": "Yes. The path and mount context select the volume."
+   },
+   {
+    "key": "lesson:V.10:s07",
+    "title": "Recap",
+    "prompt": "Why can one read operation work on different file systems? Select the evidence and explain it.",
+    "feedback": "The virtual file system dispatches a common operation to the selected implementation."
+   }
+  ],
+  "related": [
+   "play:P15",
+   "exercise:V.10"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:V.11",
+  "id": "V.11",
+  "kind": "lesson",
+  "title": "Mounting and unmounting",
+  "intro": "Did mounting a volume erase the old directory contents?",
+  "steps": [
+   {
+    "key": "lesson:V.11:s01",
+    "title": "Inspect a sandbox",
+    "prompt": "Create marker.txt before mounting.",
+    "feedback": "The underlying directory contains the marker."
+   },
+   {
+    "key": "lesson:V.11:s02",
+    "title": "Identify the volume",
+    "prompt": "Inspect the instructor-provided volume.",
+    "feedback": "Its source, type and intended target appear."
+   },
+   {
+    "key": "lesson:V.11:s03",
+    "title": "Mount",
+    "prompt": "Mount the prepared volume through the lab action.",
+    "feedback": "The guest mount listing changes. The old marker is hidden."
+   },
+   {
+    "key": "lesson:V.11:s04",
+    "title": "Hold a reference",
+    "prompt": "Try ordinary unmount while its working directory is inside.",
+    "feedback": "The guest reports a busy mount in this exercise."
+   },
+   {
+    "key": "lesson:V.11:s05",
+    "title": "Release",
+    "prompt": "Retry normal unmount.",
+    "feedback": "The mount record disappears and marker.txt returns."
+   },
+   {
+    "key": "lesson:V.11:s06",
+    "title": "Predict",
+    "prompt": "The underlying marker is hidden. Where should you look after unmounting?",
+    "feedback": "At the original mount directory on the underlying volume."
+   },
+   {
+    "key": "lesson:V.11:s07",
+    "title": "Recap",
+    "prompt": "Did mounting a volume erase the old directory contents? Select the evidence and explain it.",
+    "feedback": "A mount hides the previous contents at that path until it is unmounted."
+   }
+  ],
+  "related": [
+   "play:P15",
+   "lab:L12",
+   "exercise:V.11"
+  ],
+  "aliases": []
+ },
+ {
+  "key": "lesson:V.12",
+  "id": "V.12",
+  "kind": "lesson",
+  "title": "Linux case study",
+  "intro": "Why does a hard link track edits while a copy does not?",
+  "steps": [
+   {
+    "key": "lesson:V.12:s01",
+    "title": "Find the object",
+    "prompt": "Inspect notes.txt with its device and inode.",
+    "feedback": "Record the actual identifier pair."
+   },
+   {
+    "key": "lesson:V.12:s02",
+    "title": "Make a hard link",
+    "prompt": "Create a same-volume hard link.",
+    "feedback": "Both names have matching identity. Link count increases."
+   },
+   {
+    "key": "lesson:V.12:s03",
+    "title": "Copy",
+    "prompt": "Make an independent copy.",
+    "feedback": "The contents initially match while identity differs."
+   },
+   {
+    "key": "lesson:V.12:s04",
+    "title": "Edit in place",
+    "prompt": "Append directly to the original without replacing it.",
+    "feedback": "The hard link changes too. The independent copy does not."
+   },
+   {
+    "key": "lesson:V.12:s05",
+    "title": "Add a symbolic link",
+    "prompt": "Remove that name after creating the symbolic link.",
+    "feedback": "The symbolic link dangles. The hard link survives."
+   },
+   {
+    "key": "lesson:V.12:s06",
+    "title": "Return to the first mystery",
+    "prompt": "Synchronize the existing file through the surviving link, append an unsaved character in the editor and restart the model.",
+    "feedback": "The durable text survives. The editor-only character disappears."
+   },
+   {
+    "key": "lesson:V.12:s07",
+    "title": "Predict",
+    "prompt": "Which survives removal of the original name, its hard link or a symbolic link targeting that name?",
+    "feedback": "The hard link still opens the object. The symbolic link no longer resolves."
+   },
+   {
+    "key": "lesson:V.12:s08",
+    "title": "Recap",
+    "prompt": "Why does a hard link track edits while a copy does not? Select the evidence and explain it.",
+    "feedback": "A hard link names the same inode. A copy has its own file identity."
+   }
+  ],
+  "related": [
+   "play:P02",
+   "lab:L01",
+   "lab:L02",
+   "lab:L03",
+   "lab:L13",
+   "lab:L15",
+   "exercise:V.12"
+  ],
+  "aliases": []
+ }
+]
