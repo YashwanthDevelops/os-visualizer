@@ -80,6 +80,11 @@ export function RoundRobin() {
           </div>
           <Save url={pathname} />
         </div>
+        {index === 4 && profile.linux && (
+          <Link className="linuxGo" to="/os/practicals/L05?linux=1">
+            Return to Linux draft
+          </Link>
+        )}
         <nav aria-label="Round Robin activities">
           {paths.map((p, i) => (
             <Link
@@ -167,6 +172,32 @@ export function Timeline({
           ) : null,
         )}
       </div>
+      {select && (
+        <details className="turnList">
+          <summary>Scheduling events · {r.turns.length} intervals</summary>
+          <ol aria-label={title + " events"}>
+            {r.turns.map((s) => (
+              <li key={s.start}>
+                <button
+                  aria-current={
+                    tick >= s.start && tick < s.end ? "step" : undefined
+                  }
+                  onClick={() => select(s.start)}
+                >
+                  {s.start}–{s.end} ·{" "}
+                  {s.id
+                    ? "P" +
+                      s.id +
+                      (s.left
+                        ? " returns with " + s.left + " ticks left"
+                        : " finishes")
+                    : "CPU idle"}
+                </button>
+              </li>
+            ))}
+          </ol>
+        </details>
+      )}
     </div>
   );
 }

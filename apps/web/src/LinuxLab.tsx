@@ -49,15 +49,27 @@ function saveJSON(records: Evidence[]) {
 export default function LinuxLab() {
   const { profile, temporary } = useStudy();
   const records = profile.runs ?? [];
-  const [page, show] = useState(0),
-    [input, setInput] = useState<Input>(profile.rr?.input ?? example),
-    [policy, pick] = useState<Policy>("Round Robin"),
-    [priority, rank] = useState(defaults);
+  const origin = profile.rr?.input ?? example;
+  const saved =
+    JSON.stringify(profile.linux?.origin) === JSON.stringify(origin)
+      ? profile.linux
+      : undefined;
+  const [page, show] = useState(saved?.page === 1 ? 1 : 0),
+    [input, setInput] = useState<Input>(saved?.input ?? origin),
+    [policy, pick] = useState<Policy>(saved?.policy ?? "Round Robin"),
+    [priority, rank] = useState(saved?.priority ?? defaults);
   const [position, seek] = useState(0),
     [playing, auto] = useState(false);
   const [access, key] = useState(""),
-    [drafts, write] = useState<Partial<Record<Policy, string>>>({}),
-    [prediction, predict] = useState("");
+    [drafts, write] = useState<Partial<Record<Policy, string>>>(
+      profile.linux?.drafts ?? {},
+    ),
+    [prediction, predict] = useState(saved?.prediction ?? "");
+  useEffect(() => {
+    update({
+      linux: { origin, input, priority, policy, page, drafts, prediction },
+    });
+  }, [origin, input, priority, policy, page, drafts, prediction]);
   const [busy, lock] = useState(false),
     [status, label] = useState("Offline"),
     [proof, display] = useState<Evidence>(),
@@ -83,6 +95,7 @@ export default function LinuxLab() {
       JSON.stringify([input, priority]) !==
         JSON.stringify([proof.input, proof.priority]));
   const result = proof && check(proof);
+  const observedEnd = proof && Number(proof.observed.trim().split(/\s+/, 2)[1]);
   const canSave =
     proof &&
     !busy &&
@@ -286,9 +299,14 @@ export default function LinuxLab() {
             <small>Practical 05 &nbsp; / &nbsp; Linux lab</small>
             <h1>CPU scheduling</h1>
           </div>
-          <Link to="/os/practicals/L05">
-            <ArrowLeft /> Browser C lab
-          </Link>
+          <div className="rrtools">
+            {!busy && (
+              <Link to="/os/reference/round-robin">Scheduling formulas</Link>
+            )}
+            <Link to="/os/practicals/L05">
+              <ArrowLeft /> Browser C lab
+            </Link>
+          </div>
         </div>
         <nav aria-label="Practical tasks">
           {tabs.map((t, i) => (
@@ -412,6 +430,15 @@ export default function LinuxLab() {
                   }
                 />
                 <h3>Observed output · GCC</h3>
+                {proof && !stale && !busy && result?.startsWith("Verified") && (
+                  <p>
+                    Predicted end tick {proof.prediction} · Actual{" "}
+                    {observedEnd}.{" "}
+                    {Number(proof.prediction) === observedEnd
+                      ? "Correct."
+                      : "Check the first interval, including idle time."}
+                  </p>
+                )}
                 {stale && (
                   <p role="alert">
                     Inputs or code changed. Run again to update the result.

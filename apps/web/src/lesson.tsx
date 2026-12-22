@@ -88,6 +88,7 @@ export function Lesson({
     [show, reveal] = useState(false);
   const [allowed, allow] = useState(true);
   const [direction, dir] = useState(1);
+  const [guess, chooseProcess] = useState("");
   const end = i === steps.length - 1,
     predict = i === steps.length - 2,
     complete = profile.done.includes(id);
@@ -321,34 +322,57 @@ export function Lesson({
                 <Copy value={entry.intro} />
               )}
               {id === "II.12" && (
-                <div className="rrhandoff">
-                  <button
-                    className="textbtn"
-                    onClick={() => {
-                      update({
-                        rr: {
-                          ...profile.rr,
-                          input: {
-                            ...example,
-                            q: i === 5 ? 3 : i === 6 ? 6 : 2,
-                          },
-                          tick: i === 1 ? 2 : i === 2 ? 5 : 0,
-                          baseline: example,
-                          lab: false,
-                        },
-                      });
-                      nav("/os/playground/P05");
-                    }}
-                  >
-                    Copy example to playground →
-                  </button>
-                  {profile.rr?.input && (
-                    <Link to="/os/playground/P05">Resume playground</Link>
+                <>
+                  {i === 0 && (
+                    <label>
+                      Who runs after P1’s first two ticks?{" "}
+                      <select
+                        aria-label="Next process prediction"
+                        value={guess}
+                        onChange={(e) => chooseProcess(e.target.value)}
+                      >
+                        <option value="">Predict</option>
+                        {["P1", "P2", "P3", "P4"].map((p) => (
+                          <option key={p}>{p}</option>
+                        ))}
+                      </select>
+                    </label>
                   )}
-                  <Link to="/os/practicals/L05">C practical</Link>
-                  <Link to="/os/exercises/II.12">Challenge</Link>
-                  <Link to="/os/reference/round-robin">Quick reference</Link>
-                </div>
+                  {i === 1 && guess && (
+                    <p role="status">
+                      {guess === "P2" ? "Correct." : "You chose " + guess + "."}{" "}
+                      P2 was waiting first. P1 returns behind P4.
+                    </p>
+                  )}
+                  <div className="rrhandoff">
+                    <button
+                      className="textbtn"
+                      onClick={() => {
+                        update({
+                          rr: {
+                            ...profile.rr,
+                            input: {
+                              ...example,
+                              q: i === 5 ? 3 : i === 6 ? 6 : 2,
+                            },
+                            tick: i === 1 ? 2 : i === 2 ? 5 : 0,
+                            baseline: example,
+                            lab: false,
+                          },
+                        });
+                        nav("/os/playground/P05");
+                      }}
+                    >
+                      Copy example to playground →
+                    </button>
+                    {profile.rr?.input && (
+                      <Link to="/os/playground/P05">Resume playground</Link>
+                    )}
+                    <Link to="/os/practicals/L05">C practical</Link>
+                    <Link to="/os/exercises/II.12">Challenge</Link>
+                    <Link to="/os/reference/round-robin">Quick reference</Link>
+                  </div>
+                </>
               )}
               {intro && (
                 <Link className="continue" to={profile.last!}>

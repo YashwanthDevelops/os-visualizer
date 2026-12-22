@@ -1,3 +1,24 @@
+.turnList {
+  margin-top: 16px;
+}
+.turnList summary {
+  cursor: pointer;
+  color: var(--selected);
+}
+.turnList ol {
+  max-height: 220px;
+  overflow: auto;
+  padding: 4px 4px 4px 30px;
+}
+.rr .turnList button {
+  margin-bottom: 4px;
+  text-align: left;
+  white-space: normal;
+}
+.turnList button[aria-current] {
+  background: var(--hover);
+  border-color: var(--accent);
+}
 .browse.rr {
   display: block;
   padding: 0 6px 44px 28px;

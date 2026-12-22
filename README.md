@@ -2,7 +2,17 @@
 
 An interactive operating systems course built with React, TypeScript and SVG. Follow a process through a Round Robin CPU schedule, trace a byte through a page table, or see where an operating system stops a denied file request.
 
-![Round Robin playground comparing two schedules at tick 2](docs/round-robin-playground.png)
+![The Round Robin lesson explains why P2 runs next as P1 moves to the back of the queue](docs/rr-prediction.png)
+
+## Phase 5 · Predict, trace and verify
+
+**Who runs after P1’s first two ticks?** Make a prediction in the [Round Robin lesson](http://127.0.0.1:5173/os/tutorials/lesson/II.12?step=1). Advance one step to see the answer, replay the handoff and copy the workload into the playground.
+
+- **Trace the schedule.** Expand **Scheduling events** below a chart. Use Tab and Enter to jump to an interval and see which job finishes or returns to the queue.
+- **Check a prediction against Linux.** In L05, predict the first interval’s end tick. A verified run compares your prediction with the value printed by the C program.
+- **Keep your place.** Open **Scheduling formulas** from the Linux lab and choose **Return to Linux draft**. Each policy keeps its own C draft in browser storage. With the same playground inputs, the lab also restores your workload and prediction. Access codes and terminal sessions stay out of the draft.
+
+![Keyboard selection in the event list for the pinned two-tick schedule alongside the four-tick simulation](docs/rr-events.png)
 
 ## Phase 4 · Linux scheduling lab
 
@@ -22,6 +32,8 @@ Installation, scheduled backups, kernel modules and RPM packaging have animated 
 </details>
 
 ## Phase 3 · Round Robin
+
+![Round Robin playground comparing two schedules at tick 2](docs/round-robin-playground.png)
 
 **Can two schedules have the same mean wait while one process waits longer?** Start the app and choose **Compare q = 2 and 4** in the playground. At tick 2, P2 gets the CPU in the first run while P1 keeps it in the second. P2 starts two ticks later, yet both runs average 3.5 ticks of waiting.
 

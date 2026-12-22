@@ -1,4 +1,4 @@
-import { evidence } from "../../../packages/scheduling";
+import { evidence, policies } from "../../../packages/scheduling";
 import Dexie from "dexie";
 import { z } from "zod";
 import { useSyncExternalStore } from "react";
@@ -9,6 +9,17 @@ const path = z
 import { workload } from "../../../packages/rr";
 const data = z.object({
   v: z.literal(1),
+  linux: z
+    .object({
+      input: workload,
+      origin: workload,
+      priority: evidence.shape.priority,
+      policy: evidence.shape.policy,
+      drafts: z.partialRecord(z.enum(policies), evidence.shape.code),
+      prediction: evidence.shape.prediction,
+      page: z.number().int().min(0).max(3),
+    })
+    .optional(),
   runs: z.array(evidence).max(12).optional(),
   rr: z
     .object({

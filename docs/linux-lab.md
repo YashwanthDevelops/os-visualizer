@@ -43,4 +43,5 @@ wsl.exe -d Ubuntu-24.04 -- python3 tests/runner_failures.py
 python tests/linux_guest.py
 node tests/linux.mjs
 python tests/linux_ui.py
+python tests/student.py
 ```
