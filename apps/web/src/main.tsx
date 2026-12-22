@@ -15,6 +15,7 @@ import {
   groups,
   unit,
 } from "../../../content/os/course";
+import { RoundRobin, paths } from "./RoundRobin";
 import { Lesson } from "./lesson";
 import { Library, findItems } from "./library";
 import { useStudy, load, update } from "./store";
@@ -314,6 +315,8 @@ function App() {
         </aside>
         {lesson ? (
           <Lesson key={lesson.key} entry={lesson} home={home} />
+        ) : paths.slice(1).includes(path) ? (
+          <RoundRobin key={path} />
         ) : (
           <Library key={path} tab={tab} item={entry} g={g} />
         )}

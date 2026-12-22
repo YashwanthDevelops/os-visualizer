@@ -8,6 +8,9 @@ importers:
 
   .:
     dependencies:
+      '@chriskoch/cpp-wasm':
+        specifier: 1.0.2
+        version: 1.0.2
       '@fontsource-variable/inter':
         specifier: 5.2.8
         version: 5.2.8
@@ -53,6 +56,9 @@ importers:
         version: 7.3.1(@types/node@24.10.1)(tsx@4.21.0)
 
 packages:
+
+  '@chriskoch/cpp-wasm@1.0.2':
+    resolution: {integrity: sha512-Lpq0PvSJtqX9iffr38mZvZcbmnAcKX92LgvHL+fXu3RypqF8Gvj50QiT5Vx9G51Yn+AP36TbW5WUo5vDLVK73w==}
 
   '@esbuild/aix-ppc64@0.27.7':
     resolution: {integrity: sha512-EKX3Qwmhz1eMdEJokhALr0YiD0lhQNwDqkPYyPhiSwKrh7/4KRjQc04sZ8db+5DVVnZ1LmbNDI1uAMPEUBnQPg==}
@@ -533,6 +539,8 @@ packages:
     resolution: {integrity: sha512-rftlrkhHZOcjDwkGlnUtZZkvaPHCsDATp4pGpuOOMDaTdDDXF91wuVDJoWoPsKX/3YPQ5fHuF3STjcYyKr+Qhg==}
 
 snapshots:
+
+  '@chriskoch/cpp-wasm@1.0.2': {}
 
   '@esbuild/aix-ppc64@0.27.7':
     optional: true

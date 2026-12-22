@@ -62,6 +62,12 @@ export function findItems(q: string) {
       to: href(e),
       extra: e.aliases.map((a) => "Ex " + a).join(" "),
     })),
+    {
+      title: "Round Robin",
+      label: "Quick Reference",
+      to: "/os/reference/round-robin",
+      extra: "CPU scheduling quantum",
+    },
     ...topics.map(([name, title], i) => ({
       title,
       label: name,
@@ -214,6 +220,26 @@ export function Library({
             to={profile.last}
           />
         )}
+        {profile.rr && (
+          <>
+            <h3>Round Robin</h3>
+            <Row
+              title="Resume workload"
+              label={"Tick " + (profile.rr.tick ?? 0)}
+              to="/os/playground/P05"
+            />
+            <Row
+              title="C practical"
+              label={profile.rr.lab ? "Trace verified" : "Continue"}
+              to="/os/practicals/L05"
+            />
+            <Row
+              title="Boundary challenge"
+              label={profile.rr.passed ? "Solved" : "Continue"}
+              to="/os/exercises/II.12"
+            />
+          </>
+        )}
         <h3>Bookmarks</h3>
         {profile.saved.length ? (
           profile.saved.map((s) => {
@@ -241,6 +267,15 @@ export function Library({
             const e = catalog.find(
               (x) => x.key === k || x.steps.some((s) => s.key === k),
             );
+            if (k === "ref:RR")
+              return (
+                <Row
+                  key={k}
+                  title="Round Robin reference"
+                  label={profile.notes[k].slice(0, 90)}
+                  to="/os/reference/round-robin"
+                />
+              );
             return e ? (
               <Row
                 key={k}
@@ -310,14 +345,23 @@ export function Library({
     ));
   } else if (path === "/os/reference/library") {
     title = labels[0];
-    content = topics.map(([name, t], i) => (
-      <Row
-        key={name}
-        title={name}
-        label={t}
-        to={"/os/reference/item/" + (i + 1)}
-      />
-    ));
+    content = (
+      <>
+        <Row
+          title="Round Robin"
+          label="CPU scheduling · Worked example"
+          to="/os/reference/round-robin"
+        />
+        {topics.map(([name, t], i) => (
+          <Row
+            key={name}
+            title={name}
+            label={t}
+            to={"/os/reference/item/" + (i + 1)}
+          />
+        ))}
+      </>
+    );
   } else if (path.startsWith("/os/reference/item/") && topics[+tail - 1]) {
     const [name, t, body, id] = topics[+tail - 1];
     title = t;

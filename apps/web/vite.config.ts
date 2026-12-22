@@ -1,3 +1,4 @@
+import { compiler } from "./compiler";
 import { defineConfig } from "vite";
 import { resolve } from "node:path";
 export default defineConfig({
@@ -24,6 +25,7 @@ export default defineConfig({
     },
   },
   plugins: [
+    compiler(),
     {
       name: "include-inter-license",
       async generateBundle() {

@@ -2,7 +2,39 @@
 
 An interactive operating systems course built with React, TypeScript and SVG. Follow a process through a Round Robin CPU schedule, trace a byte through a page table, or see where an operating system stops a denied file request.
 
-![Round Robin scheduling with four processes in the ready queue, an idle CPU and a timeline](docs/round-robin.png)
+![Round Robin playground comparing two schedules at tick 2](docs/round-robin-playground.png)
+
+## Phase 3 · Round Robin
+
+**Can two schedules have the same mean wait while one process waits longer?** Start the app and choose **Compare q = 2 and 4** in the playground. At tick 2, P2 gets the CPU in the first run while P1 keeps it in the second. P2 starts two ticks later, yet both runs average 3.5 ticks of waiting.
+
+| Activity | What you can do |
+| --- | --- |
+| [Tutorial](http://localhost:5173/os/tutorials/lesson/II.12?step=1) | Follow eight animated steps and copy the example to the playground. |
+| [Playground](http://localhost:5173/os/playground/P05) | Edit jobs, drag rows or use the reorder buttons, pin a baseline and scrub both Gantt charts to find their first difference. |
+| [C practical](http://localhost:5173/os/practicals/L05) | Predict the first interval, compile your scheduler, inspect the first mismatched line and download the source with your inputs. |
+| [Challenge](http://localhost:5173/os/exercises/II.12) | Arrange the queue at quantum expiry, predict completion time, use progressive hints and retry with different inputs. |
+| [Quick reference](http://localhost:5173/os/reference/round-robin) | Check the dispatch rule, formulas and a worked example with per-job metrics. |
+
+**My work** lets you resume a saved workload, return to your C draft and review challenge attempts.
+
+<details>
+<summary>Animated tutorial and C practical</summary>
+
+![Four process stacks ready for their first CPU turn](docs/round-robin.png)
+
+![Editable C scheduler with eight verified output intervals](docs/round-robin-practical.png)
+
+</details>
+
+<details>
+<summary>Challenge feedback and quick reference</summary>
+
+![Submitted queue order and feedback at the quantum boundary](docs/round-robin-challenge.png)
+
+![Round Robin Gantt chart, waiting times and worked calculation](docs/round-robin-reference.png)
+
+</details>
 
 ## Try three experiments
 
@@ -29,7 +61,7 @@ Open [the course](http://localhost:5173/os). Use the arrow keys to change steps 
 
 Four lesson previews use a shared SVG animation engine. The fourth is [keyboard input](http://localhost:5173/os/tutorials/lesson/S01?step=2). The engine keeps object identity across steps, fits the camera to the scene, draws connections as objects arrive and respects reduced motion.
 
-The five-unit catalog contains 76 lessons and 546 steps. Most lessons still use reading views. The 15 practicals, 15 playgrounds and 68 exercises have outlines or prompts. Editable scheduling, evaluated challenges and isolated Linux execution are planned. The Reference section has space for quick reference, study materials and previous papers. Private course files are excluded.
+The five-unit catalog contains 76 lessons and 546 steps. Most lessons still use reading views. The 15 practicals, 15 playgrounds and 68 exercises have outlines or prompts. Round Robin connects a working playground, C practical, scored boundary exercise and quick reference. Isolated Linux execution and the other scheduling policies are planned. The Reference section has space for quick reference, study materials and previous papers. Private course files are excluded.
 
 <details>
 <summary>See the paging example</summary>
@@ -37,6 +69,16 @@ The five-unit catalog contains 76 lessons and 546 steps. Most lessons still use 
 ![Page 2 maps to frame 7 with the same byte offset](docs/paging.png)
 
 </details>
+
+## Simulator and compiler details
+
+The [scheduling model](packages/rr.ts) drives the tutorial, simulator and output checks. [Scheduling tests](tests/rr.ts) cover boundary cases and 120 generated workloads.
+
+- Edit up to five jobs with arrivals from 0 to 20, bursts and quantum from 1 to 8. Reorder rows to break arrival ties. Each job has one CPU burst and switching costs zero ticks.
+- The [C practical](http://localhost:5173/os/practicals/L05) compiles an editable scheduler using a local Clang WebAssembly toolchain. First use loads about 60 MB. A disposable browser worker runs the program for up to three seconds. Each output line contains start, end, job ID and remaining burst. Zero represents idle time.
+- The [boundary challenge](http://localhost:5173/os/exercises/II.12) compares two conventions for arrivals at expiry. The [reference](http://localhost:5173/os/reference/round-robin) explains the metrics.
+- The [toolchain adapter](apps/web/compiler.ts) uses @chriskoch/cpp-wasm under Apache 2.0. Serve the complete dist/compiler directory at /compiler including the extensionless binaries and LICENSE.txt. No application server or student code upload is required.
+- With the development server running on port 5173, run `python tests/round.py` for the connected workflow. Set CS23431_URL to test a preview server.
 
 ## Development
 

@@ -1,3 +1,4 @@
+import { example } from "../../../packages/rr";
 import { useEffect, useLayoutEffect, useRef, useState, Fragment } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import {
@@ -318,6 +319,36 @@ export function Lesson({
                 demo.copy[i].map((t) => <Copy key={t} value={t} />)
               ) : (
                 <Copy value={entry.intro} />
+              )}
+              {id === "II.12" && (
+                <div className="rrhandoff">
+                  <button
+                    className="textbtn"
+                    onClick={() => {
+                      update({
+                        rr: {
+                          ...profile.rr,
+                          input: {
+                            ...example,
+                            q: i === 5 ? 3 : i === 6 ? 6 : 2,
+                          },
+                          tick: i === 1 ? 2 : i === 2 ? 5 : 0,
+                          baseline: example,
+                          lab: false,
+                        },
+                      });
+                      nav("/os/playground/P05");
+                    }}
+                  >
+                    Copy example to playground →
+                  </button>
+                  {profile.rr?.input && (
+                    <Link to="/os/playground/P05">Resume playground</Link>
+                  )}
+                  <Link to="/os/practicals/L05">C practical</Link>
+                  <Link to="/os/exercises/II.12">Challenge</Link>
+                  <Link to="/os/reference/round-robin">Quick reference</Link>
+                </div>
               )}
               {intro && (
                 <Link className="continue" to={profile.last!}>

@@ -5,8 +5,28 @@ const path = z
   .string()
   .max(300)
   .regex(/^\/os(?:[/?]|$)/);
+import { workload } from "../../../packages/rr";
 const data = z.object({
   v: z.literal(1),
+  rr: z
+    .object({
+      draft: z
+        .object({
+          order: z.array(z.union([z.literal(1), z.literal(2)])).max(2),
+          answer: z.string().max(40),
+          reverse: z.boolean(),
+        })
+        .optional(),
+      input: workload.optional(),
+      baseline: workload.optional(),
+      tick: z.number().int().nonnegative().optional(),
+      code: z.string().max(20000).optional(),
+      attempts: z.array(z.string().max(200)).max(20).optional(),
+      passed: z.boolean().optional(),
+      lab: z.boolean().optional(),
+      variant: z.number().int().min(0).max(2).optional(),
+    })
+    .optional(),
   last: path.optional(),
   done: z.array(z.string()),
   saved: z.array(path),

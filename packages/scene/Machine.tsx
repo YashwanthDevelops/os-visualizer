@@ -1,3 +1,4 @@
+import { run, atTick, example, type Trace } from "../rr";
 import { type ReactNode } from "react";
 import { Stage, type Drawing, type ObjectArt } from "./Stage";
 import { at, type Box } from "./engine";
@@ -305,7 +306,7 @@ function object(
     ...options,
   };
 }
-const colors = ["sand", "peach", "gold", "green", "violet"] as const;
+const colors = ["sand", "peach", "gold", "green", "violet", "steel"] as const;
 export function Tile({ label, index }: { label: string; index: number }) {
   return (
     <Block w={60} d={75} h={24} r={5} tone={colors[index]} label={label}>
@@ -565,30 +566,12 @@ export function Machine(
     />
   );
 }
-const original = [
-  [1, 2],
-  [2, 2],
-  [3, 1],
-  [4, 2],
-  [1, 2],
-  [2, 1],
-  [4, 2],
-  [1, 1],
-];
-const trial = [
-  [1, 3],
-  [2, 3],
-  [3, 1],
-  [4, 3],
-  [1, 2],
-  [4, 1],
-];
-const long = [
-  [1, 5],
-  [2, 3],
-  [3, 1],
-  [4, 4],
-];
+const tutorial = run(example);
+const barsFor = (q: number) =>
+  run({ ...example, q }).turns.map((s) => [s.id, s.end - s.start]);
+const original = barsFor(2),
+  trial = barsFor(3),
+  long = barsFor(6);
 function timeline(bars: number[][], title: string, y: number) {
   let t = 0;
   return object(
@@ -814,9 +797,14 @@ function strip(bars: number[][]) {
     },
   );
 }
-export function schedule(step: number): Drawing[] {
+export function schedule(
+  step: number,
+  live?: { trace: Trace; tick: number },
+): Drawing[] {
+  const moment = live && atTick(live.trace, live.tick);
   function state(order: number[], count: number, running = 0): Drawing {
-    const quantum = step === 5 ? 3 : step === 6 ? 6 : 2;
+    const quantum =
+      live?.trace.input.q ?? (step === 5 ? 3 : step === 6 ? 6 : 2);
     const nodes = [
       object(
         "ready",
@@ -894,16 +882,17 @@ export function schedule(step: number): Drawing[] {
         </>,
         { name: "Round Robin scheduler", shadow: [61, 61], height: 50 },
       ),
-      strip(original.slice(0, count)),
+      ...(live ? [] : [strip(original.slice(0, count))]),
     ];
     for (const n of [...order, ...(running ? [running] : [])]) {
       const run = n === running,
         slot = 2 - order.indexOf(n);
       const left =
-        [0, 5, 3, 1, 4][n] -
-        original
-          .slice(0, count)
-          .reduce((v, [id, d]) => v + (id === n ? d : 0), 0);
+        moment?.left[n] ??
+        example.jobs[n - 1].burst -
+          original
+            .slice(0, count)
+            .reduce((v, [id, d]) => v + (id === n ? d : 0), 0);
       nodes.push(
         object(
           "P" + n,
@@ -915,7 +904,7 @@ export function schedule(step: number): Drawing[] {
           {
             parent: run ? "CPU" : "ready",
             order: n,
-            delay: step === 0 ? 480 + n * 60 : 0,
+            delay: !live && step === 0 ? 480 + n * 60 : 0,
             layer: 2,
             hop: 90,
             height: 0,
@@ -944,15 +933,40 @@ export function schedule(step: number): Drawing[] {
       nodes.push(badge("Waits   8 + 7 + 4 + 8 = 27 ticks", 531, 470, 278));
     return { nodes, links: [], dwell: running ? 400 : 0 };
   }
-  if (step === 0) return [state([1, 2, 3, 4], 0)];
-  if (step === 1) return [state([2, 3, 4], 0, 1), state([2, 3, 4, 1], 1)];
-  if (step === 2)
+  if (moment) return [state(moment.queue, 0, moment.cpu)];
+  const turn = (i: number) => tutorial.turns[i];
+  const ready = (i: number) => state(turn(i)?.order ?? [], i);
+  const active = (i: number) => state(turn(i).order.slice(1), i, turn(i).id);
+  if (step === 0) return [ready(0)];
+  if (step === 1) return [active(0), ready(1)];
+  if (step === 2) return [active(1), active(2), ready(3)];
+  if (step === 3)
     return [
-      state([3, 4, 1], 1, 2),
-      state([4, 1, 2], 2, 3),
-      state([4, 1, 2], 3),
+      ...tutorial.turns.slice(3).map((_, i) => active(i + 3)),
+      ready(tutorial.turns.length),
     ];
-  return [state([], 8)];
+  return [ready(tutorial.turns.length)];
+}
+export function LiveQueue({
+  trace,
+  tick,
+  reduce,
+}: {
+  trace: Trace;
+  tick: number;
+  reduce: boolean;
+}) {
+  return (
+    <Stage
+      name="Live CPU and ready queue"
+      draw={() => schedule(-1, { trace, tick })}
+      step={0}
+      epoch={0}
+      version={JSON.stringify([trace.input, tick])}
+      paused={false}
+      reduce={reduce}
+    />
+  );
 }
 
 export function Queue(props: Controls) {
