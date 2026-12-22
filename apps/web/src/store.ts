@@ -1,3 +1,4 @@
+import { evidence } from "../../../packages/scheduling";
 import Dexie from "dexie";
 import { z } from "zod";
 import { useSyncExternalStore } from "react";
@@ -8,6 +9,7 @@ const path = z
 import { workload } from "../../../packages/rr";
 const data = z.object({
   v: z.literal(1),
+  runs: z.array(evidence).max(12).optional(),
   rr: z
     .object({
       draft: z

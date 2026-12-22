@@ -1,3 +1,4 @@
+import "./linux.css";
 import { useState, useRef, useEffect, type ReactNode } from "react";
 import { Link, useLocation } from "react-router-dom";
 import {
@@ -96,7 +97,12 @@ export function RoundRobin() {
         {index === 1 ? (
           <Studio />
         ) : index === 2 ? (
-          <Lab />
+          <>
+            <Link className="linuxGo" to="/os/practicals/L05?linux=1">
+              Linux lab · Compare four schedulers <ArrowRight />
+            </Link>
+            <Lab />
+          </>
         ) : index === 3 ? (
           <Challenge />
         ) : (
@@ -112,7 +118,7 @@ export function RoundRobin() {
     </main>
   );
 }
-function Timeline({
+export function Timeline({
   trace: r,
   tick,
   select,
@@ -164,7 +170,7 @@ function Timeline({
     </div>
   );
 }
-function Metrics({ trace: r }: { trace: Trace }) {
+export function Metrics({ trace: r }: { trace: Trace }) {
   return (
     <div className="rrmetrics">
       <table>

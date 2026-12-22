@@ -1,3 +1,4 @@
+import { LabPreview } from "../../../packages/scene/LabPreview";
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { BookOpen, Check, ChevronLeft, Folder, FileText } from "lucide-react";
@@ -166,6 +167,7 @@ export function Library({
           · {item.id}
           <Save url={url} />
         </div>
+        <LabPreview id={item.id} reduce={profile.reduce} />
         {item.steps.length > 0 && (
           <ol>
             {item.steps.map((x) => (

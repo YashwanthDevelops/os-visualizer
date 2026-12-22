@@ -1,3 +1,4 @@
+import LinuxLab from "./LinuxLab";
 import { useState, useEffect, useLayoutEffect, useRef } from "react";
 import { createRoot } from "react-dom/client";
 import {
@@ -315,6 +316,9 @@ function App() {
         </aside>
         {lesson ? (
           <Lesson key={lesson.key} entry={lesson} home={home} />
+        ) : path === "/os/practicals/L05" &&
+          new URLSearchParams(loc.search).has("linux") ? (
+          <LinuxLab />
         ) : paths.slice(1).includes(path) ? (
           <RoundRobin key={path} />
         ) : (

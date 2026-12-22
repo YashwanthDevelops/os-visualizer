@@ -4,6 +4,23 @@ An interactive operating systems course built with React, TypeScript and SVG. Fo
 
 ![Round Robin playground comparing two schedules at tick 2](docs/round-robin-playground.png)
 
+## Phase 4 · Linux scheduling lab
+
+Compare FCFS, SJF, Priority and Round Robin using the same jobs. Step through each scheduling decision, edit C, then compare the output from a disposable Linux guest with the animated model. [Local setup and trial results](docs/linux-lab.md) cover the Windows and WSL pilot.
+
+![Shortest Job First dispatches P3 while three longer jobs wait](docs/linux-sjf.png)
+
+Try delaying P3 until tick 2 in the [Linux lab](http://127.0.0.1:5173/os/practicals/L05?linux=1). Predict who runs first, compile with GCC and inspect the first differing interval. Open a temporary terminal or save the source, diagnostics and comparison as a local record for review. Run `pnpm lab:access` after setting up the local guest.
+
+<details>
+<summary>Preview four upcoming Linux practicals</summary>
+
+Installation, scheduled backups, kernel modules and RPM packaging have animated walkthroughs. Live execution for these four labs is pending.
+
+![Installer and disk, backup clock, kernel module and RPM build previews](docs/linux-previews.png)
+
+</details>
+
 ## Phase 3 · Round Robin
 
 **Can two schedules have the same mean wait while one process waits longer?** Start the app and choose **Compare q = 2 and 4** in the playground. At tick 2, P2 gets the CPU in the first run while P1 keeps it in the second. P2 starts two ticks later, yet both runs average 3.5 ticks of waiting.
@@ -61,7 +78,7 @@ Open [the course](http://localhost:5173/os). Use the arrow keys to change steps 
 
 Four lesson previews use a shared SVG animation engine. The fourth is [keyboard input](http://localhost:5173/os/tutorials/lesson/S01?step=2). The engine keeps object identity across steps, fits the camera to the scene, draws connections as objects arrive and respects reduced motion.
 
-The five-unit catalog contains 76 lessons and 546 steps. Most lessons still use reading views. The 15 practicals, 15 playgrounds and 68 exercises have outlines or prompts. Round Robin connects a working playground, C practical, scored boundary exercise and quick reference. Isolated Linux execution and the other scheduling policies are planned. The Reference section has space for quick reference, study materials and previous papers. Private course files are excluded.
+The five-unit catalog contains 76 lessons and 546 steps. Most lessons still use reading views. The 15 practicals, 15 playgrounds and 68 exercises have outlines or prompts. Round Robin connects a working playground, C practical, scored boundary exercise and quick reference. L05 supports four scheduling policies in the local Linux lab. L12–L15 have animated previews. The Reference section has space for quick reference, study materials and previous papers. Private course files are excluded.
 
 <details>
 <summary>See the paging example</summary>

@@ -5,7 +5,8 @@
   "packageManager": "pnpm@11.9.0",
   "scripts": {
     "dev": "vite apps/web",
-    "check": "tsx tests/content.ts && tsx tests/scene.ts && tsx tests/rr.ts && tsc --noEmit",
+    "lab:access": "node apps/gateway/access.mjs",
+    "check": "tsx tests/content.ts && tsx tests/scene.ts && tsx tests/rr.ts && tsx tests/policies.ts && tsc --noEmit",
     "build": "pnpm run check && vite build apps/web",
     "preview": "vite preview apps/web",
     "test": "python tests/browser.py"
@@ -13,17 +14,21 @@
   "dependencies": {
     "@chriskoch/cpp-wasm": "1.0.2",
     "@fontsource-variable/inter": "5.2.8",
+    "@xterm/addon-fit": "0.11.0",
+    "@xterm/xterm": "6.0.0",
     "dexie": "4.3.0",
     "lucide-react": "0.577.0",
     "react": "19.2.4",
     "react-dom": "19.2.4",
     "react-router-dom": "7.13.1",
+    "ws": "8.23.4",
     "zod": "4.3.6"
   },
   "devDependencies": {
     "@types/node": "24.10.1",
     "@types/react": "19.2.14",
     "@types/react-dom": "19.2.3",
+    "@types/ws": "8.18.2",
     "prettier": "3.8.1",
     "tsx": "4.21.0",
     "typescript": "5.9.3",
